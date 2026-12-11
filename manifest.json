@@ -1,0 +1,16 @@
+{
+  "name": "Planer",
+  "short_name": "Planer",
+  "start_url": "https://script.google.com/macros/s/DEINE_DEPLOYMENT_ID/exec",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f8",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://www.gstatic.com/images/branding/product/1x/calendar_2020q4_48dp.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    }
+  ]
+}
