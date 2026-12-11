@@ -1,7 +1,7 @@
 {
-  "name": "Planer",
+  "name": "Haushaltsplaner",
   "short_name": "Planer",
-  "start_url": "https://script.google.com/macros/s/AKfycbxzqiqzlC2URgGOt2Sc3kGmGHyCwBt0U7u40soijmLRAozhOke1mhTIi5X8ae-o4mJkCg/exec",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3f5f8",
