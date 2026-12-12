@@ -1235,7 +1235,6 @@
   </div>
 
   <div id="toast"></div>
-
   <script>
     const API_URL = "https://script.google.com/macros/s/AKfycbxzqiqzlC2URgGOt2Sc3kGmGHyCwBt0U7u40soijmLRAozhOke1mhTIi5X8ae-o4mJkCg/exec";
     const GITHUB_APP_URL = "https://marxmei.github.io/haushaltsplaner-app/";
@@ -2457,7 +2456,8 @@
         err => showToast(err.message)
       );
     }
-
+  </script>
+  <script>
     function updateGrayedPrefs() {
       showGrayedPastEvents = Boolean(document.getElementById('optGrayedPastEvents').checked);
       showGrayedCompletedTodos = Boolean(document.getElementById('optGrayedCompletedTodos').checked);
