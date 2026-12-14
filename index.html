@@ -50,73 +50,36 @@
       gap: 12px;
     }
     .brand-icon-wrap {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 38px;
-      height: 38px;
-      border-radius: 11px;
-      background: #eff6ff;
-      color: var(--primary);
-      border: 1px solid #bfdbfe;
-      flex-shrink: 0;
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 38px; height: 38px; border-radius: 11px;
+      background: #eff6ff; color: var(--primary); border: 1px solid #bfdbfe; flex-shrink: 0;
     }
     .brand-icon-wrap svg { width: 21px; height: 21px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
     .nav-group { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }
     .nav-right { display: flex; justify-content: flex-end; align-items: center; gap: 8px; }
     .nav-btn {
-      border: 1px solid var(--border);
-      background: var(--card);
-      padding: 8px 14px;
-      min-height: 38px;
-      border-radius: 10px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 0.9rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      white-space: nowrap;
+      border: 1px solid var(--border); background: var(--card); padding: 8px 14px; min-height: 38px;
+      border-radius: 10px; cursor: pointer; font-weight: 600; font-size: 0.9rem;
+      display: inline-flex; align-items: center; gap: 7px; white-space: nowrap;
     }
     .nav-btn svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2; flex-shrink: 0; }
     .nav-btn.icon-only { width: 38px; height: 38px; padding: 0; justify-content: center; }
     .nav-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
 
-    /* Ladeschnecke & Sync-Banner */
     .spinner {
-      width: 28px;
-      height: 28px;
-      border: 3px solid #dbeafe;
-      border-top-color: var(--primary);
-      border-radius: 50%;
-      animation: spin 0.75s linear infinite;
-      flex-shrink: 0;
+      width: 28px; height: 28px; border: 3px solid #dbeafe; border-top-color: var(--primary);
+      border-radius: 50%; animation: spin 0.75s linear infinite; flex-shrink: 0;
     }
     .spinner.sm { width: 18px; height: 18px; border-width: 2.5px; }
     @keyframes spin { to { transform: rotate(360deg); } }
     .loading-state {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 40px 16px;
-      color: var(--muted);
-      font-size: 0.9rem;
-      font-weight: 600;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 10px; padding: 40px 16px; color: var(--muted); font-size: 0.9rem; font-weight: 600;
     }
     .sync-banner {
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      border-radius: 12px;
-      padding: 10px 14px;
-      margin-bottom: 14px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 0.86rem;
+      background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px; padding: 10px 14px;
+      margin-bottom: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; font-size: 0.86rem;
     }
 
     .container { max-width: 1120px; margin: 16px auto; padding: 0 14px calc(96px + var(--safe-bottom)); min-width: 0; }
@@ -129,19 +92,9 @@
 
     .chip-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; min-width: 0; }
     .multi-btn, .target-btn {
-      border: 1px solid var(--border);
-      background: #fff;
-      padding: 6px 11px;
-      min-height: 34px;
-      border-radius: 8px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      opacity: 0.65;
-      max-width: 100%;
+      border: 1px solid var(--border); background: #fff; padding: 6px 11px; min-height: 34px;
+      border-radius: 8px; font-size: 0.82rem; font-weight: 600; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; opacity: 0.65; max-width: 100%;
     }
     .multi-btn span:last-child, .target-btn { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .multi-btn[draggable="true"] { cursor: grab; }
@@ -186,43 +139,22 @@
     .action-icon-btn.is-off { color: var(--muted); border-color: var(--border); background: #f1f5f9; }
     .action-icon-btn svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; }
 
-    /* Notizen */
     .notes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
     .note-card {
-      border: 1px solid rgba(15, 23, 42, 0.12);
-      border-radius: 14px;
-      padding: 14px;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      min-height: 130px;
-      transition: transform 0.12s, box-shadow 0.12s;
+      border: 1px solid rgba(15, 23, 42, 0.12); border-radius: 14px; padding: 14px; cursor: pointer;
+      display: flex; flex-direction: column; gap: 8px; min-height: 130px; transition: transform 0.12s, box-shadow 0.12s;
     }
     .note-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08); }
     .note-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
     .note-card-title { font-weight: 700; font-size: 1rem; overflow-wrap: anywhere; }
     .note-card-body {
-      font-size: 0.88rem;
-      white-space: pre-wrap;
-      overflow-wrap: anywhere;
-      display: -webkit-box;
-      -webkit-line-clamp: 6;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-      opacity: 0.88;
+      font-size: 0.88rem; white-space: pre-wrap; overflow-wrap: anywhere;
+      display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; opacity: 0.88;
     }
     .note-share-indicator {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 3px 7px;
-      border-radius: 999px;
-      font-size: 0.72rem;
-      font-weight: 700;
-      background: rgba(255, 255, 255, 0.7);
-      border: 1px solid rgba(15, 23, 42, 0.12);
-      flex-shrink: 0;
+      display: inline-flex; align-items: center; gap: 4px; padding: 3px 7px; border-radius: 999px;
+      font-size: 0.72rem; font-weight: 700; background: rgba(255, 255, 255, 0.7);
+      border: 1px solid rgba(15, 23, 42, 0.12); flex-shrink: 0;
     }
     .note-share-indicator svg { width: 13px; height: 13px; stroke: currentColor; fill: none; stroke-width: 2; }
     .note-settings-drawer { background: #f8fafc; border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-bottom: 12px; }
@@ -293,7 +225,6 @@
     .pill.draggable-item:active { cursor: grabbing; }
     .pill.group-pill { font-style: italic; }
     .pill.past-pill { opacity: 0.55; filter: saturate(0.45); }
-    .day-inline-box { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); }
 
     .todo-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
     .todo-col { background: #f8fafc; border: 1px solid var(--border); border-radius: 12px; padding: 10px; min-width: 0; }
@@ -361,7 +292,303 @@
     }
   </style>
 </head>
-<script>
+<body>
+  <header>
+    <div class="brand-icon-wrap" aria-label="Planer" title="Planer">
+      <svg viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="18" rx="2"/>
+        <line x1="3" y1="10" x2="21" y2="10"/>
+        <line x1="8" y1="2" x2="8" y2="6"/>
+        <line x1="16" y1="2" x2="16" y2="6"/>
+      </svg>
+    </div>
+    <div class="nav-group">
+      <button class="nav-btn active" data-section="calendar">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg>
+        <span>Kalender</span>
+      </button>
+      <button class="nav-btn" data-section="todos">
+        <svg viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span>To-dos</span>
+      </button>
+      <button class="nav-btn" data-section="notes">
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        <span>Notizen</span>
+      </button>
+    </div>
+    <div class="nav-right">
+      <div id="headerSpinner" class="spinner sm hidden" title="Synchronisiert…"></div>
+      <button class="nav-btn icon-only" data-section="settings" title="Einstellungen">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="container">
+    <div id="syncAccountBanner" class="sync-banner hidden">
+      <span><strong>Mit Google-E-Mail anmelden:</strong> Gib deine Google-E-Mail ein, damit alle Geräte synchron bleiben.</span>
+      <input id="bannerEmailInput" type="email" placeholder="deine@gmail.com" style="max-width:240px;padding:6px 10px;">
+      <button type="button" class="primary" style="padding:6px 12px;" onclick="connectGoogleEmailFromBanner()">Anmelden</button>
+    </div>
+
+    <section id="sec-calendar">
+      <div class="card">
+        <div class="toolbar">
+          <div class="row" style="margin:0;align-items:center;">
+            <button id="calPrevBtn" class="ghost" title="Zurück" onclick="shiftCalendar(-1)">←</button>
+            <strong id="calTitle"></strong>
+            <button id="calNextBtn" class="ghost" title="Vor" onclick="shiftCalendar(1)">→</button>
+            <button id="calTodayBtn" class="ghost" title="Zu heute springen" onclick="jumpToToday()">Heute</button>
+          </div>
+          <div class="icon-bar">
+            <button id="calMode-month" class="icon-btn active" title="Monatsansicht" onclick="setCalViewMode('month')"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg></button>
+            <button id="calMode-week" class="icon-btn" title="Wochenansicht" onclick="setCalViewMode('week')"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/><line x1="15" y1="4" x2="15" y2="20"/></svg></button>
+            <button id="calMode-day" class="icon-btn" title="Tagessicht" onclick="setCalViewMode('day')"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="12" y1="14" x2="12" y2="18"/></svg></button>
+            <button id="calMode-list" class="icon-btn" title="Listenansicht" onclick="setCalViewMode('list')"><svg viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1.5"/><circle cx="4" cy="12" r="1.5"/><circle cx="4" cy="18" r="1.5"/></svg></button>
+          </div>
+        </div>
+        <div class="chip-bar" id="calMultiFilterBar"></div>
+        <div id="calViewContainer"></div>
+      </div>
+    </section>
+
+    <section id="sec-todos" class="hidden">
+      <div class="card">
+        <div class="toolbar">
+          <div class="icon-bar">
+            <button id="todoMode-list" class="icon-btn active" title="Listenansicht" onclick="setTodoViewMode('list')"><svg viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1.5"/><circle cx="4" cy="12" r="1.5"/><circle cx="4" cy="18" r="1.5"/></svg></button>
+            <button id="todoMode-grid" class="icon-btn" title="Rasteransicht (Persönlich & Gruppen)" onclick="setTodoViewMode('grid')"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></button>
+            <button id="todoMode-compact" class="icon-btn" title="Kompaktansicht" onclick="setTodoViewMode('compact')"><svg viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg></button>
+          </div>
+          <select id="todoRangeSelect" class="range-select" title="Zeitraum für To-dos" onchange="setTodoRange(this.value)">
+            <option value="today">Heute</option>
+            <option value="3d" selected>3 Tage</option>
+            <option value="7d">7 Tage</option>
+            <option value="14d">14 Tage</option>
+            <option value="30d">30 Tage</option>
+            <option value="all">Alles</option>
+          </select>
+        </div>
+        <div class="chip-bar" id="todoMultiFilterBar"></div>
+        <div id="todoViewContainer"></div>
+        <div id="todoCompletedContainer" class="completed-section"></div>
+      </div>
+    </section>
+
+    <section id="sec-notes" class="hidden">
+      <div class="card">
+        <div class="toolbar">
+          <h3 style="margin:0;">Notizen</h3>
+          <button type="button" class="primary" onclick="openNoteModal('')">+ Neue Notiz</button>
+        </div>
+        <div id="notesGridContainer"></div>
+      </div>
+    </section>
+
+    <section id="sec-settings" class="hidden">
+      <div class="settings-grid-2">
+        <div class="card">
+          <h3 style="margin:0 0 10px;">Profil &amp; Darstellung</h3>
+          <div id="accountSyncBadge" class="item-meta" style="margin-bottom:8px;">Synchronisation wird geprüft…</div>
+          <div class="row" style="align-items:center;">
+            <input id="settingsEmailInput" type="email" placeholder="Google-E-Mail für Geräte-Sync">
+            <button class="primary" onclick="saveSyncEmail()">Anmelden</button>
+          </div>
+          <div class="row" style="align-items:center;">
+            <input id="settingsNameInput" placeholder="Username" oninput="onSettingsNameInput(this.value)">
+            <button class="ghost" onclick="saveProfile()">Speichern</button>
+          </div>
+          <div class="switch-row">
+            <span>Standardfarbe für neue Kalender &amp; Termine</span>
+            <div id="defaultCalendarColorSlot"></div>
+          </div>
+          <div id="settingsInitialsPreview" class="item-meta" style="margin:6px 0;"></div>
+          <div class="switch-row">
+            <span>Erledigte To-dos ausgegraut anzeigen</span>
+            <input id="optGrayedCompletedTodos" type="checkbox" checked onchange="updateGrayedPrefs()">
+          </div>
+          <div class="switch-row">
+            <span>Vergangene Kalendereinträge ausgegraut anzeigen</span>
+            <input id="optGrayedPastEvents" type="checkbox" checked onchange="updateGrayedPrefs()">
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 10px;">Kalender &amp; To-do-Listen</h3>
+          <div class="row" style="align-items:center;">
+            <input id="newPersonalCalNameInput" placeholder="Neuer eigener Kalender">
+            <div id="newPersonalCalColorSlot"></div>
+            <button class="primary" onclick="handleCreatePersonalCalendar()">Anlegen</button>
+          </div>
+          <div class="row" style="align-items:center;margin-bottom:12px;">
+            <input id="newTodoListNameInput" placeholder="Neue To-do-Liste">
+            <div id="newTodoListColorSlot"></div>
+            <button class="primary" onclick="handleCreateTodoList()">Anlegen</button>
+          </div>
+          <div id="settingsVisibilityAndPersonalList"></div>
+        </div>
+      </div>
+
+      <div class="settings-grid-2">
+        <div class="card">
+          <h3 style="margin:0 0 10px;">Externe ICS-Kalender</h3>
+          <div class="row" style="align-items:center;">
+            <input id="newExtCalNameInput" placeholder="Name (z. B. FC Bayern)">
+            <div id="newExtCalColorSlot"></div>
+          </div>
+          <div class="row" style="align-items:center;margin-bottom:12px;">
+            <input id="newExtCalUrlInput" placeholder="https://... .ics oder webcal://...">
+            <button class="primary" onclick="handleAddExternalCalendar()">Importieren</button>
+          </div>
+          <div id="settingsExternalCalendarsList"></div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 10px;">Gruppenkalender</h3>
+          <div class="row" style="align-items:center;margin-bottom:12px;">
+            <input id="newGroupNameInput" placeholder="Neuer Gruppenkalender">
+            <div id="newGroupColorSlot"></div>
+            <button class="primary" onclick="handleCreateGroup()">Anlegen</button>
+          </div>
+          <div id="settingsGroupsList"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <button class="fab-plus" title="Neuen Eintrag anlegen" onclick="openCreateModal()">+</button>
+
+  <div id="entryModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="row" style="justify-content:space-between;align-items:center;">
+        <h3 id="modalHeading" style="margin:0;">Neuer Eintrag</h3>
+        <button class="ghost" onclick="closeEntryModal()">✕</button>
+      </div>
+      <input id="modalItemType" type="hidden" value="event">
+      <input id="modalEditingId" type="hidden" value="">
+      <input id="modalOccStartDate" type="hidden" value="">
+
+      <div id="quickMoveBox" class="quick-move-box hidden">
+        <div id="quickMoveLabel" class="item-meta" style="margin:0;font-weight:700;color:var(--text);">Schnell verschieben</div>
+        <div id="quickMoveButtons" class="quick-move-btns"></div>
+      </div>
+
+      <div class="chip-bar" id="modalTargetButtons" style="margin-bottom:10px;"></div>
+      <div class="row"><input id="modalTitle" placeholder="Titel"></div>
+
+      <div id="modalSubTodosBox" class="subtodo-modal-box hidden">
+        <div class="item-meta" style="margin-bottom:6px;font-weight:700;color:var(--text);">Unterpunkte (direkt umbenennen &amp; sortieren)</div>
+        <div class="row" style="margin-bottom:0;align-items:center;">
+          <input id="subTodoInput" placeholder="Neuer Unterpunkt..." onkeydown="if(event.key==='Enter'){event.preventDefault();addSubTodoFromInput();}">
+          <button type="button" class="primary" title="Unterpunkt hinzufügen" onclick="addSubTodoFromInput()">+</button>
+        </div>
+        <div id="subTodoDraftList" class="subtodo-list"></div>
+      </div>
+
+      <div class="row">
+        <div class="field-pair"><span class="field-label">Von</span><input id="modalDate" type="date" onchange="onStartDateChange()"></div>
+        <div id="modalEndDatePair" class="field-pair"><span class="field-label">Bis</span><input id="modalEndDate" type="date"></div>
+      </div>
+      <div class="row">
+        <div class="field-pair"><span class="field-label">Von</span><input id="modalTime" type="time"></div>
+        <div class="field-pair"><span class="field-label">Bis</span><input id="modalEndTime" type="time"></div>
+      </div>
+      <div class="row" style="align-items:center;">
+        <span class="item-meta" style="margin:0;">Farbe:</span>
+        <div id="modalColorSlot"></div>
+      </div>
+
+      <div class="card" style="padding:12px;margin:10px 0;background:#f8fafc;">
+        <div class="item-meta" style="margin-bottom:6px;font-weight:700;color:var(--text);">Wiederholung (ohne Enddatum = endlos)</div>
+        <div class="row" style="margin-bottom:0;">
+          <select id="repType" onchange="onRepeatTypeChange()">
+            <option value="none">Einmalig</option>
+            <option value="daily">Täglich</option>
+            <option value="weekly">Nach Wochentag (wöchentlich)</option>
+            <option value="monthly_day">An bestimmtem Tag des Monats</option>
+            <option value="monthly_nth_weekday">Am X. Wochentag im Monat</option>
+            <option value="yearly">Jährlich</option>
+          </select>
+        </div>
+        <div id="repWeeklyBox" class="hidden" style="margin-top:8px;">
+          <div class="dow-chips" id="repWeekdayChips">
+            <button type="button" class="dow-chip" data-dow="1" onclick="toggleWeekdayChip(this)">Mo</button>
+            <button type="button" class="dow-chip" data-dow="2" onclick="toggleWeekdayChip(this)">Di</button>
+            <button type="button" class="dow-chip" data-dow="3" onclick="toggleWeekdayChip(this)">Mi</button>
+            <button type="button" class="dow-chip" data-dow="4" onclick="toggleWeekdayChip(this)">Do</button>
+            <button type="button" class="dow-chip" data-dow="5" onclick="toggleWeekdayChip(this)">Fr</button>
+            <button type="button" class="dow-chip" data-dow="6" onclick="toggleWeekdayChip(this)">Sa</button>
+            <button type="button" class="dow-chip" data-dow="0" onclick="toggleWeekdayChip(this)">So</button>
+          </div>
+        </div>
+        <div id="repMonthlyDayBox" class="row hidden" style="margin-top:8px;margin-bottom:0;">
+          <input id="repDayOfMonth" type="number" min="1" max="31" placeholder="Tag im Monat (1–31)">
+        </div>
+        <div id="repNthWeekdayBox" class="row hidden" style="margin-top:8px;margin-bottom:0;">
+          <select id="repNth"><option value="1">1.</option><option value="2">2.</option><option value="3">3.</option><option value="4">4.</option><option value="-1">Letzter</option></select>
+          <select id="repNthWeekday"><option value="1">Montag</option><option value="2">Dienstag</option><option value="3">Mittwoch</option><option value="4">Donnerstag</option><option value="5">Freitag</option><option value="6">Samstag</option><option value="0">Sonntag</option></select>
+        </div>
+        <div id="repEndDateBox" class="row hidden" style="margin-top:8px;margin-bottom:0;align-items:center;">
+          <span class="item-meta" style="margin:0;">Enddatum (leer = endlos):</span>
+          <input id="repEndDate" type="date">
+        </div>
+      </div>
+
+      <div class="row"><input id="modalNotes" placeholder="Notiz (optional)"></div>
+      <div class="modal-actions">
+        <button type="button" id="modalDeleteBtn" class="danger hidden" onclick="deleteEntryFromModal()">Löschen</button>
+        <button type="button" class="primary" onclick="submitEntryModal()">Speichern</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="noteModal" class="modal-backdrop hidden">
+    <div id="noteModalCard" class="modal-card">
+      <div class="row" style="justify-content:space-between;align-items:center;">
+        <h3 id="noteModalHeading" style="margin:0;">Notiz</h3>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button type="button" id="noteGearBtn" class="action-icon-btn" title="Notiz-Einstellungen (Farbe & Teilen)" onclick="toggleNoteSettingsDrawer()">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </button>
+          <button type="button" class="ghost" onclick="closeNoteModal()">✕</button>
+        </div>
+      </div>
+      <input id="noteEditingId" type="hidden" value="">
+      <div id="noteSettingsDrawer" class="note-settings-drawer hidden">
+        <div class="row" style="align-items:center;justify-content:space-between;margin-bottom:8px;">
+          <span class="item-meta" style="margin:0;font-weight:700;color:var(--text);">Notiz-Farbe</span>
+          <div id="noteColorSlot"></div>
+        </div>
+        <div id="noteShareUsersBox"></div>
+      </div>
+      <div class="row"><input id="noteTitleInput" placeholder="Überschrift"></div>
+      <div class="row"><textarea id="noteContentInput" placeholder="Notizinhalt…"></textarea></div>
+      <div class="modal-actions">
+        <button type="button" id="noteDeleteBtn" class="danger hidden" onclick="deleteNoteFromModal()">Löschen</button>
+        <button type="button" class="primary" onclick="submitNoteModal()">Speichern</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="customColorModal" class="modal-backdrop hidden" style="z-index:55;">
+    <div class="modal-card" style="max-width:340px;">
+      <div class="row" style="justify-content:space-between;align-items:center;">
+        <h3 style="margin:0;">Eigene Farbe</h3>
+        <button class="ghost" onclick="closeCustomColorModal()">✕</button>
+      </div>
+      <div class="row" style="align-items:center;margin-top:8px;">
+        <input id="customColorPicker" type="color" value="#f97316">
+        <input id="customColorName" placeholder="Name (optional)">
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="primary" onclick="confirmCustomColor()">Übernehmen</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+  <script>
     const API_URL = "https://script.google.com/macros/s/AKfycbxzqiqzlC2URgGOt2Sc3kGmGHyCwBt0U7u40soijmLRAozhOke1mhTIi5X8ae-o4mJkCg/exec";
     const GITHUB_APP_URL = "https://marxmei.github.io/haushaltsplaner-app/";
 
@@ -420,17 +647,10 @@
         if (typeof onFailure === 'function') onFailure({ message: msg });
         else showToast(msg);
       };
-
       const sep = API_URL.indexOf('?') === -1 ? '?' : '&';
-      const url = API_URL + sep +
-        'action=' + encodeURIComponent(String(action || 'init')) +
-        '&args=' + encodeURIComponent(JSON.stringify(payloadArgs));
-
+      const url = API_URL + sep + 'action=' + encodeURIComponent(String(action || 'init')) + '&args=' + encodeURIComponent(JSON.stringify(payloadArgs));
       fetch(url, { method: 'GET' })
-        .then(res => {
-          if (!res.ok) throw new Error('HTTP ' + res.status);
-          return res.json();
-        })
+        .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
         .then(json => {
           setLoadingState(-1);
           if (!json || !json.ok) throw new Error((json && json.error) || 'Backend-Fehler');
@@ -513,14 +733,8 @@
 
     function applyFaviconAndManifest() {
       let link = document.getElementById('dynamicFavicon') || document.querySelector("link[rel~='icon']");
-      if (!link) {
-        link = document.createElement('link');
-        link.id = 'dynamicFavicon';
-        link.rel = 'icon';
-        document.head.appendChild(link);
-      }
-      link.type = 'image/png';
-      link.href = DEFAULT_FAVICON_URL;
+      if (!link) { link = document.createElement('link'); link.id = 'dynamicFavicon'; link.rel = 'icon'; document.head.appendChild(link); }
+      link.type = 'image/png'; link.href = DEFAULT_FAVICON_URL;
       const touchIcon = document.getElementById('appleTouchIcon');
       if (touchIcon) touchIcon.href = DEFAULT_FAVICON_URL;
       const manifestLink = document.getElementById('dynamicManifest');
@@ -528,96 +742,60 @@
     }
 
     function renderVisibilityIconSvg(isHidden) {
-      if (isHidden) {
-        return '<svg viewBox="0 0 24 24"><path d="M17.94 17.94A10.94 10.94 0 0 1 12 20c-7 0-11-8-11-8a21.77 21.77 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/></svg>';
-      }
+      if (isHidden) return '<svg viewBox="0 0 24 24"><path d="M17.94 17.94A10.94 10.94 0 0 1 12 20c-7 0-11-8-11-8a21.77 21.77 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/></svg>';
       return '<svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>';
     }
-    function renderShareIconSvg() {
-      return '<svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>';
-    }
-    function renderLinkCopyIconSvg() {
-      return '<svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>';
-    }
-    function renderVisibilityButton(key, isHidden) {
-      return '<button type="button" class="action-icon-btn ' + (isHidden ? 'is-off' : '') + '" title="' + (isHidden ? 'Einblenden' : 'Ausblenden') + '" onclick="toggleCalendarVisibility(\'' + escapeAttr(key) + '\')">' + renderVisibilityIconSvg(isHidden) + '</button>';
-    }
-    function renderShareIconButton(panelKey, isOpen, titleText) {
-      return '<button type="button" class="action-icon-btn ' + (isOpen ? 'active-share' : '') + '" title="' + escapeAttr(titleText || 'Teilen') + '" onclick="toggleSharePanel(\'' + escapeAttr(panelKey) + '\')">' + renderShareIconSvg() + '</button>';
-    }
-    function renderLinkCopyIconButton(url, titleText) {
-      return '<button type="button" class="action-icon-btn" title="' + escapeAttr(titleText || 'Link kopieren') + '" onclick="copyTextToClipboard(\'' + escapeAttr(url) + '\', \'Link kopiert\')">' + renderLinkCopyIconSvg() + '</button>';
-    }
+    function renderShareIconSvg() { return '<svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>'; }
+    function renderLinkCopyIconSvg() { return '<svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>'; }
+    function renderVisibilityButton(key, isHidden) { return '<button type="button" class="action-icon-btn ' + (isHidden ? 'is-off' : '') + '" title="' + (isHidden ? 'Einblenden' : 'Ausblenden') + '" onclick="toggleCalendarVisibility(\'' + escapeAttr(key) + '\')">' + renderVisibilityIconSvg(isHidden) + '</button>'; }
+    function renderShareIconButton(panelKey, isOpen, titleText) { return '<button type="button" class="action-icon-btn ' + (isOpen ? 'active-share' : '') + '" title="' + escapeAttr(titleText || 'Teilen') + '" onclick="toggleSharePanel(\'' + escapeAttr(panelKey) + '\')">' + renderShareIconSvg() + '</button>'; }
+    function renderLinkCopyIconButton(url, titleText) { return '<button type="button" class="action-icon-btn" title="' + escapeAttr(titleText || 'Link kopieren') + '" onclick="copyTextToClipboard(\'' + escapeAttr(url) + '\', \'Link kopiert\')">' + renderLinkCopyIconSvg() + '</button>'; }
 
-    function getUserTimezone() {
-      try { return Intl.DateTimeFormat().resolvedOptions().timeZone || 'Europe/Berlin'; }
-      catch (e) { return 'Europe/Berlin'; }
-    }
-
+    function getUserTimezone() { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || 'Europe/Berlin'; } catch (e) { return 'Europe/Berlin'; } }
     function todayIso() {
       if (state && state.todayIso) return state.todayIso;
       const parts = new Intl.DateTimeFormat('en-CA', { timeZone: getUserTimezone(), year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
       return parts.find(p => p.type === 'year').value + '-' + parts.find(p => p.type === 'month').value + '-' + parts.find(p => p.type === 'day').value;
     }
-
     function addDaysIso(baseIso, days) {
       const p = String(baseIso || '').split('-').map(Number);
       if (p.length !== 3) return String(baseIso || '');
       const d = new Date(Date.UTC(p[0], p[1] - 1, p[2] + Number(days || 0)));
       return d.getUTCFullYear() + '-' + String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + String(d.getUTCDate()).padStart(2, '0');
     }
-
-    function getWeekdayUtc(iso) {
-      const p = String(iso || '').split('-').map(Number);
-      return new Date(Date.UTC(p[0], p[1] - 1, p[2])).getUTCDay();
-    }
-
+    function getWeekdayUtc(iso) { const p = String(iso || '').split('-').map(Number); return new Date(Date.UTC(p[0], p[1] - 1, p[2])).getUTCDay(); }
     function getReadableTextColor(bgHex) {
       if (!isHexColor(bgHex)) return '#0f172a';
-      const r = parseInt(bgHex.slice(1, 3), 16) / 255;
-      const g = parseInt(bgHex.slice(3, 5), 16) / 255;
-      const b = parseInt(bgHex.slice(5, 7), 16) / 255;
+      const r = parseInt(bgHex.slice(1, 3), 16) / 255, g = parseInt(bgHex.slice(3, 5), 16) / 255, b = parseInt(bgHex.slice(5, 7), 16) / 255;
       return (0.2126 * r + 0.7152 * g + 0.0722 * b) > 0.58 ? '#0f172a' : '#ffffff';
     }
-
     function getInitials(name) {
       const parts = sanitizeClientCleanName(name, '').split(/\s+/).filter(Boolean);
       if (!parts.length) return 'DU';
-      if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
-      return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+      return parts.length === 1 ? parts[0].slice(0, 2).toUpperCase() : (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
     }
-
-function showToast(msg) {
-      console.error('[App-Fehler]', msg);
+    function showToast(msg) {
+      console.log('[Toast]', msg);
       const el = document.getElementById('toast');
       if (!el) return;
       el.textContent = msg;
       el.classList.add('show');
       setTimeout(() => el.classList.remove('show'), 2600);
     }
-
     function copyTextToClipboard(text, okMsg) {
-      const val = String(text || '');
-      if (!val) return showToast('Kein Link vorhanden');
-      if (navigator && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
-        navigator.clipboard.writeText(val).then(() => showToast(okMsg || 'Kopiert')).catch(() => fallbackCopy(val, okMsg));
-      } else fallbackCopy(val, okMsg);
+      const val = String(text || ''); if (!val) return showToast('Kein Link vorhanden');
+      if (navigator && navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(val).then(() => showToast(okMsg || 'Kopiert')).catch(() => fallbackCopy(val, okMsg));
+      else fallbackCopy(val, okMsg);
     }
-
     function fallbackCopy(val, okMsg) {
-      const ta = document.createElement('textarea');
-      ta.value = val; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      const ta = document.createElement('textarea'); ta.value = val; ta.style.position = 'fixed'; ta.style.opacity = '0';
       document.body.appendChild(ta); ta.select();
       try { document.execCommand('copy'); showToast(okMsg || 'Kopiert'); } catch (e) { showToast('Kopieren fehlgeschlagen'); }
       document.body.removeChild(ta);
     }
 
     function getStoredEmail() { return (localStorage.getItem('hp_googleEmail') || '').trim().toLowerCase(); }
-    function getActiveEmail() {
-      const srvEmail = String((state && state.user && state.user.email) || '').trim().toLowerCase();
-      return srvEmail || getStoredEmail() || '';
-    }
-
+    function getActiveEmail() { return String((state && state.user && state.user.email) || getStoredEmail() || '').trim().toLowerCase(); }
     function getEffectiveGoogleAccountId() {
       const email = getActiveEmail();
       if (email && email.indexOf('@') > 0) return 'gacct_' + email.replace(/[^a-z0-9@._-]/g, '_');
@@ -626,7 +804,6 @@ function showToast(msg) {
       if (!id) { id = 'usr_' + Math.random().toString(36).slice(2, 10); localStorage.setItem('hp_userId', id); }
       return id;
     }
-
     function getUserId() { return getEffectiveGoogleAccountId(); }
 
     function connectGoogleEmail(rawEmail) {
@@ -643,45 +820,31 @@ function showToast(msg) {
 
     function buildDirectShareUrl(kind) {
       const base = WEB_APP_URL || GITHUB_APP_URL;
-      if (!base) return '';
-      const sep = base.indexOf('?') === -1 ? '?' : '&';
-      return base + sep + 'shareUser=' + encodeURIComponent(getUserId()) + '&shareKind=' + encodeURIComponent(kind || 'calendar');
+      return base ? (base + (base.indexOf('?') === -1 ? '?' : '&') + 'shareUser=' + encodeURIComponent(getUserId()) + '&shareKind=' + encodeURIComponent(kind || 'calendar')) : '';
     }
-
     function getCurrentCleanUsername() {
       const inputEl = document.getElementById('settingsNameInput');
-      const rawInput = inputEl ? inputEl.value : '';
       const email = getActiveEmail();
-      const fallback = email ? email.split('@')[0] : 'Nutzer';
-      return sanitizeClientCleanName(rawInput, sanitizeClientCleanName(state && state.user && state.user.name, fallback));
+      return sanitizeClientCleanName(inputEl ? inputEl.value : '', sanitizeClientCleanName(state && state.user && state.user.name, email ? email.split('@')[0] : 'Nutzer'));
     }
 
     function buildSyncPayload(patch) {
       return Object.assign({
-        name: getCurrentCleanUsername(),
-        calViewMode, todoViewMode, todoRange,
+        name: getCurrentCleanUsername(), calViewMode, todoViewMode, todoRange,
         showGrayedCompletedTodos, showGrayedPastEvents,
         defaultCalendarColor, defaultTodoColor, holidayColor, customColors,
-        hiddenCalendarKeys: Array.from(hiddenCalendarKeys),
-        calendarButtonOrder,
-        calSelectedKeys: Array.from(calSelectedKeys),
-        todoSelectedKeys: Array.from(todoSelectedKeys),
-        externalCalendars: state.externalCalendars || [],
-        personalCalendars: state.personalCalendars || [],
-        todoLists: state.todoLists || [],
-        sharedCalendarUsers: state.sharedCalendarUsers || [],
-        sharedTodoUsers: state.sharedTodoUsers || []
+        hiddenCalendarKeys: Array.from(hiddenCalendarKeys), calendarButtonOrder,
+        calSelectedKeys: Array.from(calSelectedKeys), todoSelectedKeys: Array.from(todoSelectedKeys),
+        externalCalendars: state.externalCalendars || [], personalCalendars: state.personalCalendars || [],
+        todoLists: state.todoLists || [], sharedCalendarUsers: state.sharedCalendarUsers || [], sharedTodoUsers: state.sharedTodoUsers || []
       }, patch || {});
     }
 
     function persistSettingsToBackend(patch, immediate) {
       const payload = buildSyncPayload(patch);
       if (syncDebounceTimer) { clearTimeout(syncDebounceTimer); syncDebounceTimer = null; }
-      const runSave = () => {
-        apiCall('saveSettings', [getUserId(), payload, getUserTimezone()], s => { if (s && s.user) onStateLoaded(s); }, err => showToast(err.message));
-      };
-      if (immediate) runSave();
-      else syncDebounceTimer = setTimeout(runSave, 220);
+      const runSave = () => apiCall('saveSettings', [getUserId(), payload, getUserTimezone()], s => { if (s && s.user) onStateLoaded(s); }, err => showToast(err.message));
+      if (immediate) runSave(); else syncDebounceTimer = setTimeout(runSave, 220);
     }
 
     function onSettingsNameInput(val) { updateInitialsPreview(sanitizeClientCleanName(val, '')); }
@@ -701,7 +864,7 @@ function showToast(msg) {
       }
     }
 
-function renderLoadingPlaceholders() {
+    function renderLoadingPlaceholders() {
       const cal = document.getElementById('calViewContainer');
       if (cal) cal.innerHTML = renderLoadingHtml('Kalender wird geladen…');
       const todo = document.getElementById('todoViewContainer');
@@ -711,63 +874,35 @@ function renderLoadingPlaceholders() {
     }
 
     function initMainNav() {
-      document.addEventListener('click', (ev) => {
-        if (!ev.target.closest('.color-picker-wrap') && openColorPickerKey !== null) {
-          openColorPickerKey = null;
-          renderAllColorPickers();
-        }
+      document.addEventListener('click', ev => {
+        if (!ev.target.closest('.color-picker-wrap') && openColorPickerKey !== null) { openColorPickerKey = null; renderAllColorPickers(); }
       });
-
       document.querySelectorAll('.nav-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
           btn.classList.add('active');
           const sec = btn.dataset.section;
-          ['calendar', 'todos', 'notes', 'settings'].forEach(name => {
-            document.getElementById('sec-' + name).classList.toggle('hidden', name !== sec);
-          });
+          ['calendar', 'todos', 'notes', 'settings'].forEach(name => document.getElementById('sec-' + name).classList.toggle('hidden', name !== sec));
           document.querySelector('.fab-plus').classList.toggle('hidden', sec === 'settings');
           if (!hasLoadedOnce) { renderLoadingPlaceholders(); return; }
-          if (sec === 'settings') {
-            renderAccountSyncStatus();
-            renderSettingsVisibilityAndPersonal();
-            renderExternalCalendarsSettings();
-            renderSettingsGroups();
-            renderAllColorPickers();
-          } else if (sec === 'todos') {
-            renderMultiSelectBars();
-            renderTodos();
-          } else if (sec === 'notes') {
-            renderNotes();
-          } else if (sec === 'calendar') {
-            renderMultiSelectBars();
-            renderCalendar();
-          }
+          if (sec === 'settings') { renderAccountSyncStatus(); renderSettingsVisibilityAndPersonal(); renderExternalCalendarsSettings(); renderSettingsGroups(); renderAllColorPickers(); }
+          else if (sec === 'todos') { renderMultiSelectBars(); renderTodos(); }
+          else if (sec === 'notes') { renderNotes(); }
+          else if (sec === 'calendar') { renderMultiSelectBars(); renderCalendar(); }
         });
       });
-
       window.addEventListener('resize', () => { if (hasLoadedOnce && calViewMode === 'month') renderCalendar(); });
     }
 
     function loadInitialAppData() {
-      apiCall(
-        'init',
-        [{
-          userId: getEffectiveGoogleAccountId(),
-          email: getStoredEmail(),
-          name: '',
-          timezone: getUserTimezone(),
-          groupId: INITIAL_GROUP_ID,
-          inviteCode: INITIAL_INVITE_CODE,
-          shareUserId: INITIAL_SHARE_USER,
-          shareKind: INITIAL_SHARE_KIND
-        }],
-        onStateLoaded,
-        err => {
-          showToast(err.message);
-          document.getElementById('calViewContainer').innerHTML = '<div class="item-meta">Fehler beim Laden: ' + escapeHtml(err.message) + '</div>';
-        }
-      );
+      apiCall('init', [{
+        userId: getEffectiveGoogleAccountId(), email: getStoredEmail(), name: '', timezone: getUserTimezone(),
+        groupId: INITIAL_GROUP_ID, inviteCode: INITIAL_INVITE_CODE, shareUserId: INITIAL_SHARE_USER, shareKind: INITIAL_SHARE_KIND
+      }], onStateLoaded, err => {
+        showToast(err.message);
+        const cal = document.getElementById('calViewContainer');
+        if (cal) cal.innerHTML = '<div class="item-meta">Fehler beim Laden: ' + escapeHtml(err.message) + '</div>';
+      });
     }
 
     function boot() {
@@ -787,8 +922,7 @@ function renderLoadingPlaceholders() {
       hasLoadedOnce = true;
       state = Object.assign({}, state, newState);
       const email = getActiveEmail();
-      const fallbackUser = email ? email.split('@')[0] : 'Nutzer';
-      const cleanUserName = sanitizeClientCleanName(newState.user && newState.user.name, fallbackUser);
+      const cleanUserName = sanitizeClientCleanName(newState.user && newState.user.name, email ? email.split('@')[0] : 'Nutzer');
       state.user = Object.assign({}, state.user || {}, newState.user || {}, { email: email, name: cleanUserName });
 
       const s = newState.userSettings || {};
@@ -805,9 +939,7 @@ function renderLoadingPlaceholders() {
       if (Array.isArray(s.calendarButtonOrder)) calendarButtonOrder = s.calendarButtonOrder;
       if (Array.isArray(s.externalCalendars)) state.externalCalendars = s.externalCalendars;
       if (Array.isArray(s.personalCalendars) && s.personalCalendars.length) {
-        state.personalCalendars = s.personalCalendars.map((c, idx) => Object.assign({}, c, {
-          name: sanitizeClientCleanName(c && c.name, idx === 0 ? 'Mein Kalender' : ('Kalender ' + (idx + 1)))
-        }));
+        state.personalCalendars = s.personalCalendars.map((c, idx) => Object.assign({}, c, { name: sanitizeClientCleanName(c && c.name, idx === 0 ? 'Mein Kalender' : ('Kalender ' + (idx + 1))) }));
       }
       if (Array.isArray(s.todoLists) && s.todoLists.length) state.todoLists = s.todoLists;
       else state.todoLists = [{ listId: 'default', name: 'Meine To-dos', color: defaultTodoColor }];
@@ -832,45 +964,27 @@ function renderLoadingPlaceholders() {
         (state.externalCalendars || []).forEach(c => calSelectedKeys.add('ext:' + c.id));
         (state.groups || []).forEach(g => calSelectedKeys.add('group:' + g.groupId));
       }
-
       if (Array.isArray(s.todoSelectedKeys) && s.todoSelectedKeys.length) {
         todoSelectedKeys = new Set(s.todoSelectedKeys.map(k => k === 'personal' ? 'tlist:default' : k));
       } else {
         todoSelectedKeys = new Set(state.todoLists.map(l => 'tlist:' + l.listId).concat((state.groups || []).map(g => 'group:' + g.groupId)));
       }
 
-      renderAccountSyncStatus();
-      renderMultiSelectBars();
-      renderModalTargetButtons();
-      renderCalendar();
-      renderTodos();
-      renderNotes();
-      renderSettingsVisibilityAndPersonal();
-      renderExternalCalendarsSettings();
-      renderSettingsGroups();
-      renderAllColorPickers();
+      renderAccountSyncStatus(); renderMultiSelectBars(); renderModalTargetButtons();
+      renderCalendar(); renderTodos(); renderNotes();
+      renderSettingsVisibilityAndPersonal(); renderExternalCalendarsSettings(); renderSettingsGroups(); renderAllColorPickers();
     }
 
     function updateInitialsPreview(name) {
       const el = document.getElementById('settingsInitialsPreview');
-      if (!el) return;
-      const n = sanitizeClientCleanName(name, '');
-      el.textContent = n ? ('Kürzel: ' + getInitials(n)) : '';
+      if (el) el.textContent = name ? ('Kürzel: ' + getInitials(name)) : '';
     }
 
     function getAllCalendarCatalogItems() {
-      const pCals = Array.isArray(state.personalCalendars) && state.personalCalendars.length
-        ? state.personalCalendars
-        : [{ calId: 'default', name: 'Mein Kalender', color: defaultCalendarColor }];
+      const pCals = Array.isArray(state.personalCalendars) && state.personalCalendars.length ? state.personalCalendars : [{ calId: 'default', name: 'Mein Kalender', color: defaultCalendarColor }];
       const items = [];
-      if (pCals.length <= 1) {
-        items.push({ key: 'personal', label: sanitizeClientCleanName(pCals[0].name, 'Mein Kalender'), title: sanitizeClientCleanName(pCals[0].name, 'Mein Kalender'), color: pCals[0].color || defaultCalendarColor, showInCalendarBar: true });
-      } else {
-        pCals.forEach((c, idx) => {
-          const cleanName = sanitizeClientCleanName(c.name, idx === 0 ? 'Mein Kalender' : ('Kalender ' + (idx + 1)));
-          items.push({ key: 'pcal:' + c.calId, label: cleanName, title: cleanName, color: c.color || defaultCalendarColor, showInCalendarBar: true });
-        });
-      }
+      if (pCals.length <= 1) items.push({ key: 'personal', label: sanitizeClientCleanName(pCals[0].name, 'Mein Kalender'), title: sanitizeClientCleanName(pCals[0].name, 'Mein Kalender'), color: pCals[0].color || defaultCalendarColor, showInCalendarBar: true });
+      else pCals.forEach((c, idx) => items.push({ key: 'pcal:' + c.calId, label: sanitizeClientCleanName(c.name, 'Kalender ' + (idx + 1)), title: sanitizeClientCleanName(c.name, 'Kalender ' + (idx + 1)), color: c.color || defaultCalendarColor, showInCalendarBar: true }));
       items.push({ key: TODO_CAL_KEY, label: 'To-dos', title: 'To-dos im Kalender anzeigen', color: defaultTodoColor, showInCalendarBar: true });
       items.push({ key: HOLIDAY_CAL_KEY, label: 'Deutsche Feiertage', title: 'Gesetzliche Feiertage (Deutschland)', color: holidayColor, showInCalendarBar: true });
       (state.externalCalendars || []).forEach(ext => items.push({ key: 'ext:' + ext.id, label: ext.name || 'Externer Kalender', title: ext.name || 'Externer Kalender', color: ext.color || '#0d9488', showInCalendarBar: true }));
@@ -913,42 +1027,25 @@ function renderLoadingPlaceholders() {
     function onCalFilterDragOver(ev, el) { if (!draggedCalFilterKey) return; ev.preventDefault(); if (el) el.classList.add('drop-target-hover'); }
     function onCalFilterDragLeave(el) { if (el) el.classList.remove('drop-target-hover'); }
     function onCalFilterDrop(ev, targetKey, el) {
-      ev.preventDefault();
-      if (ev.stopPropagation) ev.stopPropagation();
-      if (el) el.classList.remove('drop-target-hover');
+      ev.preventDefault(); if (ev.stopPropagation) ev.stopPropagation(); if (el) el.classList.remove('drop-target-hover');
       const srcKey = draggedCalFilterKey; draggedCalFilterKey = null;
       if (!srcKey || !targetKey || srcKey === targetKey) return;
       const keys = getOrderedVisibleCalendarButtons().map(x => x.key);
       const fromIdx = keys.indexOf(srcKey), toIdx = keys.indexOf(targetKey);
       if (fromIdx === -1 || toIdx === -1) return;
-      const [moved] = keys.splice(fromIdx, 1);
-      keys.splice(toIdx, 0, moved);
-      const allKeys = getAllCalendarCatalogItems().map(x => x.key);
-      calendarButtonOrder = keys.concat(allKeys.filter(k => keys.indexOf(k) === -1));
-      persistSettingsToBackend({ calendarButtonOrder }, true);
-      renderMultiSelectBars();
-      showToast('Reihenfolge synchronisiert');
+      const [moved] = keys.splice(fromIdx, 1); keys.splice(toIdx, 0, moved);
+      calendarButtonOrder = keys.concat(getAllCalendarCatalogItems().map(x => x.key).filter(k => keys.indexOf(k) === -1));
+      persistSettingsToBackend({ calendarButtonOrder }, true); renderMultiSelectBars(); showToast('Reihenfolge synchronisiert');
     }
 
     function toggleCalendarVisibility(key) {
       if (hiddenCalendarKeys.has(key)) { hiddenCalendarKeys.delete(key); calSelectedKeys.add(key); todoSelectedKeys.add(key); showToast('Eingeblendet & synchronisiert'); }
       else { hiddenCalendarKeys.add(key); calSelectedKeys.delete(key); todoSelectedKeys.delete(key); showToast('Ausgeblendet & synchronisiert'); }
       persistSettingsToBackend({ hiddenCalendarKeys: Array.from(hiddenCalendarKeys), calSelectedKeys: Array.from(calSelectedKeys), todoSelectedKeys: Array.from(todoSelectedKeys) }, true);
-      renderMultiSelectBars(); renderCalendar(); renderTodos();
-      renderSettingsVisibilityAndPersonal(); renderExternalCalendarsSettings(); renderSettingsGroups(); renderAllColorPickers();
+      renderMultiSelectBars(); renderCalendar(); renderTodos(); renderSettingsVisibilityAndPersonal(); renderExternalCalendarsSettings(); renderSettingsGroups(); renderAllColorPickers();
     }
-
-    function toggleCalFilterKey(key) {
-      if (calSelectedKeys.has(key)) calSelectedKeys.delete(key); else calSelectedKeys.add(key);
-      persistSettingsToBackend({ calSelectedKeys: Array.from(calSelectedKeys) });
-      renderMultiSelectBars(); renderCalendar();
-    }
-
-    function toggleTodoFilterKey(key) {
-      if (todoSelectedKeys.has(key)) todoSelectedKeys.delete(key); else todoSelectedKeys.add(key);
-      persistSettingsToBackend({ todoSelectedKeys: Array.from(todoSelectedKeys) });
-      renderMultiSelectBars(); renderTodos();
-    }
+    function toggleCalFilterKey(key) { if (calSelectedKeys.has(key)) calSelectedKeys.delete(key); else calSelectedKeys.add(key); persistSettingsToBackend({ calSelectedKeys: Array.from(calSelectedKeys) }); renderMultiSelectBars(); renderCalendar(); }
+    function toggleTodoFilterKey(key) { if (todoSelectedKeys.has(key)) todoSelectedKeys.delete(key); else todoSelectedKeys.add(key); persistSettingsToBackend({ todoSelectedKeys: Array.from(todoSelectedKeys) }); renderMultiSelectBars(); renderTodos(); }
 
     function itemMatchesMultiSelection(item, selectedSet) {
       if (!selectedSet || selectedSet.size === 0) return false;
@@ -968,12 +1065,8 @@ function renderLoadingPlaceholders() {
 
     function todoMatchesTodoFilterBar(todoOrItem) {
       if (!todoSelectedKeys || todoSelectedKeys.size === 0) return false;
-      if (todoOrItem.scope === 'group') {
-        const gKey = 'group:' + todoOrItem.groupId;
-        return !hiddenCalendarKeys.has(gKey) && todoSelectedKeys.has(gKey);
-      }
-      const listId = todoOrItem.todoListId || 'default';
-      const tKey = 'tlist:' + listId;
+      if (todoOrItem.scope === 'group') { const gKey = 'group:' + todoOrItem.groupId; return !hiddenCalendarKeys.has(gKey) && todoSelectedKeys.has(gKey); }
+      const listId = todoOrItem.todoListId || 'default', tKey = 'tlist:' + listId;
       return !hiddenCalendarKeys.has(tKey) && (todoSelectedKeys.has(tKey) || (listId === 'default' && todoSelectedKeys.has('personal')));
     }
 
@@ -982,21 +1075,14 @@ function renderLoadingPlaceholders() {
       const box = document.getElementById('notesGridContainer');
       if (!hasLoadedOnce) { box.innerHTML = renderLoadingHtml('Notizen werden geladen…'); return; }
       const notes = state.notes || [];
-      if (!notes.length) {
-        box.innerHTML = '<div class="item-meta">Noch keine Notizen vorhanden. Klicke auf „+ Neue Notiz“ oder das + unten rechts.</div>';
-        return;
-      }
+      if (!notes.length) { box.innerHTML = '<div class="item-meta">Noch keine Notizen vorhanden. Klicke auf „+ Neue Notiz“ oder das + unten rechts.</div>'; return; }
       box.innerHTML = '<div class="notes-grid">' + notes.map(n => {
-        const bg = isHexColor(n.color) ? n.color : DEFAULT_NOTE_COLOR;
-        const txt = getReadableTextColor(bg);
-        const sharedCount = Array.isArray(n.sharedWith) ? n.sharedWith.length : 0;
-        const isShared = sharedCount > 0 || !n.isOwner;
+        const bg = isHexColor(n.color) ? n.color : DEFAULT_NOTE_COLOR, txt = getReadableTextColor(bg);
+        const sharedCount = Array.isArray(n.sharedWith) ? n.sharedWith.length : 0, isShared = sharedCount > 0 || !n.isOwner;
         const shareBadge = isShared
           ? '<span class="note-share-indicator" title="Geteilte Notiz">' + renderShareIconSvg() + '<span>' + (n.isOwner ? ('Geteilt (' + sharedCount + ')') : ('Von ' + escapeHtml(n.ownerName || 'Nutzer'))) + '</span></span>'
           : '<span class="note-share-indicator" style="opacity:0.55;" title="Privat">Privat</span>';
-        return '<div class="note-card" style="background:' + bg + ';color:' + txt + ';" onclick="openNoteModal(\'' + escapeAttr(n.noteId) + '\')">' +
-          '<div class="note-card-head"><div class="note-card-title">' + escapeHtml(n.title || 'Unbenannte Notiz') + '</div>' + shareBadge + '</div>' +
-          '<div class="note-card-body">' + escapeHtml(n.content || '') + '</div></div>';
+        return '<div class="note-card" style="background:' + bg + ';color:' + txt + ';" onclick="openNoteModal(\'' + escapeAttr(n.noteId) + '\')"><div class="note-card-head"><div class="note-card-title">' + escapeHtml(n.title || 'Unbenannte Notiz') + '</div>' + shareBadge + '</div><div class="note-card-body">' + escapeHtml(n.content || '') + '</div></div>';
       }).join('') + '</div>';
     }
 
@@ -1012,88 +1098,46 @@ function renderLoadingPlaceholders() {
       noteSettingsOpen = false;
       document.getElementById('noteSettingsDrawer').classList.add('hidden');
       document.getElementById('noteGearBtn').classList.remove('active-share');
-      applyNoteModalBackground();
-      renderNoteShareChecklist();
-      renderAllColorPickers();
+      applyNoteModalBackground(); renderNoteShareChecklist(); renderAllColorPickers();
       document.getElementById('noteModal').classList.remove('hidden');
     }
-
     function closeNoteModal() { document.getElementById('noteModal').classList.add('hidden'); }
     function toggleNoteSettingsDrawer() {
       noteSettingsOpen = !noteSettingsOpen;
       document.getElementById('noteSettingsDrawer').classList.toggle('hidden', !noteSettingsOpen);
       document.getElementById('noteGearBtn').classList.toggle('active-share', noteSettingsOpen);
-      renderNoteShareChecklist();
-      renderAllColorPickers();
+      renderNoteShareChecklist(); renderAllColorPickers();
     }
-    function applyNoteModalBackground() {
-      const card = document.getElementById('noteModalCard');
-      if (card) card.style.borderTop = '6px solid ' + noteSelectedColor;
-    }
-    function selectNoteColor(hex) {
-      noteSelectedColor = hex; openColorPickerKey = null;
-      applyNoteModalBackground(); renderAllColorPickers();
-    }
+    function applyNoteModalBackground() { const card = document.getElementById('noteModalCard'); if (card) card.style.borderTop = '6px solid ' + noteSelectedColor; }
+    function selectNoteColor(hex) { noteSelectedColor = hex; openColorPickerKey = null; applyNoteModalBackground(); renderAllColorPickers(); }
     function renderNoteShareChecklist() {
-      const box = document.getElementById('noteShareUsersBox');
-      if (!box) return;
+      const box = document.getElementById('noteShareUsersBox'); if (!box) return;
       const users = state.sharedUsers || [];
       if (!users.length) { box.innerHTML = '<div class="item-meta">Noch keine anderen Nutzer verbunden.</div>'; return; }
       const set = new Set(noteSharedWithDraft);
       box.innerHTML = '<div class="item-meta" style="margin:0 0 4px;font-weight:700;color:var(--text);">Notiz teilen mit:</div><div class="share-check-list">' +
-        users.map(u => '<label class="share-check-pill"><input type="checkbox" ' + (set.has(u.userId) ? 'checked' : '') + ' onchange="toggleNoteShareDraft(\'' + escapeAttr(u.userId) + '\', this.checked)"><span>' + escapeHtml(u.name) + '</span></label>').join('') +
-        '</div>';
+        users.map(u => '<label class="share-check-pill"><input type="checkbox" ' + (set.has(u.userId) ? 'checked' : '') + ' onchange="toggleNoteShareDraft(\'' + escapeAttr(u.userId) + '\', this.checked)"><span>' + escapeHtml(u.name) + '</span></label>').join('') + '</div>';
     }
-    function toggleNoteShareDraft(uid, checked) {
-      const idx = noteSharedWithDraft.indexOf(uid);
-      if (checked && idx === -1) noteSharedWithDraft.push(uid);
-      if (!checked && idx !== -1) noteSharedWithDraft.splice(idx, 1);
-    }
+    function toggleNoteShareDraft(uid, checked) { const idx = noteSharedWithDraft.indexOf(uid); if (checked && idx === -1) noteSharedWithDraft.push(uid); if (!checked && idx !== -1) noteSharedWithDraft.splice(idx, 1); }
     function submitNoteModal() {
-      const id = document.getElementById('noteEditingId').value.trim();
-      const title = document.getElementById('noteTitleInput').value.trim();
-      const content = document.getElementById('noteContentInput').value;
+      const id = document.getElementById('noteEditingId').value.trim(), title = document.getElementById('noteTitleInput').value.trim(), content = document.getElementById('noteContentInput').value;
       if (!title && !content.trim()) return showToast('Bitte Überschrift oder Inhalt eingeben.');
       const payload = { title: title || 'Unbenannte Notiz', content, color: noteSelectedColor, sharedWith: noteSharedWithDraft };
       const cb = s => { onStateLoaded(s); closeNoteModal(); showToast('Notiz gespeichert'); };
-      if (id) apiCall('updateNote', [getUserId(), id, payload, getUserTimezone()], cb);
-      else apiCall('addNote', [getUserId(), payload, getUserTimezone()], cb);
+      if (id) apiCall('updateNote', [getUserId(), id, payload, getUserTimezone()], cb); else apiCall('addNote', [getUserId(), payload, getUserTimezone()], cb);
     }
     function deleteNoteFromModal() {
-      const id = document.getElementById('noteEditingId').value.trim();
-      if (!id) return;
+      const id = document.getElementById('noteEditingId').value.trim(); if (!id) return;
       apiCall('deleteNote', [getUserId(), id, getUserTimezone()], s => { onStateLoaded(s); closeNoteModal(); showToast('Notiz gelöscht'); });
     }
 
     /* KALENDER */
-    function jumpToToday() {
-      const t = todayIso();
-      selectedDateStr = t;
-      const p = t.split('-').map(Number);
-      calYear = p[0]; calMonth = p[1] - 1;
-      if (hasLoadedOnce) renderCalendar();
-    }
-
-    function setCalViewMode(mode) {
-      if (CAL_MODES.indexOf(mode) === -1) return;
-      calViewMode = mode;
-      persistSettingsToBackend({ calViewMode: mode }, true);
-      CAL_MODES.forEach(m => document.getElementById('calMode-' + m).classList.toggle('active', m === mode));
-      renderCalendar();
-    }
-
+    function jumpToToday() { const t = todayIso(); selectedDateStr = t; const p = t.split('-').map(Number); calYear = p[0]; calMonth = p[1] - 1; if (hasLoadedOnce) renderCalendar(); }
+    function setCalViewMode(mode) { if (CAL_MODES.indexOf(mode) === -1) return; calViewMode = mode; persistSettingsToBackend({ calViewMode: mode }, true); CAL_MODES.forEach(m => document.getElementById('calMode-' + m).classList.toggle('active', m === mode)); renderCalendar(); }
     function shiftCalendar(delta) {
-      if (calViewMode === 'week') {
-        selectedDateStr = addDaysIso(selectedDateStr || todayIso(), delta * 7);
-        const p = selectedDateStr.split('-').map(Number); calYear = p[0]; calMonth = p[1] - 1;
-      } else if (calViewMode === 'day') {
-        selectedDateStr = addDaysIso(selectedDateStr || todayIso(), delta);
-        const p = selectedDateStr.split('-').map(Number); calYear = p[0]; calMonth = p[1] - 1;
-      } else {
-        calMonth += delta;
-        if (calMonth < 0) { calMonth = 11; calYear--; }
-        if (calMonth > 11) { calMonth = 0; calYear++; }
-      }
+      if (calViewMode === 'week') { selectedDateStr = addDaysIso(selectedDateStr || todayIso(), delta * 7); const p = selectedDateStr.split('-').map(Number); calYear = p[0]; calMonth = p[1] - 1; }
+      else if (calViewMode === 'day') { selectedDateStr = addDaysIso(selectedDateStr || todayIso(), delta); const p = selectedDateStr.split('-').map(Number); calYear = p[0]; calMonth = p[1] - 1; }
+      else { calMonth += delta; if (calMonth < 0) { calMonth = 11; calYear--; } if (calMonth > 11) { calMonth = 0; calYear++; } }
       renderCalendar();
     }
 
@@ -1106,45 +1150,27 @@ function renderLoadingPlaceholders() {
     function onDayDropTargetDragOver(ev, el) { if (!draggedCalItem) return; ev.preventDefault(); if (el) el.classList.add('drop-target-hover'); }
     function onDayDropTargetDragLeave(el) { if (el) el.classList.remove('drop-target-hover'); }
     function onDayDropTargetDrop(ev, targetIso, el) {
-      ev.preventDefault();
-      if (ev.stopPropagation) ev.stopPropagation();
-      if (el) el.classList.remove('drop-target-hover');
-      const drag = draggedCalItem; draggedCalItem = null;
-      if (!drag || !targetIso) return;
-      if (drag.sourceType === 'event') {
-        apiCall('moveEvent', [getUserId(), drag.sourceId, drag.occurrenceStartDate, targetIso, 'occurrence', getUserTimezone()], s => { onStateLoaded(s); showToast('Termin verschoben'); });
-      } else if (drag.sourceType === 'todo') {
-        const td = (state.todos || []).find(t => t.todoId === drag.sourceId);
-        if (!td) return;
+      ev.preventDefault(); if (ev.stopPropagation) ev.stopPropagation(); if (el) el.classList.remove('drop-target-hover');
+      const drag = draggedCalItem; draggedCalItem = null; if (!drag || !targetIso) return;
+      if (drag.sourceType === 'event') apiCall('moveEvent', [getUserId(), drag.sourceId, drag.occurrenceStartDate, targetIso, 'occurrence', getUserTimezone()], s => { onStateLoaded(s); showToast('Termin verschoben'); });
+      else if (drag.sourceType === 'todo') {
+        const td = (state.todos || []).find(t => t.todoId === drag.sourceId); if (!td) return;
         apiCall('updateTodo', [getUserId(), drag.sourceId, Object.assign({}, td, { date: targetIso, endDate: targetIso }), getUserTimezone()], s => { onStateLoaded(s); showToast('To-do verschoben'); });
       }
     }
 
-    function compareTimeStrings(a, b) {
-      const ta = String(a || '').trim(), tb = String(b || '').trim();
-      if (!ta && !tb) return 0;
-      if (!ta) return -1;
-      if (!tb) return 1;
-      return ta.localeCompare(tb);
-    }
-
+    function compareTimeStrings(a, b) { const ta = String(a || '').trim(), tb = String(b || '').trim(); if (!ta && !tb) return 0; if (!ta) return -1; if (!tb) return 1; return ta.localeCompare(tb); }
     function groupDayItemsForDisplay(dayItems) {
-      const todoItems = dayItems.filter(x => x.sourceType === 'todo' && !x.parentTodoId);
-      const nonTodoItems = dayItems.filter(x => x.sourceType !== 'todo');
-      const seenTodoKey = new Set(), topTodos = [];
-      todoItems.forEach(td => {
-        const k = String(td.sourceId || '') + '::' + String(td.date || '');
-        if (!seenTodoKey.has(k)) { seenTodoKey.add(k); topTodos.push(td); }
-      });
+      const todoItems = dayItems.filter(x => x.sourceType === 'todo' && !x.parentTodoId), nonTodoItems = dayItems.filter(x => x.sourceType !== 'todo');
+      const seen = new Set(), topTodos = [];
+      todoItems.forEach(td => { const k = String(td.sourceId || '') + '::' + String(td.date || ''); if (!seen.has(k)) { seen.add(k); topTodos.push(td); } });
       topTodos.sort((a, b) => Number(a.sortOrder || 0) - Number(b.sortOrder || 0));
       const timedEvents = nonTodoItems.filter(ev => Boolean(String(ev.time || '').trim())).sort((a, b) => compareTimeStrings(a.time, b.time) || String(a.title || '').localeCompare(String(b.title || '')));
       const untimedEvents = nonTodoItems.filter(ev => !String(ev.time || '').trim()).sort((a, b) => String(a.title || '').localeCompare(String(b.title || '')));
       return { topTodos, untimedEvents, timedEvents };
     }
-
     function isDayPast(iso, t) { return Boolean(iso && t && iso < t); }
     function isMobilePhoneViewport() { return typeof window !== 'undefined' && window.innerWidth <= 640; }
-
     function resolveEffectiveItemColor(it) {
       if (!it) return DEFAULT_CAL_COLOR;
       if (it.sourceType === 'holiday') return isHexColor(holidayColor) ? holidayColor : (it.displayColor || DEFAULT_HOLIDAY_COLOR);
@@ -1155,59 +1181,41 @@ function renderLoadingPlaceholders() {
     function renderCalendar() {
       const container = document.getElementById('calViewContainer');
       if (!hasLoadedOnce) { container.innerHTML = renderLoadingHtml('Kalender wird geladen…'); return; }
-      const t = todayIso();
-      if (!selectedDateStr) selectedDateStr = t;
-      const items = (state.calendarItems || []).filter(it => {
-        if (it.sourceType === 'todo' && (it.done || it.parentTodoId)) return false;
-        return itemMatchesMultiSelection(it, calSelectedKeys);
-      }).map(it => Object.assign({}, it, { displayColor: resolveEffectiveItemColor(it) }));
+      const t = todayIso(); if (!selectedDateStr) selectedDateStr = t;
+      const items = (state.calendarItems || []).filter(it => !(it.sourceType === 'todo' && (it.done || it.parentTodoId)) && itemMatchesMultiSelection(it, calSelectedKeys)).map(it => Object.assign({}, it, { displayColor: resolveEffectiveItemColor(it) }));
 
       if (calViewMode === 'day') {
         document.getElementById('calTitle').textContent = selectedDateStr;
         const dayItems = items.filter(x => x.date === selectedDateStr);
-        container.innerHTML = dayItems.length ? renderDayListHtml(dayItems, t, false) : '<div class="item-meta">Keine Einträge.</div>';
-        renderInlineDayBox(items);
+        container.innerHTML = dayItems.length ? renderDayListHtml(dayItems, t, true) : '<div class="item-meta">Keine Einträge.</div>';
         return;
       }
-
       if (calViewMode === 'list') {
         document.getElementById('calTitle').textContent = 'Kalenderliste';
         const sorted = items.slice().sort((a, b) => {
-          const dCmp = (a.date || '').localeCompare(b.date || '');
-          if (dCmp !== 0) return dCmp;
-          const rankA = a.sourceType === 'todo' ? 0 : (!String(a.time || '').trim() ? 1 : 2);
-          const rankB = b.sourceType === 'todo' ? 0 : (!String(b.time || '').trim() ? 1 : 2);
+          const dCmp = (a.date || '').localeCompare(b.date || ''); if (dCmp !== 0) return dCmp;
+          const rankA = a.sourceType === 'todo' ? 0 : (!String(a.time || '').trim() ? 1 : 2), rankB = b.sourceType === 'todo' ? 0 : (!String(b.time || '').trim() ? 1 : 2);
           return rankA !== rankB ? rankA - rankB : compareTimeStrings(a.time, b.time);
         });
         container.innerHTML = sorted.length ? renderDayListHtml(sorted, t, false) : '<div class="item-meta">Keine Einträge.</div>';
-        renderInlineDayBox(items);
         return;
       }
-
       if (calViewMode === 'week') {
-        const offset = (getWeekdayUtc(selectedDateStr) + 6) % 7;
-        const monIso = addDaysIso(selectedDateStr, -offset);
+        const monIso = addDaysIso(selectedDateStr, -((getWeekdayUtc(selectedDateStr) + 6) % 7));
         document.getElementById('calTitle').textContent = 'Woche ab ' + monIso;
         const dows = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
         let html = '<div class="cal-week-stack">';
         for (let i = 0; i < 7; i++) {
-          const iso = addDaysIso(monIso, i);
-          const dayItems = items.filter(x => x.date === iso);
-          const isPast = showGrayedPastEvents && isDayPast(iso, t);
-          const isToday = iso === t;
-          html += '<div class="cal-week-day ' + (isPast ? 'past' : '') + ' ' + (isToday ? 'is-today' : '') + ' ' + (iso === selectedDateStr ? 'selected' : '') + '" ondragover="onDayDropTargetDragOver(event, this)" ondragleave="onDayDropTargetDragLeave(this)" ondrop="onDayDropTargetDrop(event, \'' + iso + '\', this)" onclick="selectDay(\'' + iso + '\')">';
-          html += '<div class="cal-week-day-head"><strong>' + dows[i] + ' · ' + iso + '</strong>' + (isToday ? '<span class="today-tag">HEUTE</span>' : '') + '</div>';
-          html += '<div class="cal-week-day-items">' + (dayItems.length ? renderDayPillsHtml(dayItems, 99, isPast) : '<div class="item-meta">Keine Einträge</div>') + '</div></div>';
+          const iso = addDaysIso(monIso, i), dayItems = items.filter(x => x.date === iso), isPast = showGrayedPastEvents && isDayPast(iso, t), isToday = iso === t;
+          html += '<div class="cal-week-day ' + (isPast ? 'past' : '') + ' ' + (isToday ? 'is-today' : '') + ' ' + (iso === selectedDateStr ? 'selected' : '') + '" ondragover="onDayDropTargetDragOver(event, this)" ondragleave="onDayDropTargetDragLeave(this)" ondrop="onDayDropTargetDrop(event, \'' + iso + '\', this)" onclick="selectDay(\'' + iso + '\')"><div class="cal-week-day-head"><strong>' + dows[i] + ' · ' + iso + '</strong>' + (isToday ? '<span class="today-tag">HEUTE</span>' : '') + '</div><div class="cal-week-day-items">' + (dayItems.length ? renderDayPillsHtml(dayItems, 99, isPast) : '<div class="item-meta">Keine Einträge</div>') + '</div></div>';
         }
         container.innerHTML = html + '</div>';
-        renderInlineDayBox(items);
         return;
       }
 
       const cols = isMobilePhoneViewport() ? 5 : 7;
       document.getElementById('calTitle').textContent = new Date(calYear, calMonth, 1).toLocaleDateString('de-DE', { month: 'long', year: 'numeric' });
-      const allDows = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
-      const daysInMonth = new Date(Date.UTC(calYear, calMonth + 1, 0)).getUTCDate();
+      const allDows = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'], daysInMonth = new Date(Date.UTC(calYear, calMonth + 1, 0)).getUTCDate();
       let html = '<div class="cal-month-grid">';
       if (cols === 7) {
         html += allDows.map(d => '<div class="cal-dow">' + d + '</div>').join('');
@@ -1221,253 +1229,140 @@ function renderLoadingPlaceholders() {
       }
       for (let day = 1; day <= daysInMonth; day++) {
         const iso = calYear + '-' + String(calMonth + 1).padStart(2, '0') + '-' + String(day).padStart(2, '0');
-        const dayItems = items.filter(x => x.date === iso);
-        const isPast = showGrayedPastEvents && isDayPast(iso, t);
-        const isToday = iso === t;
-        html += '<div class="cal-cell ' + (isPast ? 'past' : '') + ' ' + (isToday ? 'is-today' : '') + ' ' + (iso === selectedDateStr ? 'selected' : '') + '" ondragover="onDayDropTargetDragOver(event, this)" ondragleave="onDayDropTargetDragLeave(this)" ondrop="onDayDropTargetDrop(event, \'' + iso + '\', this)" onclick="selectDay(\'' + iso + '\')">';
-        html += '<div><strong>' + day + '</strong>' + (isToday ? '<span class="today-tag">HEUTE</span>' : '') + '</div>';
-        html += renderDayPillsHtml(dayItems, 5, isPast) + '</div>';
+        const dayItems = items.filter(x => x.date === iso), isPast = showGrayedPastEvents && isDayPast(iso, t), isToday = iso === t;
+        html += '<div class="cal-cell ' + (isPast ? 'past' : '') + ' ' + (isToday ? 'is-today' : '') + ' ' + (iso === selectedDateStr ? 'selected' : '') + '" ondragover="onDayDropTargetDragOver(event, this)" ondragleave="onDayDropTargetDragLeave(this)" ondrop="onDayDropTargetDrop(event, \'' + iso + '\', this)" onclick="selectDay(\'' + iso + '\')"><div><strong>' + day + '</strong>' + (isToday ? '<span class="today-tag">HEUTE</span>' : '') + '</div>' + renderDayPillsHtml(dayItems, 5, isPast) + '</div>';
       }
       container.innerHTML = html + '</div>';
-      renderInlineDayBox(items);
     }
 
     function renderDayPillsHtml(dayItems, maxRows, isPastDay) {
-      const g = groupDayItemsForDisplay(dayItems);
-      const rows = [];
+      const g = groupDayItemsForDisplay(dayItems), rows = [];
       g.topTodos.forEach(td => rows.push(renderPill(td, isPastDay)));
       g.untimedEvents.forEach(ev => rows.push(renderPill(ev, isPastDay)));
       g.timedEvents.forEach(ev => rows.push(renderPill(ev, isPastDay)));
-      if (rows.length <= maxRows) return rows.join('');
-      return rows.slice(0, maxRows).join('') + '<div class="item-meta">+' + (rows.length - maxRows) + '</div>';
+      return rows.length <= maxRows ? rows.join('') : (rows.slice(0, maxRows).join('') + '<div class="item-meta">+' + (rows.length - maxRows) + '</div>');
     }
 
     function getSubTodosByParentMap() {
       const map = new Map();
-      (state.todos || []).forEach(td => {
-        if (!td.parentTodoId) return;
-        const pid = String(td.parentTodoId).trim();
-        if (!map.has(pid)) map.set(pid, []);
-        map.get(pid).push(td);
-      });
+      (state.todos || []).forEach(td => { if (!td.parentTodoId) return; const pid = String(td.parentTodoId).trim(); if (!map.has(pid)) map.set(pid, []); map.get(pid).push(td); });
       map.forEach(list => list.sort((a, b) => Number(a.sortOrder || 0) - Number(b.sortOrder || 0)));
       return map;
     }
-
     function isSubTodoDoneOnDate(ch, dayIso) {
       if (!ch) return false;
-      if (ch.isRecurring || (ch.repeatRule && ch.repeatRule.type && ch.repeatRule.type !== 'none')) {
-        return Boolean(dayIso && Object.prototype.hasOwnProperty.call(ch.completedMap || {}, dayIso));
-      }
+      if (ch.isRecurring || (ch.repeatRule && ch.repeatRule.type && ch.repeatRule.type !== 'none')) return Boolean(dayIso && Object.prototype.hasOwnProperty.call(ch.completedMap || {}, dayIso));
       return Boolean(ch.done);
     }
 
     function renderDayListHtml(dayItems, t, includeSubTodos) {
-      const showSubs = includeSubTodos !== false;
-      const g = groupDayItemsForDisplay(dayItems);
-      const subMap = showSubs ? getSubTodosByParentMap() : new Map();
+      const showSubs = includeSubTodos !== false, g = groupDayItemsForDisplay(dayItems), subMap = showSubs ? getSubTodosByParentMap() : new Map();
       let html = g.topTodos.map(td => {
         let rowHtml = renderListRow(td, t);
         if (showSubs) {
           const children = subMap.get(td.sourceId) || [];
-          if (children.length) {
-            rowHtml += '<div class="todo-children">' + children.map(ch => {
-              const chDone = isSubTodoDoneOnDate(ch, td.date);
-              return '<div class="cal-nested-subtodo" onclick="event.stopPropagation(); openEditEntry(\'todo\', \'' + escapeAttr(ch.todoId) + '\', \'' + escapeAttr(td.date) + '\')"><div class="item-main"><input type="checkbox" ' + (chDone ? 'checked' : '') + ' onclick="event.stopPropagation();" onchange="onToggleTodo(\'' + escapeAttr(ch.todoId) + '\', this.checked, \'' + escapeAttr(td.date) + '\')" style="flex:0;min-width:auto;width:18px;height:18px;"><span class="' + (chDone ? 'item-title done' : 'item-title') + '">' + escapeHtml(ch.title) + '</span></div></div>';
-            }).join('') + '</div>';
-          }
+          if (children.length) rowHtml += '<div class="todo-children">' + children.map(ch => {
+            const chDone = isSubTodoDoneOnDate(ch, td.date);
+            return '<div class="cal-nested-subtodo" onclick="event.stopPropagation(); openEditEntry(\'todo\', \'' + escapeAttr(ch.todoId) + '\', \'' + escapeAttr(td.date) + '\')"><div class="item-main"><input type="checkbox" ' + (chDone ? 'checked' : '') + ' onclick="event.stopPropagation();" onchange="onToggleTodo(\'' + escapeAttr(ch.todoId) + '\', this.checked, \'' + escapeAttr(td.date) + '\')" style="flex:0;min-width:auto;width:18px;height:18px;"><span class="' + (chDone ? 'item-title done' : 'item-title') + '">' + escapeHtml(ch.title) + '</span></div></div>';
+          }).join('') + '</div>';
         }
         return rowHtml;
       }).join('');
-      html += g.untimedEvents.map(x => renderListRow(x, t)).join('');
-      html += g.timedEvents.map(x => renderListRow(x, t)).join('');
-      return html;
+      return html + g.untimedEvents.map(x => renderListRow(x, t)).join('') + g.timedEvents.map(x => renderListRow(x, t)).join('');
     }
 
     function selectDay(iso) { selectedDateStr = iso; renderCalendar(); }
 
     function renderPill(x, isPastDay) {
-      const col = x.displayColor || DEFAULT_CAL_COLOR;
-      const txt = getReadableTextColor(col);
-      const isPast = Boolean(isPastDay || (showGrayedPastEvents && isDayPast(x.date, todayIso())));
+      const col = x.displayColor || DEFAULT_CAL_COLOR, txt = getReadableTextColor(col), isPast = Boolean(isPastDay || (showGrayedPastEvents && isDayPast(x.date, todayIso())));
       const canDrag = x.sourceType === 'event' || x.sourceType === 'todo';
       const payloadJson = escapeAttr(JSON.stringify({ sourceType: x.sourceType, sourceId: x.sourceId, occurrenceStartDate: x.occurrenceStartDate || x.date, date: x.date }));
       const prefix = x.sourceType === 'todo' ? '☑ ' : (x.time ? x.time + ' ' : '');
       return '<div class="pill ' + (!x.time ? 'allday-pill ' : '') + (x.scope === 'group' ? 'group-pill ' : '') + (isPast ? 'past-pill ' : '') + (canDrag ? 'draggable-item' : '') + '" draggable="' + (canDrag ? 'true' : 'false') + '" ondragstart="onCalItemDragStart(event, JSON.parse(this.dataset.item))" data-item="' + payloadJson + '" onclick="event.stopPropagation(); openEditEntry(\'' + escapeAttr(x.sourceType) + '\', \'' + escapeAttr(x.sourceId) + '\', \'' + escapeAttr(x.occurrenceStartDate || x.date) + '\')" style="background:' + col + ';color:' + txt + ';">' + prefix + escapeHtml(x.title) + '</div>';
     }
 
-    function renderInlineDayBox(allFiltered) {
-      const t = todayIso();
-      const day = selectedDateStr || t;
-      const dayItems = allFiltered.filter(x => x.date === day);
-      document.getElementById('calInlineDayBox').innerHTML = '<div style="margin-bottom:8px;"><strong>Tag: ' + escapeHtml(day) + '</strong></div>' +
-        (dayItems.length ? renderDayListHtml(dayItems, t, true) : '<div class="item-meta">Keine Einträge an diesem Tag.</div>');
-    }
-
     function renderListRow(it, t) {
-      const isTodo = it.sourceType === 'todo';
-      const isPast = showGrayedPastEvents && isDayPast(it.date, t);
-      const col = it.displayColor || DEFAULT_CAL_COLOR;
-      const badgeLabel = it.groupName || it.ownerName || (isTodo ? 'To-dos' : 'Kalender');
-      const timeLabel = it.time ? (it.time + (it.endTime ? '–' + it.endTime : '')) : '';
-      const subLine = isTodo
-        ? (timeLabel ? '<div class="item-meta">' + escapeHtml(timeLabel) + '</div>' : '')
-        : ('<div class="item-meta">' + escapeHtml(it.date) + (timeLabel ? ' · ' + escapeHtml(timeLabel) : '') + '</div>');
+      const isTodo = it.sourceType === 'todo', isPast = showGrayedPastEvents && isDayPast(it.date, t), col = it.displayColor || DEFAULT_CAL_COLOR;
+      const badgeLabel = it.groupName || it.ownerName || (isTodo ? 'To-dos' : 'Kalender'), timeLabel = it.time ? (it.time + (it.endTime ? '–' + it.endTime : '')) : '';
+      const subLine = isTodo ? (timeLabel ? '<div class="item-meta">' + escapeHtml(timeLabel) + '</div>' : '') : ('<div class="item-meta">' + escapeHtml(it.date) + (timeLabel ? ' · ' + escapeHtml(timeLabel) : '') + '</div>');
       return '<div class="item-row clickable ' + (it.scope === 'group' ? 'is-group-item ' : '') + (isPast ? 'grayed' : '') + '" style="border-left-color:' + col + ';" onclick="openEditEntry(\'' + escapeAttr(it.sourceType) + '\', \'' + escapeAttr(it.sourceId) + '\', \'' + escapeAttr(it.occurrenceStartDate || it.date) + '\')"><div class="item-main">' +
         (isTodo ? '<input type="checkbox" ' + (it.done ? 'checked' : '') + ' onclick="event.stopPropagation();" onchange="onToggleTodo(\'' + escapeAttr(it.sourceId) + '\', this.checked, \'' + escapeAttr(it.date) + '\')" style="flex:0;min-width:auto;width:18px;height:18px;">' : '') +
         '<div><div class="item-title">' + escapeHtml(it.title) + '</div>' + subLine + '</div></div><span class="badge" style="background:' + col + ';color:' + getReadableTextColor(col) + ';">' + escapeHtml(badgeLabel) + '</span></div>';
     }
 
     /* TO-DOS */
-    function setTodoViewMode(m) {
-      todoViewMode = m;
-      persistSettingsToBackend({ todoViewMode: m }, true);
-      TODO_MODES.forEach(x => document.getElementById('todoMode-' + x).classList.toggle('active', x === m));
-      renderTodos();
-    }
+    function setTodoViewMode(m) { todoViewMode = m; persistSettingsToBackend({ todoViewMode: m }, true); TODO_MODES.forEach(x => document.getElementById('todoMode-' + x).classList.toggle('active', x === m)); renderTodos(); }
     function setTodoRange(r) { todoRange = r; persistSettingsToBackend({ todoRange: r }, true); renderTodos(); }
-
-    function isInTodoRange(iso) {
-      if (!iso) return true;
-      const t = todayIso();
-      if (todoRange === 'all') return true;
-      if (todoRange === 'today') return iso <= t;
-      const map = { '3d': 3, '7d': 7, '14d': 14, '30d': 30 };
-      return iso <= addDaysIso(t, map[todoRange] || 3);
-    }
+    function isInTodoRange(iso) { if (!iso) return true; const t = todayIso(); if (todoRange === 'all') return true; if (todoRange === 'today') return iso <= t; return iso <= addDaysIso(t, ({ '3d': 3, '7d': 7, '14d': 14, '30d': 30 })[todoRange] || 3); }
 
     function getTodoOccurrencesForList(includeDone) {
-      const t = todayIso();
-      const rangeEnd = todoRange === 'all' ? addDaysIso(t, 180) : (todoRange === 'today' ? t : addDaysIso(t, ({ '3d': 3, '7d': 7, '14d': 14, '30d': 30 })[todoRange] || 3));
-      const rangeStart = includeDone ? addDaysIso(t, -30) : '0000-00-00';
-      return (state.calendarItems || [])
-        .filter(it => it.sourceType === 'todo' && !it.parentTodoId && todoMatchesTodoFilterBar(it) && Boolean(it.done) === includeDone && it.date <= rangeEnd && (includeDone ? it.date >= rangeStart : isInTodoRange(it.date)))
-        .map(it => Object.assign({}, it, { todoId: it.todoId || it.sourceId, displayColor: it.displayColor || defaultTodoColor || DEFAULT_TODO_COLOR }));
+      const t = todayIso(), rangeEnd = todoRange === 'all' ? addDaysIso(t, 180) : (todoRange === 'today' ? t : addDaysIso(t, ({ '3d': 3, '7d': 7, '14d': 14, '30d': 30 })[todoRange] || 3)), rangeStart = includeDone ? addDaysIso(t, -30) : '0000-00-00';
+      return (state.calendarItems || []).filter(it => it.sourceType === 'todo' && !it.parentTodoId && todoMatchesTodoFilterBar(it) && Boolean(it.done) === includeDone && it.date <= rangeEnd && (includeDone ? it.date >= rangeStart : isInTodoRange(it.date))).map(it => Object.assign({}, it, { todoId: it.todoId || it.sourceId, displayColor: it.displayColor || defaultTodoColor || DEFAULT_TODO_COLOR }));
     }
 
     function renderTodoCardRow(td, childrenByParent) {
-      const col = td.displayColor || defaultTodoColor || DEFAULT_TODO_COLOR;
-      const children = (childrenByParent && childrenByParent.get(td.todoId)) || [];
-      const isEditingName = inlineEditingTodoId === (td.todoId + '::' + td.date);
-      const timeMeta = td.time ? (td.time + (td.endTime ? '–' + td.endTime : '')) : '';
-      const metaParts = [];
-      if (td.date && td.date !== todayIso()) metaParts.push(td.date);
-      if (timeMeta) metaParts.push(timeMeta);
-
-      let html = '<div class="cal-day-todo-block"><div class="item-row clickable ' + (td.scope === 'group' ? 'is-group-item' : '') + '" style="border-left-color:' + col + ';" onclick="openEditEntry(\'todo\', \'' + escapeAttr(td.todoId) + '\', \'' + escapeAttr(td.date) + '\')"><div class="item-main">' +
-        '<input type="checkbox" onclick="event.stopPropagation();" onchange="onToggleTodo(\'' + escapeAttr(td.todoId) + '\', this.checked, \'' + escapeAttr(td.date) + '\')" style="flex:0;min-width:auto;width:18px;height:18px;">' +
-        '<div style="min-width:0;flex:1;">' +
-        (isEditingName
-          ? '<input class="inline-rename-input" value="' + escapeAttr(td.title) + '" onclick="event.stopPropagation();" onkeydown="if(event.key===\'Enter\'){event.preventDefault();commitInlineRename(\'' + escapeAttr(td.todoId) + '\', this.value);}else if(event.key===\'Escape\'){inlineEditingTodoId=null;renderTodos();}" onblur="commitInlineRename(\'' + escapeAttr(td.todoId) + '\', this.value)">'
-          : '<div class="item-title">' + escapeHtml(td.title) + '</div>') +
-        (metaParts.length ? '<div class="item-meta">' + escapeHtml(metaParts.join(' · ')) + '</div>' : '') +
-        '</div></div>' +
-        '<span class="badge" style="background:' + col + ';color:' + getReadableTextColor(col) + ';">' + escapeHtml(td.groupName || td.ownerName || 'To-dos') + '</span>' +
-        '<div class="inline-todo-tools" onclick="event.stopPropagation();">' +
-        '<button type="button" class="inline-mini-btn" title="Umbenennen" onclick="inlineEditingTodoId=\'' + escapeAttr(td.todoId + '::' + td.date) + '\';renderTodos();">✎</button>' +
-        '<button type="button" class="inline-mini-btn" title="Nach oben" onclick="moveTodoOrder(\'' + escapeAttr(td.todoId) + '\', -1)">↑</button>' +
-        '<button type="button" class="inline-mini-btn" title="Nach unten" onclick="moveTodoOrder(\'' + escapeAttr(td.todoId) + '\', 1)">↓</button>' +
-        '</div></div>';
-
-      if (children.length) {
-        html += '<div class="todo-children">' + children.map(ch => {
-          const chDone = isSubTodoDoneOnDate(ch, td.date);
-          return '<div class="cal-nested-subtodo" onclick="event.stopPropagation(); openEditEntry(\'todo\', \'' + escapeAttr(ch.todoId) + '\', \'' + escapeAttr(td.date) + '\')"><div class="item-main"><input type="checkbox" ' + (chDone ? 'checked' : '') + ' onclick="event.stopPropagation();" onchange="onToggleTodo(\'' + escapeAttr(ch.todoId) + '\', this.checked, \'' + escapeAttr(td.date) + '\')" style="flex:0;min-width:auto;width:18px;height:18px;"><span class="' + (chDone ? 'item-title done' : 'item-title') + '">' + escapeHtml(ch.title) + '</span></div></div>';
-        }).join('') + '</div>';
-      }
+      const col = td.displayColor || defaultTodoColor || DEFAULT_TODO_COLOR, children = (childrenByParent && childrenByParent.get(td.todoId)) || [], isEditingName = inlineEditingTodoId === (td.todoId + '::' + td.date);
+      const timeMeta = td.time ? (td.time + (td.endTime ? '–' + td.endTime : '')) : '', metaParts = [];
+      if (td.date && td.date !== todayIso()) metaParts.push(td.date); if (timeMeta) metaParts.push(timeMeta);
+      let html = '<div class="cal-day-todo-block"><div class="item-row clickable ' + (td.scope === 'group' ? 'is-group-item' : '') + '" style="border-left-color:' + col + ';" onclick="openEditEntry(\'todo\', \'' + escapeAttr(td.todoId) + '\', \'' + escapeAttr(td.date) + '\')"><div class="item-main"><input type="checkbox" onclick="event.stopPropagation();" onchange="onToggleTodo(\'' + escapeAttr(td.todoId) + '\', this.checked, \'' + escapeAttr(td.date) + '\')" style="flex:0;min-width:auto;width:18px;height:18px;"><div style="min-width:0;flex:1;">' +
+        (isEditingName ? '<input class="inline-rename-input" value="' + escapeAttr(td.title) + '" onclick="event.stopPropagation();" onkeydown="if(event.key===\'Enter\'){event.preventDefault();commitInlineRename(\'' + escapeAttr(td.todoId) + '\', this.value);}else if(event.key===\'Escape\'){inlineEditingTodoId=null;renderTodos();}" onblur="commitInlineRename(\'' + escapeAttr(td.todoId) + '\', this.value)">' : '<div class="item-title">' + escapeHtml(td.title) + '</div>') +
+        (metaParts.length ? '<div class="item-meta">' + escapeHtml(metaParts.join(' · ')) + '</div>' : '') + '</div></div><span class="badge" style="background:' + col + ';color:' + getReadableTextColor(col) + ';">' + escapeHtml(td.groupName || td.ownerName || 'To-dos') + '</span><div class="inline-todo-tools" onclick="event.stopPropagation();"><button type="button" class="inline-mini-btn" title="Umbenennen" onclick="inlineEditingTodoId=\'' + escapeAttr(td.todoId + '::' + td.date) + '\';renderTodos();">✎</button><button type="button" class="inline-mini-btn" title="Nach oben" onclick="moveTodoOrder(\'' + escapeAttr(td.todoId) + '\', -1)">↑</button><button type="button" class="inline-mini-btn" title="Nach unten" onclick="moveTodoOrder(\'' + escapeAttr(td.todoId) + '\', 1)">↓</button></div></div>';
+      if (children.length) html += '<div class="todo-children">' + children.map(ch => {
+        const chDone = isSubTodoDoneOnDate(ch, td.date);
+        return '<div class="cal-nested-subtodo" onclick="event.stopPropagation(); openEditEntry(\'todo\', \'' + escapeAttr(ch.todoId) + '\', \'' + escapeAttr(td.date) + '\')"><div class="item-main"><input type="checkbox" ' + (chDone ? 'checked' : '') + ' onclick="event.stopPropagation();" onchange="onToggleTodo(\'' + escapeAttr(ch.todoId) + '\', this.checked, \'' + escapeAttr(td.date) + '\')" style="flex:0;min-width:auto;width:18px;height:18px;"><span class="' + (chDone ? 'item-title done' : 'item-title') + '">' + escapeHtml(ch.title) + '</span></div></div>';
+      }).join('') + '</div>';
       return html + '</div>';
     }
 
     function commitInlineRename(todoId, nextTitle) {
-      const cleanTitle = String(nextTitle || '').trim();
-      inlineEditingTodoId = null;
+      const cleanTitle = String(nextTitle || '').trim(); inlineEditingTodoId = null;
       if (!cleanTitle) { renderTodos(); return; }
       const existing = (state.todos || []).find(t => t.todoId === todoId);
       if (!existing || existing.title === cleanTitle) { renderTodos(); return; }
       apiCall('updateTodo', [getUserId(), todoId, Object.assign({}, existing, { title: cleanTitle }), getUserTimezone()], s => { onStateLoaded(s); showToast('Umbenannt'); });
     }
-
     function moveTodoOrder(todoId, delta) {
       const roots = (state.todos || []).filter(t => !t.parentTodoId).slice().sort((a, b) => Number(a.sortOrder || 0) - Number(b.sortOrder || 0));
       const idx = roots.findIndex(t => t.todoId === todoId);
       if (idx === -1 || idx + delta < 0 || idx + delta >= roots.length) return;
-      const [moved] = roots.splice(idx, 1);
-      roots.splice(idx + delta, 0, moved);
+      const [moved] = roots.splice(idx, 1); roots.splice(idx + delta, 0, moved);
       apiCall('reorderTodos', [getUserId(), roots.map(r => r.todoId), getUserTimezone()], s => { onStateLoaded(s); });
     }
 
     function renderTodos() {
       const box = document.getElementById('todoViewContainer');
       if (!hasLoadedOnce) { box.innerHTML = renderLoadingHtml('To-dos werden geladen…'); return; }
-      const childrenByParent = getSubTodosByParentMap();
-      const openRoots = getTodoOccurrencesForList(false).sort((a, b) => (a.date || '').localeCompare(b.date || '') || Number(a.sortOrder || 0) - Number(b.sortOrder || 0));
-
-      if (!openRoots.length) {
-        box.innerHTML = '<div class="item-meta">Keine offenen To-dos.</div>';
-      } else if (todoViewMode === 'grid') {
-        const personalList = openRoots.filter(x => x.scope !== 'group');
-        const groupList = openRoots.filter(x => x.scope === 'group');
-        box.innerHTML = '<div class="todo-grid-2">' +
-          '<div class="todo-col"><div class="todo-col-title">Persönlich</div>' + (personalList.length ? personalList.map(td => renderTodoCardRow(td, childrenByParent)).join('') : '<div class="item-meta">Keine Einträge</div>') + '</div>' +
-          '<div class="todo-col"><div class="todo-col-title">Gruppen</div>' + (groupList.length ? groupList.map(td => renderTodoCardRow(td, childrenByParent)).join('') : '<div class="item-meta">Keine Einträge</div>') + '</div>' +
-          '</div>';
+      const childrenByParent = getSubTodosByParentMap(), openRoots = getTodoOccurrencesForList(false).sort((a, b) => (a.date || '').localeCompare(b.date || '') || Number(a.sortOrder || 0) - Number(b.sortOrder || 0));
+      if (!openRoots.length) box.innerHTML = '<div class="item-meta">Keine offenen To-dos.</div>';
+      else if (todoViewMode === 'grid') {
+        const personalList = openRoots.filter(x => x.scope !== 'group'), groupList = openRoots.filter(x => x.scope === 'group');
+        box.innerHTML = '<div class="todo-grid-2"><div class="todo-col"><div class="todo-col-title">Persönlich</div>' + (personalList.length ? personalList.map(td => renderTodoCardRow(td, childrenByParent)).join('') : '<div class="item-meta">Keine Einträge</div>') + '</div><div class="todo-col"><div class="todo-col-title">Gruppen</div>' + (groupList.length ? groupList.map(td => renderTodoCardRow(td, childrenByParent)).join('') : '<div class="item-meta">Keine Einträge</div>') + '</div></div>';
       } else if (todoViewMode === 'compact') {
         box.innerHTML = openRoots.map(td => '<div class="pill" style="display:block;margin-bottom:6px;background:' + (td.displayColor || defaultTodoColor) + ';color:' + getReadableTextColor(td.displayColor || defaultTodoColor) + ';" onclick="openEditEntry(\'todo\', \'' + escapeAttr(td.todoId) + '\', \'' + escapeAttr(td.date) + '\')">' + escapeHtml((td.time ? td.time + ' ' : '') + td.title) + '</div>').join('');
-      } else {
-        box.innerHTML = openRoots.map(td => renderTodoCardRow(td, childrenByParent)).join('');
-      }
+      } else box.innerHTML = openRoots.map(td => renderTodoCardRow(td, childrenByParent)).join('');
 
       const completed = getTodoOccurrencesForList(true).sort((a, b) => (b.date || '').localeCompare(a.date || '') || Number(a.sortOrder || 0) - Number(b.sortOrder || 0));
       document.getElementById('todoCompletedContainer').innerHTML = '<button type="button" class="completed-toggle" onclick="completedExpanded=!completedExpanded;renderTodos();"><span>Erledigte To-dos (' + completed.length + ')</span><span>' + (completedExpanded ? '▲' : '▼') + '</span></button>' +
         (!completedExpanded ? '' : (completed.length ? completed.map(td => '<div class="item-row ' + (showGrayedCompletedTodos ? 'grayed' : '') + '"><div class="item-main"><input type="checkbox" checked onchange="onToggleTodo(\'' + escapeAttr(td.todoId) + '\', false, \'' + escapeAttr(td.date) + '\')" style="flex:0;min-width:auto;width:18px;height:18px;"><span class="item-title done">' + escapeHtml(td.title) + (td.date ? ' (' + escapeHtml(td.date) + ')' : '') + '</span></div></div>').join('') : '<div class="item-meta" style="margin-top:8px;">Keine erledigten To-dos.</div>'));
     }
 
-    function onToggleTodo(todoId, done, occDate) {
-      apiCall('toggleTodo', [getUserId(), todoId, done, occDate, getUserTimezone()], s => { onStateLoaded(s); showToast(done ? 'Erledigt' : 'Wieder geöffnet'); });
-    }
+    function onToggleTodo(todoId, done, occDate) { apiCall('toggleTodo', [getUserId(), todoId, done, occDate, getUserTimezone()], s => { onStateLoaded(s); showToast(done ? 'Erledigt' : 'Wieder geöffnet'); }); }
 
-    /* EINSTELLUNGEN (OHNE NOTIZEN) */
-    function updateGrayedPrefs() {
-      showGrayedPastEvents = Boolean(document.getElementById('optGrayedPastEvents').checked);
-      showGrayedCompletedTodos = Boolean(document.getElementById('optGrayedCompletedTodos').checked);
-      persistSettingsToBackend({ showGrayedPastEvents, showGrayedCompletedTodos }, true);
-      renderCalendar(); renderTodos();
-    }
-
-    function saveProfile() {
-      const email = getActiveEmail();
-      const name = sanitizeClientCleanName(document.getElementById('settingsNameInput').value, email ? email.split('@')[0] : 'Nutzer');
-      document.getElementById('settingsNameInput').value = name;
-      updateInitialsPreview(name);
-      persistSettingsToBackend({ name }, true);
-      showToast('Username gespeichert & synchronisiert');
-    }
-
-    function toggleSharePanel(panelKey) {
-      openSharePanelKey = openSharePanelKey === panelKey ? null : panelKey;
-      renderSettingsVisibilityAndPersonal();
-      renderAllColorPickers();
-    }
-
+    /* EINSTELLUNGEN */
+    function updateGrayedPrefs() { showGrayedPastEvents = Boolean(document.getElementById('optGrayedPastEvents').checked); showGrayedCompletedTodos = Boolean(document.getElementById('optGrayedCompletedTodos').checked); persistSettingsToBackend({ showGrayedPastEvents, showGrayedCompletedTodos }, true); renderCalendar(); renderTodos(); }
+    function saveProfile() { const email = getActiveEmail(), name = sanitizeClientCleanName(document.getElementById('settingsNameInput').value, email ? email.split('@')[0] : 'Nutzer'); document.getElementById('settingsNameInput').value = name; updateInitialsPreview(name); persistSettingsToBackend({ name }, true); showToast('Username gespeichert & synchronisiert'); }
+    function toggleSharePanel(panelKey) { openSharePanelKey = openSharePanelKey === panelKey ? null : panelKey; renderSettingsVisibilityAndPersonal(); renderAllColorPickers(); }
     function renderShareUsersChecklist(kind, shareUrl) {
-      const users = state.sharedUsers || [];
-      const activeSet = new Set(kind === 'todos' ? (state.sharedTodoUsers || []) : (state.sharedCalendarUsers || []));
+      const users = state.sharedUsers || [], activeSet = new Set(kind === 'todos' ? (state.sharedTodoUsers || []) : (state.sharedCalendarUsers || []));
       const linkRow = shareUrl ? '<div class="row" style="align-items:center;margin:6px 0 0;"><input readonly value="' + escapeAttr(shareUrl) + '" onclick="this.select()" style="padding:6px 9px;font-size:0.8rem;background:#f8fafc;">' + renderLinkCopyIconButton(shareUrl, 'Teilen-Link kopieren') + '</div>' : '';
       if (!users.length) return '<div class="share-panel"><span class="item-meta" style="margin:0;">Noch keine geteilten Nutzer vorhanden.</span>' + linkRow + '</div>';
-      return '<div class="share-panel"><div class="item-meta" style="margin:0 0 4px;font-weight:700;color:var(--text);">Teilen mit:</div><div class="share-check-list">' +
-        users.map(u => '<label class="share-check-pill"><input type="checkbox" ' + (activeSet.has(u.userId) ? 'checked' : '') + ' onchange="toggleShareUserForKind(\'' + kind + '\', \'' + escapeAttr(u.userId) + '\', this.checked)"><span>' + escapeHtml(u.name) + '</span></label>').join('') +
-        '</div>' + linkRow + '</div>';
+      return '<div class="share-panel"><div class="item-meta" style="margin:0 0 4px;font-weight:700;color:var(--text);">Teilen mit:</div><div class="share-check-list">' + users.map(u => '<label class="share-check-pill"><input type="checkbox" ' + (activeSet.has(u.userId) ? 'checked' : '') + ' onchange="toggleShareUserForKind(\'' + kind + '\', \'' + escapeAttr(u.userId) + '\', this.checked)"><span>' + escapeHtml(u.name) + '</span></label>').join('') + '</div>' + linkRow + '</div>';
     }
-
     function toggleShareUserForKind(kind, targetUserId, checked) {
-      const list = (kind === 'todos' ? (state.sharedTodoUsers || []) : (state.sharedCalendarUsers || [])).slice();
-      const idx = list.indexOf(targetUserId);
-      if (checked && idx === -1) list.push(targetUserId);
-      if (!checked && idx !== -1) list.splice(idx, 1);
-      if (kind === 'todos') { state.sharedTodoUsers = list; persistSettingsToBackend({ sharedTodoUsers: list }, true); }
-      else { state.sharedCalendarUsers = list; persistSettingsToBackend({ sharedCalendarUsers: list }, true); }
-      showToast('Freigabe aktualisiert');
-      renderSettingsVisibilityAndPersonal(); renderAllColorPickers();
+      const list = (kind === 'todos' ? (state.sharedTodoUsers || []) : (state.sharedCalendarUsers || [])).slice(), idx = list.indexOf(targetUserId);
+      if (checked && idx === -1) list.push(targetUserId); if (!checked && idx !== -1) list.splice(idx, 1);
+      if (kind === 'todos') { state.sharedTodoUsers = list; persistSettingsToBackend({ sharedTodoUsers: list }, true); } else { state.sharedCalendarUsers = list; persistSettingsToBackend({ sharedCalendarUsers: list }, true); }
+      showToast('Freigabe aktualisiert'); renderSettingsVisibilityAndPersonal(); renderAllColorPickers();
     }
 
     function renderAllColorPickers() {
@@ -1480,73 +1375,22 @@ function renderLoadingPlaceholders() {
       renderDotPickerInto('newGroupColorSlot', 'newGroup', newGroupSelectedColor, 'selectNewGroupColor');
       renderDotPickerInto('modalColorSlot', 'modal', modalSelectedColor, 'selectModalColor');
       renderDotPickerInto('noteColorSlot', 'noteCol', noteSelectedColor, 'selectNoteColor');
-
-      (state.personalCalendars || []).forEach(c => {
-        if (document.getElementById('pCalColorSlot_' + c.calId)) {
-          const fn = 'selectExistingPCalColor_' + c.calId;
-          window[fn] = h => setExistingPersonalCalColor(c.calId, h);
-          renderDotPickerInto('pCalColorSlot_' + c.calId, 'pCal_' + c.calId, c.color || defaultCalendarColor, fn);
-        }
-      });
-      (state.todoLists || []).forEach(l => {
-        if (document.getElementById('tListColorSlot_' + l.listId)) {
-          const fn = 'selectExistingTListColor_' + l.listId;
-          window[fn] = h => setExistingTodoListColor(l.listId, h);
-          renderDotPickerInto('tListColorSlot_' + l.listId, 'tList_' + l.listId, l.color || defaultTodoColor, fn);
-        }
-      });
-      (state.externalCalendars || []).forEach(ext => {
-        if (document.getElementById('extCalColorSlot_' + ext.id)) {
-          const fn = 'selectExistingExtCalColor_' + ext.id;
-          window[fn] = h => setExistingExternalCalColor(ext.id, h);
-          renderDotPickerInto('extCalColorSlot_' + ext.id, 'extCal_' + ext.id, ext.color || '#0d9488', fn);
-        }
-      });
-      (state.groups || []).forEach(g => {
-        if (document.getElementById('grpColorSlot_' + g.groupId)) {
-          const fn = 'selectExistingGrpColor_' + g.groupId;
-          window[fn] = h => setExistingGroupColor(g.groupId, h);
-          renderDotPickerInto('grpColorSlot_' + g.groupId, 'grp_' + g.groupId, g.color || defaultCalendarColor, fn);
-        }
-      });
+      (state.personalCalendars || []).forEach(c => { if (document.getElementById('pCalColorSlot_' + c.calId)) { const fn = 'selectExistingPCalColor_' + c.calId; window[fn] = h => setExistingPersonalCalColor(c.calId, h); renderDotPickerInto('pCalColorSlot_' + c.calId, 'pCal_' + c.calId, c.color || defaultCalendarColor, fn); } });
+      (state.todoLists || []).forEach(l => { if (document.getElementById('tListColorSlot_' + l.listId)) { const fn = 'selectExistingTListColor_' + l.listId; window[fn] = h => setExistingTodoListColor(l.listId, h); renderDotPickerInto('tListColorSlot_' + l.listId, 'tList_' + l.listId, l.color || defaultTodoColor, fn); } });
+      (state.externalCalendars || []).forEach(ext => { if (document.getElementById('extCalColorSlot_' + ext.id)) { const fn = 'selectExistingExtCalColor_' + ext.id; window[fn] = h => setExistingExternalCalColor(ext.id, h); renderDotPickerInto('extCalColorSlot_' + ext.id, 'extCal_' + ext.id, ext.color || '#0d9488', fn); } });
+      (state.groups || []).forEach(g => { if (document.getElementById('grpColorSlot_' + g.groupId)) { const fn = 'selectExistingGrpColor_' + g.groupId; window[fn] = h => setExistingGroupColor(g.groupId, h); renderDotPickerInto('grpColorSlot_' + g.groupId, 'grp_' + g.groupId, g.color || defaultCalendarColor, fn); } });
     }
-
     function renderDotPickerInto(containerId, key, activeHex, fnName) {
-      const box = document.getElementById(containerId);
-      if (!box) return;
+      const box = document.getElementById(containerId); if (!box) return;
       const cur = isHexColor(activeHex) ? activeHex : DEFAULT_CAL_COLOR;
-      const pop = openColorPickerKey !== key ? '' : '<div class="color-popover" onclick="event.stopPropagation()">' +
-        DEFAULT_COLORS.concat(customColors).map(c => '<button type="button" class="preset-swatch ' + (cur.toLowerCase() === c.hex.toLowerCase() ? 'active' : '') + '" style="background:' + c.hex + ';" onclick="' + fnName + '(\'' + c.hex + '\')"></button>').join('') +
-        '<button type="button" class="custom-color-btn" onclick="openCustomColorModal(\'' + key + '\')">+ Eigene</button></div>';
+      const pop = openColorPickerKey !== key ? '' : '<div class="color-popover" onclick="event.stopPropagation()">' + DEFAULT_COLORS.concat(customColors).map(c => '<button type="button" class="preset-swatch ' + (cur.toLowerCase() === c.hex.toLowerCase() ? 'active' : '') + '" style="background:' + c.hex + ';" onclick="' + fnName + '(\'' + c.hex + '\')"></button>').join('') + '<button type="button" class="custom-color-btn" onclick="openCustomColorModal(\'' + key + '\')">+ Eigene</button></div>';
       box.innerHTML = '<div class="color-picker-wrap"><button type="button" class="color-dot-btn" style="background:' + cur + ';" onclick="openColorPickerKey=(openColorPickerKey===\'' + key + '\'?null:\'' + key + '\');renderAllColorPickers();"></button>' + pop + '</div>';
     }
 
-    function setExistingPersonalCalColor(calId, hex) {
-      state.personalCalendars = (state.personalCalendars || []).map(c => c.calId === calId ? Object.assign({}, c, { color: hex }) : c);
-      openColorPickerKey = null;
-      persistSettingsToBackend({ personalCalendars: state.personalCalendars }, true);
-      renderSettingsVisibilityAndPersonal(); renderAllColorPickers(); renderMultiSelectBars(); renderCalendar();
-    }
-    function setExistingTodoListColor(listId, hex) {
-      state.todoLists = (state.todoLists || []).map(l => l.listId === listId ? Object.assign({}, l, { color: hex }) : l);
-      openColorPickerKey = null;
-      persistSettingsToBackend({ todoLists: state.todoLists }, true);
-      renderSettingsVisibilityAndPersonal(); renderAllColorPickers(); renderMultiSelectBars(); renderTodos();
-    }
-    function setExistingExternalCalColor(extId, hex) {
-      state.externalCalendars = (state.externalCalendars || []).map(c => c.id === extId ? Object.assign({}, c, { color: hex }) : c);
-      openColorPickerKey = null;
-      persistSettingsToBackend({ externalCalendars: state.externalCalendars }, true);
-      renderExternalCalendarsSettings(); renderAllColorPickers(); renderMultiSelectBars(); renderCalendar();
-    }
-    function setExistingGroupColor(groupId, hex) {
-      const grp = (state.groups || []).find(g => g.groupId === groupId);
-      if (!grp) return;
-      grp.color = hex; openColorPickerKey = null;
-      renderSettingsGroups(); renderAllColorPickers(); renderMultiSelectBars(); renderCalendar();
-      apiCall('updateGroup', [getUserId(), groupId, grp.name, hex, getUserTimezone()], s => { onStateLoaded(s); showToast('Gruppenfarbe synchronisiert'); });
-    }
-
+    function setExistingPersonalCalColor(calId, hex) { state.personalCalendars = (state.personalCalendars || []).map(c => c.calId === calId ? Object.assign({}, c, { color: hex }) : c); openColorPickerKey = null; persistSettingsToBackend({ personalCalendars: state.personalCalendars }, true); renderSettingsVisibilityAndPersonal(); renderAllColorPickers(); renderMultiSelectBars(); renderCalendar(); }
+    function setExistingTodoListColor(listId, hex) { state.todoLists = (state.todoLists || []).map(l => l.listId === listId ? Object.assign({}, l, { color: hex }) : l); openColorPickerKey = null; persistSettingsToBackend({ todoLists: state.todoLists }, true); renderSettingsVisibilityAndPersonal(); renderAllColorPickers(); renderMultiSelectBars(); renderTodos(); }
+    function setExistingExternalCalColor(extId, hex) { state.externalCalendars = (state.externalCalendars || []).map(c => c.id === extId ? Object.assign({}, c, { color: hex }) : c); openColorPickerKey = null; persistSettingsToBackend({ externalCalendars: state.externalCalendars }, true); renderExternalCalendarsSettings(); renderAllColorPickers(); renderMultiSelectBars(); renderCalendar(); }
+    function setExistingGroupColor(groupId, hex) { const grp = (state.groups || []).find(g => g.groupId === groupId); if (!grp) return; grp.color = hex; openColorPickerKey = null; renderSettingsGroups(); renderAllColorPickers(); renderMultiSelectBars(); renderCalendar(); apiCall('updateGroup', [getUserId(), groupId, grp.name, hex, getUserTimezone()], s => { onStateLoaded(s); showToast('Gruppenfarbe synchronisiert'); }); }
     function selectDefaultCalendarColor(h) { defaultCalendarColor = h; openColorPickerKey = null; persistSettingsToBackend({ defaultCalendarColor: h }, true); renderAllColorPickers(); renderMultiSelectBars(); renderCalendar(); }
     function selectDefaultTodoColor(h) { defaultTodoColor = h; openColorPickerKey = null; persistSettingsToBackend({ defaultTodoColor: h }, true); renderSettingsVisibilityAndPersonal(); renderAllColorPickers(); renderMultiSelectBars(); renderCalendar(); renderTodos(); }
     function selectHolidayColor(h) { holidayColor = h; openColorPickerKey = null; persistSettingsToBackend({ holidayColor: h }, true); renderSettingsVisibilityAndPersonal(); renderAllColorPickers(); renderMultiSelectBars(); renderCalendar(); }
@@ -1559,122 +1403,83 @@ function renderLoadingPlaceholders() {
     function openCustomColorModal(key) {
       openColorPickerKey = null; renderAllColorPickers();
       customColorCallback = hex => {
-        if (key === 'defCal') selectDefaultCalendarColor(hex);
-        else if (key === 'todoCal') selectDefaultTodoColor(hex);
-        else if (key === 'holidayCal') selectHolidayColor(hex);
-        else if (key === 'newExtCal') selectNewExtCalColor(hex);
-        else if (key === 'newPersonalCal') selectNewPersonalCalColor(hex);
-        else if (key === 'newTodoList') selectNewTodoListColor(hex);
-        else if (key === 'newGroup') selectNewGroupColor(hex);
-        else if (key === 'modal') selectModalColor(hex);
-        else if (key === 'noteCol') selectNoteColor(hex);
-        else if (key && key.indexOf('pCal_') === 0) setExistingPersonalCalColor(key.slice(5), hex);
-        else if (key && key.indexOf('tList_') === 0) setExistingTodoListColor(key.slice(6), hex);
-        else if (key && key.indexOf('extCal_') === 0) setExistingExternalCalColor(key.slice(7), hex);
-        else if (key && key.indexOf('grp_') === 0) setExistingGroupColor(key.slice(4), hex);
+        if (key === 'defCal') selectDefaultCalendarColor(hex); else if (key === 'todoCal') selectDefaultTodoColor(hex); else if (key === 'holidayCal') selectHolidayColor(hex);
+        else if (key === 'newExtCal') selectNewExtCalColor(hex); else if (key === 'newPersonalCal') selectNewPersonalCalColor(hex); else if (key === 'newTodoList') selectNewTodoListColor(hex);
+        else if (key === 'newGroup') selectNewGroupColor(hex); else if (key === 'modal') selectModalColor(hex); else if (key === 'noteCol') selectNoteColor(hex);
+        else if (key && key.indexOf('pCal_') === 0) setExistingPersonalCalColor(key.slice(5), hex); else if (key && key.indexOf('tList_') === 0) setExistingTodoListColor(key.slice(6), hex);
+        else if (key && key.indexOf('extCal_') === 0) setExistingExternalCalColor(key.slice(7), hex); else if (key && key.indexOf('grp_') === 0) setExistingGroupColor(key.slice(4), hex);
       };
       document.getElementById('customColorModal').classList.remove('hidden');
     }
     function closeCustomColorModal() { customColorCallback = null; document.getElementById('customColorModal').classList.add('hidden'); }
     function confirmCustomColor() {
-      const hex = document.getElementById('customColorPicker').value;
-      const name = document.getElementById('customColorName').value.trim() || hex;
-      if (!customColors.some(c => c.hex.toLowerCase() === hex.toLowerCase())) {
-        customColors.push({ hex, name });
-        persistSettingsToBackend({ customColors }, true);
-      }
+      const hex = document.getElementById('customColorPicker').value, name = document.getElementById('customColorName').value.trim() || hex;
+      if (!customColors.some(c => c.hex.toLowerCase() === hex.toLowerCase())) { customColors.push({ hex, name }); persistSettingsToBackend({ customColors }, true); }
       const cb = customColorCallback; closeCustomColorModal(); if (cb) cb(hex);
     }
 
     function handleAddExternalCalendar() {
-      const name = document.getElementById('newExtCalNameInput').value.trim();
-      const url = document.getElementById('newExtCalUrlInput').value.trim();
+      const name = document.getElementById('newExtCalNameInput').value.trim(), url = document.getElementById('newExtCalUrlInput').value.trim();
       if (!isValidCalendarFeedUrl(url)) return showToast('Bitte eine gültige http(s):// oder webcal:// URL eingeben.');
-      const id = 'ext_' + Date.now().toString(36);
-      const next = (state.externalCalendars || []).concat([{ id, name: name || 'Externer Kalender', url, color: newExtCalSelectedColor }]);
+      const id = 'ext_' + Date.now().toString(36), next = (state.externalCalendars || []).concat([{ id, name: name || 'Externer Kalender', url, color: newExtCalSelectedColor }]);
       state.externalCalendars = next; calSelectedKeys.add('ext:' + id);
       document.getElementById('newExtCalNameInput').value = ''; document.getElementById('newExtCalUrlInput').value = '';
       persistSettingsToBackend({ externalCalendars: next, calSelectedKeys: Array.from(calSelectedKeys) }, true);
-      renderExternalCalendarsSettings(); renderAllColorPickers(); renderMultiSelectBars();
-      runExternalCalendarDiag(id, url);
+      renderExternalCalendarsSettings(); renderAllColorPickers(); renderMultiSelectBars(); runExternalCalendarDiag(id, url);
     }
-
     function runExternalCalendarDiag(extId, url) {
-      extDiagResults[extId] = 'Prüfe Feed...';
-      renderExternalCalendarsSettings(); renderAllColorPickers();
+      extDiagResults[extId] = 'Prüfe Feed...'; renderExternalCalendarsSettings(); renderAllColorPickers();
       apiCall('testExternalCal', [url, getUserTimezone()], res => {
         const ex = (res && res.sample || []).map(s => s.date + (s.time ? ' ' + s.time : '') + ': ' + s.title).join(' | ');
         extDiagResults[extId] = res ? (res.message + (ex ? ' — Beispiele: ' + ex : '')) : 'Keine Antwort.';
         renderExternalCalendarsSettings(); renderAllColorPickers();
       }, err => { extDiagResults[extId] = 'Fehler: ' + err.message; renderExternalCalendarsSettings(); renderAllColorPickers(); });
     }
-
     function handleDeleteExternalCalendar(extId) {
-      state.externalCalendars = (state.externalCalendars || []).filter(c => c.id !== extId);
-      delete extDiagResults[extId]; calSelectedKeys.delete('ext:' + extId); hiddenCalendarKeys.delete('ext:' + extId);
+      state.externalCalendars = (state.externalCalendars || []).filter(c => c.id !== extId); delete extDiagResults[extId]; calSelectedKeys.delete('ext:' + extId); hiddenCalendarKeys.delete('ext:' + extId);
       persistSettingsToBackend({ externalCalendars: state.externalCalendars, hiddenCalendarKeys: Array.from(hiddenCalendarKeys), calSelectedKeys: Array.from(calSelectedKeys) }, true);
       renderExternalCalendarsSettings(); renderAllColorPickers(); renderMultiSelectBars(); renderCalendar();
     }
-
     function renderExternalCalendarsSettings() {
-      const box = document.getElementById('settingsExternalCalendarsList');
-      const list = state.externalCalendars || [];
+      const box = document.getElementById('settingsExternalCalendarsList'), list = state.externalCalendars || [];
       if (!list.length) { box.innerHTML = '<div class="item-meta">Noch kein externer Kalender angelegt.</div>'; return; }
       box.innerHTML = list.map(ext => {
-        const key = 'ext:' + ext.id, hid = hiddenCalendarKeys.has(key);
-        const diag = extDiagResults[ext.id] ? '<div class="diag-box">' + escapeHtml(extDiagResults[ext.id]) + '</div>' : '';
+        const key = 'ext:' + ext.id, hid = hiddenCalendarKeys.has(key), diag = extDiagResults[ext.id] ? '<div class="diag-box">' + escapeHtml(extDiagResults[ext.id]) + '</div>' : '';
         return '<div class="cal-manage-item ' + (hid ? 'is-hidden-cal' : '') + '" style="border-left-color:' + (ext.color || '#0d9488') + ';"><div class="row" style="align-items:center;margin-bottom:0;"><div style="flex:1;min-width:0;"><strong>' + escapeHtml(ext.name) + '</strong><div class="item-meta" style="margin:0;word-break:break-all;">' + escapeHtml(ext.url) + '</div></div><div id="extCalColorSlot_' + escapeAttr(ext.id) + '"></div>' + renderVisibilityButton(key, hid) + '<button type="button" class="ghost" onclick="runExternalCalendarDiag(\'' + escapeAttr(ext.id) + '\', \'' + escapeAttr(ext.url) + '\')">Testen</button><button class="danger" onclick="handleDeleteExternalCalendar(\'' + escapeAttr(ext.id) + '\')">Löschen</button></div>' + diag + '</div>';
       }).join('');
     }
 
     function handleCreatePersonalCalendar() {
-      const name = sanitizeClientCleanName(document.getElementById('newPersonalCalNameInput').value, '');
-      if (!name) return showToast('Name eingeben.');
-      const id = 'pcal_' + Date.now().toString(36);
-      const list = (state.personalCalendars && state.personalCalendars.length ? state.personalCalendars : [{ calId: 'default', name: 'Mein Kalender', color: defaultCalendarColor }]).concat([{ calId: id, name, color: newPersonalCalSelectedColor }]);
-      state.personalCalendars = list; calSelectedKeys.add('pcal:' + id);
-      document.getElementById('newPersonalCalNameInput').value = '';
+      const name = sanitizeClientCleanName(document.getElementById('newPersonalCalNameInput').value, ''); if (!name) return showToast('Name eingeben.');
+      const id = 'pcal_' + Date.now().toString(36), list = (state.personalCalendars && state.personalCalendars.length ? state.personalCalendars : [{ calId: 'default', name: 'Mein Kalender', color: defaultCalendarColor }]).concat([{ calId: id, name, color: newPersonalCalSelectedColor }]);
+      state.personalCalendars = list; calSelectedKeys.add('pcal:' + id); document.getElementById('newPersonalCalNameInput').value = '';
       persistSettingsToBackend({ personalCalendars: list, calSelectedKeys: Array.from(calSelectedKeys) }, true);
       renderSettingsVisibilityAndPersonal(); renderAllColorPickers(); renderMultiSelectBars(); renderModalTargetButtons();
     }
-
     function handleCreateTodoList() {
-      const name = sanitizeClientCleanName(document.getElementById('newTodoListNameInput').value, '');
-      if (!name) return showToast('Namen für To-do-Liste eingeben.');
-      const id = 'tlist_' + Date.now().toString(36);
-      const list = (state.todoLists && state.todoLists.length ? state.todoLists : [{ listId: 'default', name: 'Meine To-dos', color: defaultTodoColor }]).concat([{ listId: id, name, color: newTodoListSelectedColor }]);
-      state.todoLists = list; todoSelectedKeys.add('tlist:' + id);
-      document.getElementById('newTodoListNameInput').value = '';
+      const name = sanitizeClientCleanName(document.getElementById('newTodoListNameInput').value, ''); if (!name) return showToast('Namen für To-do-Liste eingeben.');
+      const id = 'tlist_' + Date.now().toString(36), list = (state.todoLists && state.todoLists.length ? state.todoLists : [{ listId: 'default', name: 'Meine To-dos', color: defaultTodoColor }]).concat([{ listId: id, name, color: newTodoListSelectedColor }]);
+      state.todoLists = list; todoSelectedKeys.add('tlist:' + id); document.getElementById('newTodoListNameInput').value = '';
       persistSettingsToBackend({ todoLists: list, todoSelectedKeys: Array.from(todoSelectedKeys) }, true);
-      renderSettingsVisibilityAndPersonal(); renderAllColorPickers(); renderMultiSelectBars(); renderModalTargetButtons();
-      showToast('To-do-Liste angelegt');
+      renderSettingsVisibilityAndPersonal(); renderAllColorPickers(); renderMultiSelectBars(); renderModalTargetButtons(); showToast('To-do-Liste angelegt');
     }
-
     function handleDeleteTodoList(listId) {
       if (listId === 'default') return;
-      state.todoLists = (state.todoLists || []).filter(l => l.listId !== listId);
-      todoSelectedKeys.delete('tlist:' + listId);
+      state.todoLists = (state.todoLists || []).filter(l => l.listId !== listId); todoSelectedKeys.delete('tlist:' + listId);
       persistSettingsToBackend({ todoLists: state.todoLists, todoSelectedKeys: Array.from(todoSelectedKeys) }, true);
       renderSettingsVisibilityAndPersonal(); renderAllColorPickers(); renderMultiSelectBars(); renderTodos();
     }
 
     function renderSettingsVisibilityAndPersonal() {
-      const box = document.getElementById('settingsVisibilityAndPersonalList');
-      const holHid = hiddenCalendarKeys.has(HOLIDAY_CAL_KEY);
+      const box = document.getElementById('settingsVisibilityAndPersonalList'), holHid = hiddenCalendarKeys.has(HOLIDAY_CAL_KEY);
       let html = '<div class="cal-manage-item ' + (holHid ? 'is-hidden-cal' : '') + '" style="border-left-color:' + holidayColor + ';"><div class="row" style="align-items:center;margin-bottom:0;"><div style="flex:1;min-width:0;"><strong>Deutsche Feiertage</strong><div class="item-meta" style="margin:0;">Für alle verfügbar</div></div><div id="holidayCalColorSlot"></div>' + renderVisibilityButton(HOLIDAY_CAL_KEY, holHid) + '</div></div>';
-
-      const todoHid = hiddenCalendarKeys.has(TODO_CAL_KEY);
-      const todoShareOpen = openSharePanelKey === 'todo_share';
+      const todoHid = hiddenCalendarKeys.has(TODO_CAL_KEY), todoShareOpen = openSharePanelKey === 'todo_share';
       html += '<div class="cal-manage-item ' + (todoHid ? 'is-hidden-cal' : '') + '" style="border-left-color:' + defaultTodoColor + ';"><div class="row" style="align-items:center;margin-bottom:0;"><div style="flex:1;min-width:0;"><strong>To-dos (Kalenderanzeige)</strong></div><div id="todoCalColorSlot"></div>' + renderShareIconButton('todo_share', todoShareOpen, 'To-dos teilen') + renderVisibilityButton(TODO_CAL_KEY, todoHid) + '</div>' + (todoShareOpen ? renderShareUsersChecklist('todos', buildDirectShareUrl('todos')) : '') + '</div>';
-
-      const pCals = state.personalCalendars && state.personalCalendars.length ? state.personalCalendars : [{ calId: 'default', name: 'Mein Kalender', color: defaultCalendarColor }];
-      const calShareOpen = openSharePanelKey === 'cal_share';
+      const pCals = state.personalCalendars && state.personalCalendars.length ? state.personalCalendars : [{ calId: 'default', name: 'Mein Kalender', color: defaultCalendarColor }], calShareOpen = openSharePanelKey === 'cal_share';
       pCals.forEach((c, idx) => {
-        const k = pCals.length <= 1 ? 'personal' : ('pcal:' + c.calId);
-        const hid = hiddenCalendarKeys.has(k);
+        const k = pCals.length <= 1 ? 'personal' : ('pcal:' + c.calId), hid = hiddenCalendarKeys.has(k);
         html += '<div class="cal-manage-item ' + (hid ? 'is-hidden-cal' : '') + '" style="border-left-color:' + (c.color || defaultCalendarColor) + ';"><div class="row" style="align-items:center;margin-bottom:0;"><div style="flex:1;min-width:0;"><strong>' + escapeHtml(sanitizeClientCleanName(c.name, 'Mein Kalender')) + '</strong><div class="item-meta" style="margin:0;">Kalender</div></div><div id="pCalColorSlot_' + escapeAttr(c.calId) + '"></div>' + (idx === 0 ? renderShareIconButton('cal_share', calShareOpen, 'Kalender teilen') : '') + renderVisibilityButton(k, hid) + '</div>' + (idx === 0 && calShareOpen ? renderShareUsersChecklist('calendar', buildDirectShareUrl('calendar')) : '') + '</div>';
       });
-
       (state.todoLists || []).forEach(l => {
         const k = 'tlist:' + l.listId, hid = hiddenCalendarKeys.has(k);
         html += '<div class="cal-manage-item ' + (hid ? 'is-hidden-cal' : '') + '" style="border-left-color:' + (l.color || defaultTodoColor) + ';"><div class="row" style="align-items:center;margin-bottom:0;"><div style="flex:1;min-width:0;"><strong>' + escapeHtml(l.name) + '</strong><div class="item-meta" style="margin:0;">To-do-Liste</div></div><div id="tListColorSlot_' + escapeAttr(l.listId) + '"></div>' + renderVisibilityButton(k, hid) + (l.listId !== 'default' ? '<button class="danger" onclick="handleDeleteTodoList(\'' + escapeAttr(l.listId) + '\')">Löschen</button>' : '') + '</div></div>';
@@ -1682,39 +1487,26 @@ function renderLoadingPlaceholders() {
       box.innerHTML = html;
     }
 
-    function handleCreateGroup() {
-      const name = document.getElementById('newGroupNameInput').value.trim();
-      if (!name) return showToast('Gruppennamen eingeben.');
-      apiCall('createGroup', [getUserId(), name, newGroupSelectedColor, getUserTimezone()], s => { onStateLoaded(s); document.getElementById('newGroupNameInput').value = ''; showToast('Gruppe angelegt'); });
-    }
-    function handleDeleteGroup(groupId) {
-      apiCall('deleteGroup', [getUserId(), groupId, getUserTimezone()], s => { onStateLoaded(s); showToast('Gruppe gelöscht'); });
-    }
+    function handleCreateGroup() { const name = document.getElementById('newGroupNameInput').value.trim(); if (!name) return showToast('Gruppennamen eingeben.'); apiCall('createGroup', [getUserId(), name, newGroupSelectedColor, getUserTimezone()], s => { onStateLoaded(s); document.getElementById('newGroupNameInput').value = ''; showToast('Gruppe angelegt'); }); }
+    function handleDeleteGroup(groupId) { apiCall('deleteGroup', [getUserId(), groupId, getUserTimezone()], s => { onStateLoaded(s); showToast('Gruppe gelöscht'); }); }
     function renderSettingsGroups() {
-      const box = document.getElementById('settingsGroupsList');
-      const groups = state.groups || [];
+      const box = document.getElementById('settingsGroupsList'), groups = state.groups || [];
       if (!groups.length) { box.innerHTML = '<div class="item-meta">Noch keine Gruppen.</div>'; return; }
       box.innerHTML = groups.map(g => {
-        const k = 'group:' + g.groupId, hid = hiddenCalendarKeys.has(k);
-        const inviteUrl = WEB_APP_URL ? (WEB_APP_URL + '?group=' + encodeURIComponent(g.groupId) + '&invite=' + encodeURIComponent(g.inviteCode || '')) : '';
+        const k = 'group:' + g.groupId, hid = hiddenCalendarKeys.has(k), inviteUrl = WEB_APP_URL ? (WEB_APP_URL + '?group=' + encodeURIComponent(g.groupId) + '&invite=' + encodeURIComponent(g.inviteCode || '')) : '';
         return '<div class="cal-manage-item ' + (hid ? 'is-hidden-cal' : '') + '" style="border-left-color:' + (g.color || defaultCalendarColor) + ';"><div class="row" style="align-items:center;margin-bottom:0;"><div style="flex:1;min-width:0;"><strong>' + escapeHtml(g.name) + '</strong></div><div id="grpColorSlot_' + escapeAttr(g.groupId) + '"></div>' + (inviteUrl ? renderLinkCopyIconButton(inviteUrl, 'Einladungslink kopieren') : '') + renderVisibilityButton(k, hid) + '<button class="danger" onclick="handleDeleteGroup(\'' + escapeAttr(g.groupId) + '\')">Löschen</button></div></div>';
       }).join('');
     }
 
-    /* EINTRAGS-MODAL (TERMIN / TO-DO) */
+    /* EINTRAGS-MODAL */
     function renderModalTargetButtons() {
-      const isTodo = document.getElementById('modalItemType').value === 'todo';
-      const targets = [];
-      if (isTodo) {
-        (state.todoLists || [{ listId: 'default', name: 'Meine To-dos', color: defaultTodoColor }]).forEach(l => targets.push({ key: 'tlist:' + l.listId, label: l.name, color: l.color || defaultTodoColor }));
-      } else {
-        (state.personalCalendars || [{ calId: 'default', name: 'Mein Kalender', color: defaultCalendarColor }]).forEach(c => targets.push({ key: 'pcal:' + c.calId, label: c.name, color: c.color || defaultCalendarColor }));
-      }
+      const isTodo = document.getElementById('modalItemType').value === 'todo', targets = [];
+      if (isTodo) (state.todoLists || [{ listId: 'default', name: 'Meine To-dos', color: defaultTodoColor }]).forEach(l => targets.push({ key: 'tlist:' + l.listId, label: l.name, color: l.color || defaultTodoColor }));
+      else (state.personalCalendars || [{ calId: 'default', name: 'Mein Kalender', color: defaultCalendarColor }]).forEach(c => targets.push({ key: 'pcal:' + c.calId, label: c.name, color: c.color || defaultCalendarColor }));
       (state.groups || []).forEach(g => targets.push({ key: 'group:' + g.groupId, label: g.name, color: g.color || defaultCalendarColor }));
       if (!targets.some(t => t.key === modalTargetKey) && targets.length) modalTargetKey = targets[0].key;
       document.getElementById('modalTargetButtons').innerHTML = targets.map(t => '<button type="button" class="target-btn ' + (modalTargetKey === t.key ? 'active' : '') + '" style="border-color:' + t.color + ';" onclick="modalTargetKey=\'' + escapeAttr(t.key) + '\';renderModalTargetButtons();">' + escapeHtml(t.label) + '</button>').join('');
     }
-
     function onRepeatTypeChange() {
       const type = document.getElementById('repType').value;
       document.getElementById('repWeeklyBox').classList.toggle('hidden', type !== 'weekly');
@@ -1723,50 +1515,23 @@ function renderLoadingPlaceholders() {
       document.getElementById('repEndDateBox').classList.toggle('hidden', type === 'none');
     }
     function toggleWeekdayChip(btn) { btn.classList.toggle('active'); }
-    function onStartDateChange() {
-      const s = document.getElementById('modalDate').value, e = document.getElementById('modalEndDate');
-      if (s && (!e.value || e.value < s)) e.value = s;
-    }
-
-    function addSubTodoFromInput() {
-      const inp = document.getElementById('subTodoInput');
-      if (!inp.value.trim()) return;
-      subTodoDrafts.push({ todoId: '', title: inp.value.trim() }); inp.value = ''; renderSubTodoDrafts();
-    }
+    function onStartDateChange() { const s = document.getElementById('modalDate').value, e = document.getElementById('modalEndDate'); if (s && (!e.value || e.value < s)) e.value = s; }
+    function addSubTodoFromInput() { const inp = document.getElementById('subTodoInput'); if (!inp.value.trim()) return; subTodoDrafts.push({ todoId: '', title: inp.value.trim() }); inp.value = ''; renderSubTodoDrafts(); }
     function removeSubTodoDraft(idx) { subTodoDrafts.splice(idx, 1); renderSubTodoDrafts(); }
-    function moveSubTodoDraft(idx, delta) {
-      const next = idx + delta;
-      if (next < 0 || next >= subTodoDrafts.length) return;
-      const [item] = subTodoDrafts.splice(idx, 1);
-      subTodoDrafts.splice(next, 0, item); renderSubTodoDrafts();
-    }
+    function moveSubTodoDraft(idx, delta) { const next = idx + delta; if (next < 0 || next >= subTodoDrafts.length) return; const [item] = subTodoDrafts.splice(idx, 1); subTodoDrafts.splice(next, 0, item); renderSubTodoDrafts(); }
     function renderSubTodoDrafts() {
       const box = document.getElementById('subTodoDraftList');
       if (!subTodoDrafts.length) { box.innerHTML = '<div class="item-meta" style="margin:0;">Keine Unterpunkte.</div>'; return; }
-      box.innerHTML = subTodoDrafts.map((s, idx) =>
-        '<div class="subtodo-row"><input value="' + escapeAttr(s.title) + '" oninput="subTodoDrafts[' + idx + '].title=this.value" style="padding:5px 8px;font-size:0.86rem;"><div class="inline-todo-tools"><button type="button" class="inline-mini-btn" ' + (idx === 0 ? 'disabled' : '') + ' onclick="moveSubTodoDraft(' + idx + ', -1)">↑</button><button type="button" class="inline-mini-btn" ' + (idx === subTodoDrafts.length - 1 ? 'disabled' : '') + ' onclick="moveSubTodoDraft(' + idx + ', 1)">↓</button><button type="button" class="danger" style="padding:4px 8px;font-size:0.78rem;" onclick="removeSubTodoDraft(' + idx + ')">✕</button></div></div>'
-      ).join('');
+      box.innerHTML = subTodoDrafts.map((s, idx) => '<div class="subtodo-row"><input value="' + escapeAttr(s.title) + '" oninput="subTodoDrafts[' + idx + '].title=this.value" style="padding:5px 8px;font-size:0.86rem;"><div class="inline-todo-tools"><button type="button" class="inline-mini-btn" ' + (idx === 0 ? 'disabled' : '') + ' onclick="moveSubTodoDraft(' + idx + ', -1)">↑</button><button type="button" class="inline-mini-btn" ' + (idx === subTodoDrafts.length - 1 ? 'disabled' : '') + ' onclick="moveSubTodoDraft(' + idx + ', 1)">↓</button><button type="button" class="danger" style="padding:4px 8px;font-size:0.78rem;" onclick="removeSubTodoDraft(' + idx + ')">✕</button></div></div>').join('');
     }
-
     function renderQuickMoveBox(isEdit, type, id, baseDate, occStart) {
-      const box = document.getElementById('quickMoveBox');
-      if (!isEdit || (type !== 'event' && type !== 'todo')) { box.classList.add('hidden'); return; }
-      box.classList.remove('hidden');
-      const t = todayIso(), ref = baseDate || t;
-      const quickDates = [{ label: 'Heute', iso: t }, { label: 'Morgen', iso: addDaysIso(t, 1) }, { label: '+1 Tag', iso: addDaysIso(ref, 1) }, { label: '+7 Tage', iso: addDaysIso(ref, 7) }];
-      document.getElementById('quickMoveButtons').innerHTML = quickDates.map(q =>
-        '<button type="button" class="quick-move-btn" onclick="executeQuickMove(\'' + escapeAttr(type) + '\', \'' + escapeAttr(id) + '\', \'' + escapeAttr(occStart || ref) + '\', \'' + escapeAttr(q.iso) + '\')">' + escapeHtml(q.label) + ' (' + escapeHtml(q.iso) + ')</button>'
-      ).join('');
+      const box = document.getElementById('quickMoveBox'); if (!isEdit || (type !== 'event' && type !== 'todo')) { box.classList.add('hidden'); return; }
+      box.classList.remove('hidden'); const t = todayIso(), ref = baseDate || t;
+      document.getElementById('quickMoveButtons').innerHTML = [{ label: 'Heute', iso: t }, { label: 'Morgen', iso: addDaysIso(t, 1) }, { label: '+1 Tag', iso: addDaysIso(ref, 1) }, { label: '+7 Tage', iso: addDaysIso(ref, 7) }].map(q => '<button type="button" class="quick-move-btn" onclick="executeQuickMove(\'' + escapeAttr(type) + '\', \'' + escapeAttr(id) + '\', \'' + escapeAttr(occStart || ref) + '\', \'' + escapeAttr(q.iso) + '\')">' + escapeHtml(q.label) + ' (' + escapeHtml(q.iso) + ')</button>').join('');
     }
-
     function executeQuickMove(type, id, occStart, targetIso) {
-      if (type === 'event') {
-        apiCall('moveEvent', [getUserId(), id, occStart, targetIso, 'occurrence', getUserTimezone()], s => { onStateLoaded(s); closeEntryModal(); showToast('Termin verschoben'); });
-      } else if (type === 'todo') {
-        const td = (state.todos || []).find(t => t.todoId === id);
-        if (!td) return;
-        apiCall('updateTodo', [getUserId(), id, Object.assign({}, td, { date: targetIso, endDate: targetIso }), getUserTimezone()], s => { onStateLoaded(s); closeEntryModal(); showToast('To-do verschoben'); });
-      }
+      if (type === 'event') apiCall('moveEvent', [getUserId(), id, occStart, targetIso, 'occurrence', getUserTimezone()], s => { onStateLoaded(s); closeEntryModal(); showToast('Termin verschoben'); });
+      else if (type === 'todo') { const td = (state.todos || []).find(t => t.todoId === id); if (!td) return; apiCall('updateTodo', [getUserId(), id, Object.assign({}, td, { date: targetIso, endDate: targetIso }), getUserTimezone()], s => { onStateLoaded(s); closeEntryModal(); showToast('To-do verschoben'); }); }
     }
 
     function openCreateModal() {
@@ -1774,115 +1539,72 @@ function renderLoadingPlaceholders() {
       if (activeSec === 'notes') { openNoteModal(''); return; }
       const isTodo = activeSec === 'todos';
       document.getElementById('modalItemType').value = isTodo ? 'todo' : 'event';
-      document.getElementById('modalEditingId').value = '';
-      document.getElementById('modalOccStartDate').value = '';
+      document.getElementById('modalEditingId').value = ''; document.getElementById('modalOccStartDate').value = '';
       document.getElementById('modalHeading').textContent = isTodo ? 'Neues To-do' : 'Neuer Termin';
-      document.getElementById('modalDeleteBtn').classList.add('hidden');
-      document.getElementById('quickMoveBox').classList.add('hidden');
-      document.getElementById('modalEndDatePair').classList.toggle('hidden', isTodo);
-      document.getElementById('modalSubTodosBox').classList.toggle('hidden', !isTodo);
+      document.getElementById('modalDeleteBtn').classList.add('hidden'); document.getElementById('quickMoveBox').classList.add('hidden');
+      document.getElementById('modalEndDatePair').classList.toggle('hidden', isTodo); document.getElementById('modalSubTodosBox').classList.toggle('hidden', !isTodo);
       const d = selectedDateStr || todayIso();
       document.getElementById('modalTitle').value = ''; document.getElementById('modalDate').value = d; document.getElementById('modalEndDate').value = d;
       document.getElementById('modalTime').value = ''; document.getElementById('modalEndTime').value = ''; document.getElementById('modalNotes').value = '';
       document.getElementById('repType').value = 'none'; document.getElementById('repEndDate').value = ''; document.getElementById('repDayOfMonth').value = '';
       document.querySelectorAll('#repWeekdayChips .dow-chip').forEach(ch => ch.classList.remove('active'));
       onRepeatTypeChange(); subTodoDrafts = []; renderSubTodoDrafts();
-      modalTargetKey = isTodo ? 'tlist:default' : 'pcal:default';
-      modalSelectedColor = isTodo ? defaultTodoColor : defaultCalendarColor;
-      renderAllColorPickers(); renderModalTargetButtons();
-      document.getElementById('entryModal').classList.remove('hidden');
+      modalTargetKey = isTodo ? 'tlist:default' : 'pcal:default'; modalSelectedColor = isTodo ? defaultTodoColor : defaultCalendarColor;
+      renderAllColorPickers(); renderModalTargetButtons(); document.getElementById('entryModal').classList.remove('hidden');
     }
 
     function openEditEntry(type, id, occStart) {
       if (type === 'holiday' || type === 'external') return showToast('Externer oder Feiertagseintrag');
-      const isTodo = type === 'todo';
-      const item = (isTodo ? state.todos : state.events).find(x => (isTodo ? x.todoId : x.eventId) === id);
+      const isTodo = type === 'todo', item = (isTodo ? state.todos : state.events).find(x => (isTodo ? x.todoId : x.eventId) === id);
       if (!item) return;
-      document.getElementById('modalItemType').value = type;
-      document.getElementById('modalEditingId').value = id;
-      document.getElementById('modalOccStartDate').value = occStart || item.date || '';
+      document.getElementById('modalItemType').value = type; document.getElementById('modalEditingId').value = id; document.getElementById('modalOccStartDate').value = occStart || item.date || '';
       document.getElementById('modalHeading').textContent = isTodo ? 'To-do bearbeiten' : 'Termin bearbeiten';
       document.getElementById('modalDeleteBtn').classList.remove('hidden');
-      document.getElementById('modalEndDatePair').classList.toggle('hidden', isTodo);
-      document.getElementById('modalSubTodosBox').classList.toggle('hidden', !isTodo);
-      document.getElementById('modalTitle').value = item.title || '';
-      document.getElementById('modalDate').value = item.date || todayIso();
-      document.getElementById('modalEndDate').value = item.endDate || item.date || todayIso();
-      document.getElementById('modalTime').value = item.time || '';
-      document.getElementById('modalEndTime').value = item.endTime || '';
-      document.getElementById('modalNotes').value = item.notes || '';
+      document.getElementById('modalEndDatePair').classList.toggle('hidden', isTodo); document.getElementById('modalSubTodosBox').classList.toggle('hidden', !isTodo);
+      document.getElementById('modalTitle').value = item.title || ''; document.getElementById('modalDate').value = item.date || todayIso(); document.getElementById('modalEndDate').value = item.endDate || item.date || todayIso();
+      document.getElementById('modalTime').value = item.time || ''; document.getElementById('modalEndTime').value = item.endTime || ''; document.getElementById('modalNotes').value = item.notes || '';
       const rule = item.repeatRule || { type: 'none' };
-      document.getElementById('repType').value = rule.type || 'none';
-      document.getElementById('repEndDate').value = rule.endDate || '';
-      document.getElementById('repDayOfMonth').value = rule.dayOfMonth || '';
-      if (rule.nth) document.getElementById('repNth').value = String(rule.nth);
-      if (rule.weekday !== null && rule.weekday !== undefined) document.getElementById('repNthWeekday').value = String(rule.weekday);
+      document.getElementById('repType').value = rule.type || 'none'; document.getElementById('repEndDate').value = rule.endDate || ''; document.getElementById('repDayOfMonth').value = rule.dayOfMonth || '';
+      if (rule.nth) document.getElementById('repNth').value = String(rule.nth); if (rule.weekday !== null && rule.weekday !== undefined) document.getElementById('repNthWeekday').value = String(rule.weekday);
       const activeDows = new Set(Array.isArray(rule.weekdays) ? rule.weekdays.map(Number) : []);
       document.querySelectorAll('#repWeekdayChips .dow-chip').forEach(ch => ch.classList.toggle('active', activeDows.has(Number(ch.dataset.dow))));
       onRepeatTypeChange();
       modalTargetKey = item.scope === 'group' && item.groupId ? ('group:' + item.groupId) : ((isTodo ? 'tlist:' : 'pcal:') + (item.todoListId || item.personalCalId || 'default'));
       renderModalTargetButtons();
-      if (isTodo) {
-        subTodoDrafts = (state.todos || []).filter(t => String(t.parentTodoId || '') === String(id)).sort((a, b) => Number(a.sortOrder || 0) - Number(b.sortOrder || 0)).map(c => ({ todoId: c.todoId, title: c.title }));
-        renderSubTodoDrafts();
-      }
+      if (isTodo) { subTodoDrafts = (state.todos || []).filter(t => String(t.parentTodoId || '') === String(id)).sort((a, b) => Number(a.sortOrder || 0) - Number(b.sortOrder || 0)).map(c => ({ todoId: c.todoId, title: c.title })); renderSubTodoDrafts(); }
       renderQuickMoveBox(true, type, id, item.date, occStart);
       modalSelectedColor = item.color || (isTodo ? defaultTodoColor : defaultCalendarColor);
-      renderAllColorPickers();
-      document.getElementById('entryModal').classList.remove('hidden');
+      renderAllColorPickers(); document.getElementById('entryModal').classList.remove('hidden');
     }
 
     function closeEntryModal() { document.getElementById('entryModal').classList.add('hidden'); }
-
     function collectRepeatRuleFromModal() {
       return {
-        type: document.getElementById('repType').value || 'none',
-        interval: 1,
+        type: document.getElementById('repType').value || 'none', interval: 1,
         weekdays: Array.from(document.querySelectorAll('#repWeekdayChips .dow-chip.active')).map(ch => Number(ch.dataset.dow)),
         dayOfMonth: Number(document.getElementById('repDayOfMonth').value) || null,
-        nth: Number(document.getElementById('repNth').value),
-        weekday: Number(document.getElementById('repNthWeekday').value),
+        nth: Number(document.getElementById('repNth').value), weekday: Number(document.getElementById('repNthWeekday').value),
         endDate: document.getElementById('repEndDate').value || ''
       };
     }
-
     function submitEntryModal() {
-      const type = document.getElementById('modalItemType').value;
-      const editingId = document.getElementById('modalEditingId').value.trim();
-      const title = document.getElementById('modalTitle').value.trim();
-      const date = document.getElementById('modalDate').value;
+      const type = document.getElementById('modalItemType').value, editingId = document.getElementById('modalEditingId').value.trim(), title = document.getElementById('modalTitle').value.trim(), date = document.getElementById('modalDate').value;
       if (!title || !date) return showToast('Titel und Datum erforderlich.');
-      const isTodo = type === 'todo';
-      const isGroup = modalTargetKey.indexOf('group:') === 0;
-      const targetId = modalTargetKey.indexOf(':') > -1 ? modalTargetKey.split(':')[1] : 'default';
-      if (isTodo) {
-        todoSelectedKeys.add(isGroup ? ('group:' + targetId) : ('tlist:' + targetId));
-        calSelectedKeys.add(TODO_CAL_KEY);
-      }
+      const isTodo = type === 'todo', isGroup = modalTargetKey.indexOf('group:') === 0, targetId = modalTargetKey.indexOf(':') > -1 ? modalTargetKey.split(':')[1] : 'default';
+      if (isTodo) { todoSelectedKeys.add(isGroup ? ('group:' + targetId) : ('tlist:' + targetId)); calSelectedKeys.add(TODO_CAL_KEY); }
       const payload = {
-        scope: isGroup ? 'group' : 'personal',
-        groupId: isGroup ? targetId : '',
-        personalCalId: isGroup ? '' : targetId,
-        todoListId: isTodo && !isGroup ? targetId : '',
-        title, date,
-        endDate: isTodo ? date : (document.getElementById('modalEndDate').value || date),
-        time: document.getElementById('modalTime').value || '',
-        endTime: document.getElementById('modalEndTime').value || '',
-        color: modalSelectedColor || (isTodo ? defaultTodoColor : defaultCalendarColor),
-        notes: document.getElementById('modalNotes').value.trim(),
-        repeatRule: collectRepeatRuleFromModal()
+        scope: isGroup ? 'group' : 'personal', groupId: isGroup ? targetId : '', personalCalId: isGroup ? '' : targetId, todoListId: isTodo && !isGroup ? targetId : '',
+        title, date, endDate: isTodo ? date : (document.getElementById('modalEndDate').value || date),
+        time: document.getElementById('modalTime').value || '', endTime: document.getElementById('modalEndTime').value || '',
+        color: modalSelectedColor || (isTodo ? defaultTodoColor : defaultCalendarColor), notes: document.getElementById('modalNotes').value.trim(), repeatRule: collectRepeatRuleFromModal()
       };
       if (isTodo) payload.subTodos = subTodoDrafts.filter(s => String(s.title || '').trim());
       const action = editingId ? (isTodo ? 'updateTodo' : 'updateEvent') : (isTodo ? 'addTodo' : 'addEvent');
       const cb = s => { onStateLoaded(s); closeEntryModal(); showToast('Gespeichert'); };
-      if (editingId) apiCall(action, [getUserId(), editingId, payload, getUserTimezone()], cb);
-      else apiCall(action, [getUserId(), payload, getUserTimezone()], cb);
+      if (editingId) apiCall(action, [getUserId(), editingId, payload, getUserTimezone()], cb); else apiCall(action, [getUserId(), payload, getUserTimezone()], cb);
     }
-
     function deleteEntryFromModal() {
-      const type = document.getElementById('modalItemType').value;
-      const id = document.getElementById('modalEditingId').value.trim();
-      if (!id) return;
+      const type = document.getElementById('modalItemType').value, id = document.getElementById('modalEditingId').value.trim(); if (!id) return;
       apiCall(type === 'todo' ? 'deleteTodo' : 'deleteEvent', [getUserId(), id, getUserTimezone()], s => { onStateLoaded(s); closeEntryModal(); showToast('Gelöscht'); });
     }
 
