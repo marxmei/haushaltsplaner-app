@@ -699,11 +699,13 @@
       }
     }
 
-    function renderLoadingPlaceholders() {
-      document.getElementById('calViewContainer').innerHTML = renderLoadingHtml('Kalender wird geladen…');
-      document.getElementById('calInlineDayBox').innerHTML = '';
-      document.getElementById('todoViewContainer').innerHTML = renderLoadingHtml('To-dos werden geladen…');
-      document.getElementById('notesGridContainer').innerHTML = renderLoadingHtml('Notizen werden geladen…');
+function renderLoadingPlaceholders() {
+      const cal = document.getElementById('calViewContainer');
+      if (cal) cal.innerHTML = renderLoadingHtml('Kalender wird geladen…');
+      const todo = document.getElementById('todoViewContainer');
+      if (todo) todo.innerHTML = renderLoadingHtml('To-dos werden geladen…');
+      const notes = document.getElementById('notesGridContainer');
+      if (notes) notes.innerHTML = renderLoadingHtml('Notizen werden geladen…');
     }
 
     function initMainNav() {
