@@ -34,11 +34,26 @@
     .nav-btn[data-section="todos"].active { background: #dc2626; color: #fff; border-color: #dc2626; }
     .nav-btn[data-section="notes"].active { background: #facc15; color: #161d29; border-color: #eab308; }
 
+    /* Anmeldemaske im Vordergrund */
+    .auth-overlay {
+      position: fixed; inset: 0; z-index: 100;
+      background: linear-gradient(145deg, #eff6ff 0%, #f3f5f8 100%);
+      display: flex; align-items: center; justify-content: center; padding: 20px;
+    }
+    .auth-card {
+      width: 100%; max-width: 400px; background: #fff; border: 1px solid var(--border);
+      border-radius: 20px; padding: 28px 24px; text-align: center;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+      display: flex; flex-direction: column; align-items: center; gap: 14px;
+    }
+    .auth-card h2 { margin: 0; font-size: 1.35rem; }
+    .auth-card p { margin: 0; color: var(--muted); font-size: 0.9rem; line-height: 1.45; }
+
     .spinner { width: 28px; height: 28px; border: 3px solid #dbeafe; border-top-color: var(--primary); border-radius: 50%; animation: spin 0.75s linear infinite; flex-shrink: 0; }
     .spinner.sm { width: 18px; height: 18px; border-width: 2.5px; }
+    .spinner.btn-spin { width: 16px; height: 16px; border-width: 2px; border-color: rgba(255,255,255,0.35); border-top-color: #fff; display: inline-block; vertical-align: middle; margin-right: 6px; }
     @keyframes spin { to { transform: rotate(360deg); } }
     .loading-state { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 40px 16px; color: var(--muted); font-size: 0.9rem; font-weight: 600; }
-    .sync-banner { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px; padding: 12px 16px; margin-bottom: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; font-size: 0.88rem; }
 
     .container { max-width: 1120px; margin: 16px auto; padding: 0 14px calc(96px + var(--safe-bottom)); min-width: 0; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; margin-bottom: 14px; min-width: 0; }
@@ -67,11 +82,12 @@
     .field-pair { display: flex; align-items: center; gap: 6px; flex: 1; min-width: 145px; }
     .field-label { font-size: 0.8rem; color: var(--muted); font-weight: 600; white-space: nowrap; }
     input, select, textarea, button { font-family: inherit; font-size: 0.92rem; border-radius: 9px; border: 1px solid var(--border); padding: 9px 11px; max-width: 100%; }
-    textarea { width: 100%; min-height: 150px; resize: vertical; background: #fff; line-height: 1.45; }
+    textarea { width: 100%; min-height: 150px; resize: vertical; background: #fff; line-height: 1.5; }
     input[type="color"] { padding: 2px 4px; min-width: 48px; max-width: 56px; height: 38px; cursor: pointer; }
     input, select { flex: 1; min-width: 0; background: #fff; }
     .range-select { flex: 0 0 auto; min-width: 135px; }
-    button.primary { background: var(--primary); color: #fff; border-color: var(--primary); font-weight: 600; cursor: pointer; white-space: nowrap; }
+    button.primary { background: var(--primary); color: #fff; border-color: var(--primary); font-weight: 600; cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; }
+    button.primary:disabled, button.danger:disabled { opacity: 0.65; cursor: not-allowed; }
     button.ghost { background: #f8fafc; cursor: pointer; white-space: nowrap; }
     button.danger { background: #fef2f2; color: var(--danger); border-color: #fecaca; cursor: pointer; font-weight: 600; white-space: nowrap; }
 
@@ -84,15 +100,40 @@
     .cal-check-pill { display: inline-flex; align-items: center; gap: 5px; font-size: 0.78rem; font-weight: 600; color: var(--muted); background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 5px 8px; cursor: pointer; white-space: nowrap; }
     .cal-check-pill input[type="checkbox"] { width: 15px; height: 15px; margin: 0; flex: 0 0 auto; cursor: pointer; }
 
-    .notes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
-    .note-card { border: 1px solid rgba(15, 23, 42, 0.12); border-radius: 14px; padding: 14px; cursor: pointer; display: flex; flex-direction: column; gap: 8px; min-height: 130px; transition: transform 0.12s, box-shadow 0.12s; }
+    /* Notizen: kompakte Vorschau, Pinning, Drag & Drop */
+    .notes-section-label { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin: 6px 0 8px; }
+    .notes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; margin-bottom: 14px; }
+    .note-card {
+      border: 1px solid rgba(15, 23, 42, 0.14); border-radius: 13px; padding: 12px 13px; cursor: grab;
+      display: flex; flex-direction: column; gap: 6px; min-height: 92px; transition: transform 0.12s, box-shadow 0.12s;
+    }
+    .note-card:active { cursor: grabbing; }
     .note-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08); }
-    .note-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
-    .note-card-title { font-weight: 700; font-size: 1rem; overflow-wrap: anywhere; }
-    .note-card-body { font-size: 0.88rem; white-space: pre-wrap; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; opacity: 0.88; }
-    .note-share-indicator { display: inline-flex; align-items: center; gap: 4px; padding: 3px 7px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(15, 23, 42, 0.12); flex-shrink: 0; }
-    .note-share-indicator svg { width: 13px; height: 13px; stroke: currentColor; fill: none; stroke-width: 2; }
+    .note-card.note-drop-hover { outline: 2px dashed var(--primary); transform: scale(1.01); }
+    .note-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 6px; }
+    .note-card-title { font-weight: 700; font-size: 0.98rem; line-height: 1.3; overflow-wrap: anywhere; flex: 1; }
+    .note-card-tools { display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; }
+    .note-pin-btn {
+      width: 26px; height: 26px; padding: 0; border-radius: 7px; border: 1px solid rgba(15, 23, 42, 0.14);
+      background: rgba(255,255,255,0.65); cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+      font-size: 0.8rem; line-height: 1; opacity: 0.65;
+    }
+    .note-pin-btn.pinned { opacity: 1; background: #fff; border-color: #0f172a; }
+    .note-card-body {
+      font-size: 0.84rem; white-space: pre-wrap; overflow-wrap: anywhere;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; opacity: 0.82; line-height: 1.38;
+    }
+    .note-share-indicator { display: inline-flex; align-items: center; gap: 3px; padding: 2px 6px; border-radius: 999px; font-size: 0.7rem; font-weight: 700; background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(15, 23, 42, 0.12); flex-shrink: 0; }
+    .note-share-indicator svg { width: 12px; height: 12px; stroke: currentColor; fill: none; stroke-width: 2; }
     .note-settings-drawer { background: #f8fafc; border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-bottom: 12px; }
+
+    /* Große Notiz-Modal-Ansicht */
+    .modal-card.note-modal-large {
+      max-width: 780px; width: 100%; height: 82dvh; max-height: 92dvh;
+      display: flex; flex-direction: column;
+    }
+    .note-modal-large .note-textarea-wrap { flex: 1; display: flex; margin-bottom: 10px; min-height: 0; }
+    .note-modal-large textarea { flex: 1; height: 100%; min-height: 280px; font-size: 1rem; line-height: 1.55; resize: none; }
 
     .quick-move-box { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; }
     .quick-move-btns { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
@@ -172,7 +213,7 @@
     .fab-plus { position: fixed; right: calc(20px + var(--safe-right)); bottom: calc(20px + var(--safe-bottom)); width: 56px; height: 56px; border-radius: 50%; background: var(--primary); color: #fff; border: none; font-size: 2rem; line-height: 1; box-shadow: 0 8px 24px rgba(37, 99, 235, 0.35); cursor: pointer; z-index: 30; display: flex; align-items: center; justify-content: center; }
     .modal-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.45); z-index: 40; display: flex; align-items: center; justify-content: center; padding: 12px; }
     .modal-card { width: 100%; max-width: 520px; max-height: 90dvh; overflow-y: auto; background: #fff; border-radius: 16px; padding: 18px; box-shadow: 0 20px 50px rgba(0,0,0,0.2); }
-    #toast { position: fixed; left: calc(16px + var(--safe-left)); right: calc(16px + var(--safe-right)); bottom: calc(20px + var(--safe-bottom)); max-width: 380px; background: #161d29; color: #fff; padding: 10px 14px; border-radius: 10px; font-size: 0.88rem; opacity: 0; pointer-events: none; transition: opacity 0.2s; z-index: 60; }
+    #toast { position: fixed; left: calc(16px + var(--safe-left)); right: calc(16px + var(--safe-right)); bottom: calc(20px + var(--safe-bottom)); max-width: 380px; background: #161d29; color: #fff; padding: 10px 14px; border-radius: 10px; font-size: 0.88rem; opacity: 0; pointer-events: none; transition: opacity 0.2s; z-index: 120; }
     #toast.show { opacity: 1; }
     .hidden { display: none !important; }
 
@@ -191,10 +232,23 @@
       .cal-cell { min-height: 74px; padding: 4px; font-size: 0.78rem; }
       .pill { font-size: 0.66rem; padding: 2px 5px; }
       .field-pair { min-width: 100%; }
+      .modal-card.note-modal-large { height: 88dvh; padding: 14px; }
     }
   </style>
 </head>
 <body>
+  <!-- Anmeldemaske im Vordergrund -->
+  <div id="authOverlay" class="auth-overlay hidden">
+    <div class="auth-card">
+      <div class="brand-icon-wrap" style="width:52px;height:52px;border-radius:14px;">
+        <svg viewBox="0 0 24 24" style="width:28px;height:28px;"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg>
+      </div>
+      <h2>Haushaltsplaner</h2>
+      <p>Melde dich mit deinem Google-Konto an, um Kalender, To-dos und Notizen sicher auf allen Geräten zu synchronisieren.</p>
+      <div id="gSignInBtnOverlay" style="min-height:44px;"></div>
+    </div>
+  </div>
+
   <header>
     <div class="brand-icon-wrap" aria-label="Planer" title="Planer">
       <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg>
@@ -222,11 +276,6 @@
   </header>
 
   <div class="container">
-    <div id="syncAccountBanner" class="sync-banner hidden">
-      <span><strong>Anmeldung erforderlich:</strong> Melde dich mit deinem Google-Konto an, um Kalender, To-dos &amp; Notizen sicher zu synchronisieren.</span>
-      <div id="gSignInBtnBanner"></div>
-    </div>
-
     <section id="sec-calendar">
       <div class="card">
         <div class="toolbar">
@@ -363,6 +412,7 @@
 
   <button class="fab-plus" title="Neuen Eintrag anlegen" onclick="openCreateModal()">+</button>
 
+  <!-- Modal: Termin / To-do -->
   <div id="entryModal" class="modal-backdrop hidden">
     <div class="modal-card">
       <div class="row" style="justify-content:space-between;align-items:center;">
@@ -442,16 +492,18 @@
       <div class="row"><input id="modalNotes" placeholder="Notiz (optional)"></div>
       <div class="modal-actions">
         <button type="button" id="modalDeleteBtn" class="danger hidden" onclick="deleteEntryFromModal()">Löschen</button>
-        <button type="button" class="primary" onclick="submitEntryModal()">Speichern</button>
+        <button type="button" id="entrySaveBtn" class="primary" onclick="submitEntryModal()">Speichern</button>
       </div>
     </div>
   </div>
 
+  <!-- Modal: Notiz (groß) -->
   <div id="noteModal" class="modal-backdrop hidden">
-    <div id="noteModalCard" class="modal-card">
+    <div id="noteModalCard" class="modal-card note-modal-large">
       <div class="row" style="justify-content:space-between;align-items:center;">
         <h3 id="noteModalHeading" style="margin:0;">Notiz</h3>
         <div style="display:flex;gap:6px;align-items:center;">
+          <button type="button" id="notePinModalBtn" class="action-icon-btn" title="Notiz anpinnen" onclick="toggleNotePinDraft()">📌</button>
           <button type="button" id="noteShareBtn" class="action-icon-btn" title="Notiz teilen" onclick="openNoteShareOptions()">
             <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
           </button>
@@ -469,11 +521,11 @@
         </div>
         <div id="noteShareUsersBox"></div>
       </div>
-      <div class="row"><input id="noteTitleInput" placeholder="Überschrift"></div>
-      <div class="row"><textarea id="noteContentInput" placeholder="Notizinhalt…"></textarea></div>
+      <div class="row"><input id="noteTitleInput" placeholder="Überschrift" style="font-size:1.05rem;font-weight:700;"></div>
+      <div class="note-textarea-wrap"><textarea id="noteContentInput" placeholder="Notizinhalt…"></textarea></div>
       <div class="modal-actions">
         <button type="button" id="noteDeleteBtn" class="danger hidden" onclick="deleteNoteFromModal()">Löschen</button>
-        <button type="button" class="primary" onclick="submitNoteModal()">Speichern</button>
+        <button type="button" id="noteSaveBtn" class="primary" onclick="submitNoteModal()">Speichern</button>
       </div>
     </div>
   </div>
@@ -495,7 +547,6 @@
   </div>
 
   <div id="toast"></div>
-
   <script>
     const API_URL = "https://script.google.com/macros/s/AKfycbxzqiqzlC2URgGOt2Sc3kGmGHyCwBt0U7u40soijmLRAozhOke1mhTIi5X8ae-o4mJkCg/exec";
     const GITHUB_APP_URL = "https://marxmei.github.io/haushaltsplaner-app/";
@@ -525,25 +576,33 @@
       { hex: '#7c3aed', name: 'Violett' }, { hex: '#db2777', name: 'Pink' }
     ];
 
-    let activeRequests = 0, hasLoadedOnce = false;
+    let activeRequests = 0, hasLoadedOnce = false, isSavingEntry = false, isSavingNote = false;
 
+    function getStoredSessionToken() { return (localStorage.getItem('hp_sessionToken') || '').trim(); }
     function getStoredIdToken() { return (localStorage.getItem('hp_idToken') || '').trim(); }
     function getStoredEmail() { return (localStorage.getItem('hp_googleEmail') || '').trim().toLowerCase(); }
     function getActiveEmail() { return String((state && state.user && state.user.email) || getStoredEmail() || '').trim().toLowerCase(); }
+    function hasAnyAuthToken() { return Boolean(getStoredSessionToken() || getStoredIdToken()); }
 
     function parseJwtPayload(token) {
       try { return JSON.parse(decodeURIComponent(escape(atob(token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))))); }
       catch (e) { return null; }
     }
 
+    function showAuthOverlay(show) {
+      const ov = document.getElementById('authOverlay');
+      if (ov) ov.classList.toggle('hidden', !show);
+      if (show) setTimeout(initGoogleOAuthButtons, 50);
+    }
+
     function initGoogleOAuthButtons() {
       if (!window.google || !google.accounts || !google.accounts.id) return;
       if (!GOOGLE_CLIENT_ID || GOOGLE_CLIENT_ID.indexOf('HIER_DEINE_') !== -1) return;
       google.accounts.id.initialize({ client_id: GOOGLE_CLIENT_ID, callback: handleGoogleCredentialResponse, auto_select: false });
-      const b1 = document.getElementById('gSignInBtnBanner');
-      if (b1) { b1.innerHTML = ''; google.accounts.id.renderButton(b1, { theme: 'outline', size: 'medium', text: 'signin_with', locale: 'de' }); }
-      const b2 = document.getElementById('gSignInBtnSettings');
-      if (b2) { b2.innerHTML = ''; google.accounts.id.renderButton(b2, { theme: 'outline', size: 'medium', text: 'signin_with', locale: 'de' }); }
+      const bOv = document.getElementById('gSignInBtnOverlay');
+      if (bOv) { bOv.innerHTML = ''; google.accounts.id.renderButton(bOv, { theme: 'filled_blue', size: 'large', text: 'signin_with', locale: 'de' }); }
+      const bSet = document.getElementById('gSignInBtnSettings');
+      if (bSet) { bSet.innerHTML = ''; google.accounts.id.renderButton(bSet, { theme: 'outline', size: 'medium', text: 'signin_with', locale: 'de' }); }
     }
 
     function handleGoogleCredentialResponse(response) {
@@ -554,21 +613,33 @@
       localStorage.setItem('hp_idToken', token);
       localStorage.setItem('hp_googleEmail', String(payload.email).toLowerCase());
       hasLoadedOnce = false;
+      showAuthOverlay(false);
       renderLoadingPlaceholders();
       loadInitialAppData();
       showToast('Angemeldet als ' + payload.email);
     }
 
     function signOutGoogle() {
-      localStorage.removeItem('hp_idToken'); localStorage.removeItem('hp_googleEmail');
+      localStorage.removeItem('hp_sessionToken');
+      localStorage.removeItem('hp_idToken');
+      localStorage.removeItem('hp_googleEmail');
       if (window.google && google.accounts && google.accounts.id) google.accounts.id.disableAutoSelect();
-      hasLoadedOnce = false; renderAccountSyncStatus(); renderLoadingPlaceholders(); showToast('Abgemeldet');
+      hasLoadedOnce = false;
+      renderAccountSyncStatus();
+      showAuthOverlay(true);
+      showToast('Abgemeldet');
     }
 
     function setLoadingState(delta) {
       activeRequests = Math.max(0, activeRequests + delta);
       const sp = document.getElementById('headerSpinner');
       if (sp) sp.classList.toggle('hidden', activeRequests === 0);
+    }
+    function setButtonSaving(btnId, saving, defaultText) {
+      const btn = document.getElementById(btnId);
+      if (!btn) return;
+      btn.disabled = Boolean(saving);
+      btn.innerHTML = saving ? '<span class="spinner btn-spin"></span>Speichert…' : escapeHtml(defaultText || 'Speichern');
     }
     function renderLoadingHtml(label) { return '<div class="loading-state"><div class="spinner"></div><span>' + escapeHtml(label || 'Lade Daten…') + '</span></div>'; }
 
@@ -579,18 +650,29 @@
         setLoadingState(-1);
         const msg = (err && err.message) ? err.message : String(err || 'Netzwerkfehler');
         if (msg === 'AUTH_REQUIRED') {
-          localStorage.removeItem('hp_idToken'); renderAccountSyncStatus(); initGoogleOAuthButtons();
-          const cal = document.getElementById('calViewContainer');
-          if (cal) cal.innerHTML = '<div class="item-meta">Bitte oben mit deinem Google-Konto anmelden.</div>';
+          localStorage.removeItem('hp_sessionToken');
+          localStorage.removeItem('hp_idToken');
+          renderAccountSyncStatus();
+          showAuthOverlay(true);
+          if (typeof onFailure === 'function') onFailure({ message: msg });
           return;
         }
         if (typeof onFailure === 'function') onFailure({ message: msg }); else showToast(msg);
       };
       const sep = API_URL.indexOf('?') === -1 ? '?' : '&';
-      const url = API_URL + sep + 'action=' + encodeURIComponent(String(action || 'init')) + '&args=' + encodeURIComponent(JSON.stringify(payloadArgs)) + '&idToken=' + encodeURIComponent(getStoredIdToken());
+      const url = API_URL + sep +
+        'action=' + encodeURIComponent(String(action || 'init')) +
+        '&args=' + encodeURIComponent(JSON.stringify(payloadArgs)) +
+        '&sessionToken=' + encodeURIComponent(getStoredSessionToken()) +
+        '&idToken=' + encodeURIComponent(getStoredIdToken());
       fetch(url, { method: 'GET' })
         .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
-        .then(json => { setLoadingState(-1); if (!json || !json.ok) throw new Error((json && json.error) || 'Backend-Fehler'); if (typeof onSuccess === 'function') onSuccess(json.result); })
+        .then(json => {
+          setLoadingState(-1);
+          if (!json || !json.ok) throw new Error((json && json.error) || 'Backend-Fehler');
+          if (json.sessionToken) localStorage.setItem('hp_sessionToken', json.sessionToken);
+          if (typeof onSuccess === 'function') onSuccess(json.result);
+        })
         .catch(fail);
     }
 
@@ -602,6 +684,14 @@
       }
       return (!str || str.startsWith('{')) ? String(fallbackName || '').trim() : str;
     }
+    function formatCleanTime(raw) {
+      const s = String(raw || '').trim();
+      if (!s) return '';
+      const m = s.match(/^(\d{1,2}):(\d{2})/);
+      if (m) return String(m[1]).padStart(2, '0') + ':' + m[2];
+      const g = s.match(/(\d{2}):(\d{2}):\d{2}\s+GMT/);
+      return g ? (g[1] + ':' + g[2]) : '';
+    }
     function isHexColor(v) { return /^#[0-9a-fA-F]{6}$/.test(String(v || '').trim()); }
     function isValidCalendarFeedUrl(u) { const s = String(u || '').trim().toLowerCase(); return s.indexOf('http://') === 0 || s.indexOf('https://') === 0 || s.indexOf('webcal://') === 0; }
 
@@ -609,8 +699,8 @@
     let calYear, calMonth, selectedDateStr, calViewMode = 'month', todoViewMode = 'list', todoRange = '3d', showGrayedCompletedTodos = true, showGrayedPastEvents = true;
     let defaultCalendarColor = DEFAULT_CAL_COLOR, defaultTodoColor = DEFAULT_TODO_COLOR, holidayColor = DEFAULT_HOLIDAY_COLOR, customColors = [], customCalendarColors = {};
     let hiddenCalendarKeys = new Set(), calendarButtonOrder = [], newPersonalCalSelectedColor = DEFAULT_CAL_COLOR, newTodoListSelectedColor = DEFAULT_TODO_COLOR, newExtCalSelectedColor = '#0d9488', newGroupSelectedColor = DEFAULT_CAL_COLOR;
-    let modalSelectedColor = DEFAULT_CAL_COLOR, modalTargetKey = 'pcal:default', noteSelectedColor = DEFAULT_NOTE_COLOR, noteSharedWithDraft = [], noteSettingsOpen = false;
-    let openColorPickerKey = null, openSharePanelKey = null, customColorCallback = null, draggedCalFilterKey = null, draggedCalItem = null, completedExpanded = false;
+    let modalSelectedColor = DEFAULT_CAL_COLOR, modalTargetKey = 'pcal:default', noteSelectedColor = DEFAULT_NOTE_COLOR, noteSharedWithDraft = [], notePinnedDraft = false, noteSettingsOpen = false;
+    let openColorPickerKey = null, openSharePanelKey = null, customColorCallback = null, draggedCalFilterKey = null, draggedCalItem = null, draggedNoteId = null, completedExpanded = false;
     let calSelectedKeys = new Set(['personal', TODO_CAL_KEY, HOLIDAY_CAL_KEY]), todoSelectedKeys = new Set(['tlist:default']), subTodoDrafts = [], inlineEditingTodoId = null, extDiagResults = {}, syncDebounceTimer = null;
 
     function getGroupDisplayColor(g) { if (!g) return defaultCalendarColor; const custom = customCalendarColors && customCalendarColors['group:' + g.groupId]; return isHexColor(custom) ? custom : (isHexColor(g.color) ? g.color : defaultCalendarColor); }
@@ -691,10 +781,10 @@
     function onSettingsNameInput(val) { updateInitialsPreview(sanitizeClientCleanName(val, '')); }
 
     function renderAccountSyncStatus() {
-      const email = getActiveEmail(), hasToken = Boolean(getStoredIdToken());
-      const el = document.getElementById('accountSyncBadge'), banner = document.getElementById('syncAccountBanner'), logoutBtn = document.getElementById('googleLogoutBtn');
-      if (email && hasToken) { if (el) el.textContent = 'Sicher angemeldet über Google · ' + email; if (banner) banner.classList.add('hidden'); if (logoutBtn) logoutBtn.classList.remove('hidden'); }
-      else { if (el) el.textContent = 'Nicht mit Google angemeldet.'; if (banner) banner.classList.remove('hidden'); if (logoutBtn) logoutBtn.classList.add('hidden'); }
+      const email = getActiveEmail(), signedIn = hasAnyAuthToken();
+      const el = document.getElementById('accountSyncBadge'), logoutBtn = document.getElementById('googleLogoutBtn');
+      if (email && signedIn) { if (el) el.textContent = 'Angemeldet (90-Tage-Session) · ' + email; if (logoutBtn) logoutBtn.classList.remove('hidden'); }
+      else { if (el) el.textContent = 'Nicht mit Google angemeldet.'; if (logoutBtn) logoutBtn.classList.add('hidden'); }
     }
 
     function renderLoadingPlaceholders() {
@@ -730,6 +820,7 @@
         userId: getEffectiveGoogleAccountId(), email: getStoredEmail(), name: '', timezone: getUserTimezone(),
         groupId: INITIAL_GROUP_ID, inviteCode: INITIAL_INVITE_CODE, shareUserId: INITIAL_SHARE_USER, shareKind: INITIAL_SHARE_KIND, shareNoteId: INITIAL_SHARE_NOTE
       }], onStateLoaded, err => {
+        if (err && err.message === 'AUTH_REQUIRED') return;
         showToast(err.message);
         const cal = document.getElementById('calViewContainer'); if (cal) cal.innerHTML = '<div class="item-meta">Fehler beim Laden: ' + escapeHtml(err.message) + '</div>';
       });
@@ -738,12 +829,22 @@
     function boot() {
       applyFaviconAndManifest(); initMainNav();
       const t = todayIso(); selectedDateStr = t; const p = t.split('-').map(Number); calYear = p[0]; calMonth = p[1] - 1;
-      renderAccountSyncStatus(); renderLoadingPlaceholders(); setTimeout(initGoogleOAuthButtons, 400); loadInitialAppData();
+      renderAccountSyncStatus();
+      if (!hasAnyAuthToken()) {
+        showAuthOverlay(true);
+        setTimeout(initGoogleOAuthButtons, 400);
+        return;
+      }
+      showAuthOverlay(false);
+      renderLoadingPlaceholders();
+      setTimeout(initGoogleOAuthButtons, 400);
+      loadInitialAppData();
     }
 
     function onStateLoaded(newState) {
       if (!newState) return;
       hasLoadedOnce = true; state = Object.assign({}, state, newState);
+      showAuthOverlay(false);
       const email = getActiveEmail(), cleanUserName = sanitizeClientCleanName(newState.user && newState.user.name, email ? email.split('@')[0] : 'Nutzer');
       state.user = Object.assign({}, state.user || {}, newState.user || {}, { email: email, name: cleanUserName });
 
@@ -873,20 +974,46 @@
       return !hiddenCalendarKeys.has(tKey) && (todoSelectedKeys.has(tKey) || (listId === 'default' && todoSelectedKeys.has('personal')));
     }
 
-    /* NOTIZEN */
+    /* NOTIZEN (PINNING, DRAG & DROP, KOMPAKTE VORSCHAU) */
+    function renderNoteCardHtml(n) {
+      const bg = isHexColor(n.color) ? n.color : DEFAULT_NOTE_COLOR, txt = getReadableTextColor(bg);
+      const sharedCount = Array.isArray(n.sharedWith) ? n.sharedWith.length : 0, isShared = sharedCount > 0 || !n.isOwner;
+      const shareBadge = isShared
+        ? '<span class="note-share-indicator" title="Geteilte Notiz">' + renderShareIconSvg() + '<span>' + (n.isOwner ? sharedCount : escapeHtml(n.ownerName || 'Geteilt')) + '</span></span>'
+        : '';
+      const pinBtn = '<button type="button" class="note-pin-btn ' + (n.pinned ? 'pinned' : '') + '" title="' + (n.pinned ? 'Lösen' : 'Anpinnen') + '" onclick="event.stopPropagation(); toggleNotePinDirect(\'' + escapeAttr(n.noteId) + '\', ' + (!n.pinned) + ')">📌</button>';
+      return '<div class="note-card" draggable="true" data-note-id="' + escapeAttr(n.noteId) + '" ondragstart="onNoteDragStart(event, \'' + escapeAttr(n.noteId) + '\')" ondragover="onNoteDragOver(event, this)" ondragleave="onNoteDragLeave(this)" ondrop="onNoteDrop(event, \'' + escapeAttr(n.noteId) + '\', this)" style="background:' + bg + ';color:' + txt + ';" onclick="openNoteModal(\'' + escapeAttr(n.noteId) + '\')"><div class="note-card-head"><div class="note-card-title">' + escapeHtml(n.title || 'Unbenannte Notiz') + '</div><div class="note-card-tools">' + shareBadge + pinBtn + '</div></div><div class="note-card-body">' + escapeHtml(n.content || '') + '</div></div>';
+    }
+
     function renderNotes() {
       const box = document.getElementById('notesGridContainer');
       if (!hasLoadedOnce) { box.innerHTML = renderLoadingHtml('Notizen werden geladen…'); return; }
       const notes = state.notes || [];
       if (!notes.length) { box.innerHTML = '<div class="item-meta">Noch keine Notizen vorhanden. Klicke auf „+ Neue Notiz“ oder das + unten rechts.</div>'; return; }
-      box.innerHTML = '<div class="notes-grid">' + notes.map(n => {
-        const bg = isHexColor(n.color) ? n.color : DEFAULT_NOTE_COLOR, txt = getReadableTextColor(bg);
-        const sharedCount = Array.isArray(n.sharedWith) ? n.sharedWith.length : 0, isShared = sharedCount > 0 || !n.isOwner;
-        const shareBadge = isShared
-          ? '<span class="note-share-indicator" title="Geteilte Notiz">' + renderShareIconSvg() + '<span>' + (n.isOwner ? ('Geteilt (' + sharedCount + ')') : ('Von ' + escapeHtml(n.ownerName || 'Nutzer'))) + '</span></span>'
-          : '<span class="note-share-indicator" style="opacity:0.55;" title="Privat">Privat</span>';
-        return '<div class="note-card" style="background:' + bg + ';color:' + txt + ';" onclick="openNoteModal(\'' + escapeAttr(n.noteId) + '\')"><div class="note-card-head"><div class="note-card-title">' + escapeHtml(n.title || 'Unbenannte Notiz') + '</div>' + shareBadge + '</div><div class="note-card-body">' + escapeHtml(n.content || '') + '</div></div>';
-      }).join('') + '</div>';
+      const pinned = notes.filter(n => Boolean(n.pinned)), others = notes.filter(n => !n.pinned);
+      let html = '';
+      if (pinned.length) html += '<div class="notes-section-label">Angepinnt</div><div class="notes-grid">' + pinned.map(renderNoteCardHtml).join('') + '</div>';
+      if (others.length) html += (pinned.length ? '<div class="notes-section-label">Weitere Notizen</div>' : '') + '<div class="notes-grid">' + others.map(renderNoteCardHtml).join('') + '</div>';
+      box.innerHTML = html;
+    }
+
+    function toggleNotePinDirect(noteId, nextPinned) {
+      apiCall('toggleNotePin', [getUserId(), noteId, nextPinned, getUserTimezone()], s => { onStateLoaded(s); showToast(nextPinned ? 'Angepinnt' : 'Gelöst'); });
+    }
+    function onNoteDragStart(ev, noteId) { draggedNoteId = noteId; if (ev.dataTransfer) { ev.dataTransfer.effectAllowed = 'move'; ev.dataTransfer.setData('text/plain', noteId); } }
+    function onNoteDragOver(ev, el) { if (!draggedNoteId) return; ev.preventDefault(); if (el) el.classList.add('note-drop-hover'); }
+    function onNoteDragLeave(el) { if (el) el.classList.remove('note-drop-hover'); }
+    function onNoteDrop(ev, targetNoteId, el) {
+      ev.preventDefault(); if (el) el.classList.remove('note-drop-hover');
+      const srcId = draggedNoteId; draggedNoteId = null;
+      if (!srcId || !targetNoteId || srcId === targetNoteId) return;
+      const list = (state.notes || []).slice();
+      const srcIdx = list.findIndex(n => n.noteId === srcId), tgtIdx = list.findIndex(n => n.noteId === targetNoteId);
+      if (srcIdx === -1 || tgtIdx === -1) return;
+      if (Boolean(list[srcIdx].pinned) !== Boolean(list[tgtIdx].pinned)) return showToast('Angepinnte und normale Notizen getrennt sortieren.');
+      const [moved] = list.splice(srcIdx, 1); list.splice(tgtIdx, 0, moved);
+      state.notes = list; renderNotes();
+      apiCall('reorderNotes', [getUserId(), list.map(n => n.noteId), getUserTimezone()], s => { onStateLoaded(s); });
     }
 
     function openNoteModal(noteId) {
@@ -898,14 +1025,18 @@
       document.getElementById('noteDeleteBtn').classList.toggle('hidden', !existing);
       noteSelectedColor = (existing && isHexColor(existing.color)) ? existing.color : DEFAULT_NOTE_COLOR;
       noteSharedWithDraft = existing && Array.isArray(existing.sharedWith) ? existing.sharedWith.slice() : [];
+      notePinnedDraft = Boolean(existing && existing.pinned);
       noteSettingsOpen = false;
       document.getElementById('noteSettingsDrawer').classList.add('hidden');
       document.getElementById('noteGearBtn').classList.remove('active-share');
       document.getElementById('noteShareBtn').classList.toggle('active-share', noteSharedWithDraft.length > 0);
+      document.getElementById('notePinModalBtn').classList.toggle('active-share', notePinnedDraft);
+      setButtonSaving('noteSaveBtn', false, 'Speichern');
       applyNoteModalBackground(); renderNoteShareChecklist(); renderAllColorPickers();
       document.getElementById('noteModal').classList.remove('hidden');
     }
     function closeNoteModal() { document.getElementById('noteModal').classList.add('hidden'); }
+    function toggleNotePinDraft() { notePinnedDraft = !notePinnedDraft; document.getElementById('notePinModalBtn').classList.toggle('active-share', notePinnedDraft); }
     function toggleNoteSettingsDrawer() {
       noteSettingsOpen = !noteSettingsOpen;
       document.getElementById('noteSettingsDrawer').classList.toggle('hidden', !noteSettingsOpen);
@@ -942,13 +1073,22 @@
       document.getElementById('noteShareBtn').classList.toggle('active-share', noteSharedWithDraft.length > 0);
     }
     function submitNoteModal() {
+      if (isSavingNote) return;
       const id = document.getElementById('noteEditingId').value.trim(), title = document.getElementById('noteTitleInput').value.trim(), content = document.getElementById('noteContentInput').value;
       if (!title && !content.trim()) return showToast('Bitte Überschrift oder Inhalt eingeben.');
-      const payload = { title: title || 'Unbenannte Notiz', content, color: noteSelectedColor, sharedWith: noteSharedWithDraft };
-      const cb = s => { onStateLoaded(s); closeNoteModal(); showToast('Notiz gespeichert'); };
-      if (id) apiCall('updateNote', [getUserId(), id, payload, getUserTimezone()], cb); else apiCall('addNote', [getUserId(), payload, getUserTimezone()], cb);
+      isSavingNote = true; setButtonSaving('noteSaveBtn', true, 'Speichern');
+      const payload = { title: title || 'Unbenannte Notiz', content, color: noteSelectedColor, sharedWith: noteSharedWithDraft, pinned: notePinnedDraft };
+      const done = () => { isSavingNote = false; setButtonSaving('noteSaveBtn', false, 'Speichern'); };
+      const cb = s => { done(); onStateLoaded(s); closeNoteModal(); showToast('Notiz gespeichert'); };
+      const fail = e => { done(); showToast(e.message); };
+      if (id) apiCall('updateNote', [getUserId(), id, payload, getUserTimezone()], cb, fail);
+      else apiCall('addNote', [getUserId(), payload, getUserTimezone()], cb, fail);
     }
-    function deleteNoteFromModal() { const id = document.getElementById('noteEditingId').value.trim(); if (!id) return; apiCall('deleteNote', [getUserId(), id, getUserTimezone()], s => { onStateLoaded(s); closeNoteModal(); showToast('Notiz gelöscht'); }); }
+    function deleteNoteFromModal() {
+      const id = document.getElementById('noteEditingId').value.trim(); if (!id) return;
+      if (!confirm('Möchtest du diese Notiz wirklich dauerhaft löschen?')) return;
+      apiCall('deleteNote', [getUserId(), id, getUserTimezone()], s => { onStateLoaded(s); closeNoteModal(); showToast('Notiz gelöscht'); });
+    }
 
     /* KALENDER */
     function jumpToToday() { const t = todayIso(); selectedDateStr = t; const p = t.split('-').map(Number); calYear = p[0]; calMonth = p[1] - 1; if (hasLoadedOnce) renderCalendar(); }
@@ -972,12 +1112,12 @@
       if (drag.sourceType === 'event') apiCall('moveEvent', [getUserId(), drag.sourceId, drag.occurrenceStartDate, targetIso, 'occurrence', getUserTimezone()], s => { onStateLoaded(s); showToast('Termin verschoben'); });
       else if (drag.sourceType === 'todo') { const td = (state.todos || []).find(t => t.todoId === drag.sourceId); if (!td) return; apiCall('updateTodo', [getUserId(), drag.sourceId, Object.assign({}, td, { date: targetIso, endDate: targetIso }), getUserTimezone()], s => { onStateLoaded(s); showToast('To-do verschoben'); }); }
     }
-    function compareTimeStrings(a, b) { const ta = String(a || '').trim(), tb = String(b || '').trim(); if (!ta && !tb) return 0; if (!ta) return -1; if (!tb) return 1; return ta.localeCompare(tb); }
+    function compareTimeStrings(a, b) { const ta = formatCleanTime(a), tb = formatCleanTime(b); if (!ta && !tb) return 0; if (!ta) return -1; if (!tb) return 1; return ta.localeCompare(tb); }
     function groupDayItemsForDisplay(dayItems) {
       const todoItems = dayItems.filter(x => x.sourceType === 'todo' && !x.parentTodoId), nonTodoItems = dayItems.filter(x => x.sourceType !== 'todo'), seen = new Set(), topTodos = [];
       todoItems.forEach(td => { const k = String(td.sourceId || '') + '::' + String(td.date || ''); if (!seen.has(k)) { seen.add(k); topTodos.push(td); } });
       topTodos.sort((a, b) => Number(a.sortOrder || 0) - Number(b.sortOrder || 0));
-      return { topTodos, untimedEvents: nonTodoItems.filter(ev => !String(ev.time || '').trim()).sort((a, b) => String(a.title || '').localeCompare(String(b.title || ''))), timedEvents: nonTodoItems.filter(ev => Boolean(String(ev.time || '').trim())).sort((a, b) => compareTimeStrings(a.time, b.time) || String(a.title || '').localeCompare(String(b.title || ''))) };
+      return { topTodos, untimedEvents: nonTodoItems.filter(ev => !formatCleanTime(ev.time)).sort((a, b) => String(a.title || '').localeCompare(String(b.title || ''))), timedEvents: nonTodoItems.filter(ev => Boolean(formatCleanTime(ev.time))).sort((a, b) => compareTimeStrings(a.time, b.time) || String(a.title || '').localeCompare(String(b.title || ''))) };
     }
     function isDayPast(iso, t) { return Boolean(iso && t && iso < t); }
     function isMobilePhoneViewport() { return typeof window !== 'undefined' && window.innerWidth <= 640; }
@@ -993,12 +1133,12 @@
       const container = document.getElementById('calViewContainer'), inlineBox = document.getElementById('calInlineDayBox');
       if (!hasLoadedOnce) { container.innerHTML = renderLoadingHtml('Kalender wird geladen…'); return; }
       const t = todayIso(); if (!selectedDateStr) selectedDateStr = t;
-      const items = (state.calendarItems || []).filter(it => !(it.sourceType === 'todo' && (it.done || it.parentTodoId)) && itemMatchesMultiSelection(it, calSelectedKeys)).map(it => Object.assign({}, it, { displayColor: resolveEffectiveItemColor(it) }));
+      const items = (state.calendarItems || []).filter(it => !(it.sourceType === 'todo' && (it.done || it.parentTodoId)) && itemMatchesMultiSelection(it, calSelectedKeys)).map(it => Object.assign({}, it, { time: formatCleanTime(it.time), endTime: formatCleanTime(it.endTime), displayColor: resolveEffectiveItemColor(it) }));
 
       if (calViewMode === 'day') { document.getElementById('calTitle').textContent = selectedDateStr; const dayItems = items.filter(x => x.date === selectedDateStr); container.innerHTML = dayItems.length ? renderDayListHtml(dayItems, t, true) : '<div class="item-meta">Keine Einträge.</div>'; if (inlineBox) inlineBox.classList.add('hidden'); return; }
       if (calViewMode === 'list') {
         document.getElementById('calTitle').textContent = 'Kalenderliste';
-        const sorted = items.slice().sort((a, b) => { const dCmp = (a.date || '').localeCompare(b.date || ''); if (dCmp !== 0) return dCmp; const rankA = a.sourceType === 'todo' ? 0 : (!String(a.time || '').trim() ? 1 : 2), rankB = b.sourceType === 'todo' ? 0 : (!String(b.time || '').trim() ? 1 : 2); return rankA !== rankB ? rankA - rankB : compareTimeStrings(a.time, b.time); });
+        const sorted = items.slice().sort((a, b) => { const dCmp = (a.date || '').localeCompare(b.date || ''); if (dCmp !== 0) return dCmp; const rankA = a.sourceType === 'todo' ? 0 : (!a.time ? 1 : 2), rankB = b.sourceType === 'todo' ? 0 : (!b.time ? 1 : 2); return rankA !== rankB ? rankA - rankB : compareTimeStrings(a.time, b.time); });
         container.innerHTML = sorted.length ? renderDayListHtml(sorted, t, false) : '<div class="item-meta">Keine Einträge.</div>'; if (inlineBox) inlineBox.classList.add('hidden'); return;
       }
       if (calViewMode === 'week') {
@@ -1055,12 +1195,14 @@
     function selectDay(iso) { selectedDateStr = iso; renderCalendar(); }
     function renderPill(x, isPastDay) {
       const col = x.displayColor || DEFAULT_CAL_COLOR, txt = getReadableTextColor(col), isPast = Boolean(isPastDay || (showGrayedPastEvents && isDayPast(x.date, todayIso()))), canDrag = x.sourceType === 'event' || x.sourceType === 'todo';
-      const payloadJson = escapeAttr(JSON.stringify({ sourceType: x.sourceType, sourceId: x.sourceId, occurrenceStartDate: x.occurrenceStartDate || x.date, date: x.date })), prefix = x.sourceType === 'todo' ? '☑ ' : (x.time ? x.time + ' ' : '');
-      return '<div class="pill ' + (!x.time ? 'allday-pill ' : '') + (x.scope === 'group' ? 'group-pill ' : '') + (isPast ? 'past-pill ' : '') + (canDrag ? 'draggable-item' : '') + '" draggable="' + (canDrag ? 'true' : 'false') + '" ondragstart="onCalItemDragStart(event, JSON.parse(this.dataset.item))" data-item="' + payloadJson + '" onclick="event.stopPropagation(); openEditEntry(\'' + escapeAttr(x.sourceType) + '\', \'' + escapeAttr(x.sourceId) + '\', \'' + escapeAttr(x.occurrenceStartDate || x.date) + '\')" style="background:' + col + ';color:' + txt + ';">' + prefix + escapeHtml(x.title) + '</div>';
+      const payloadJson = escapeAttr(JSON.stringify({ sourceType: x.sourceType, sourceId: x.sourceId, occurrenceStartDate: x.occurrenceStartDate || x.date, date: x.date }));
+      const tm = formatCleanTime(x.time), prefix = x.sourceType === 'todo' ? '☑ ' : (tm ? tm + ' ' : '');
+      return '<div class="pill ' + (!tm ? 'allday-pill ' : '') + (x.scope === 'group' ? 'group-pill ' : '') + (isPast ? 'past-pill ' : '') + (canDrag ? 'draggable-item' : '') + '" draggable="' + (canDrag ? 'true' : 'false') + '" ondragstart="onCalItemDragStart(event, JSON.parse(this.dataset.item))" data-item="' + payloadJson + '" onclick="event.stopPropagation(); openEditEntry(\'' + escapeAttr(x.sourceType) + '\', \'' + escapeAttr(x.sourceId) + '\', \'' + escapeAttr(x.occurrenceStartDate || x.date) + '\')" style="background:' + col + ';color:' + txt + ';">' + prefix + escapeHtml(x.title) + '</div>';
     }
     function renderListRow(it, t) {
-      const isTodo = it.sourceType === 'todo', isPast = showGrayedPastEvents && isDayPast(it.date, t), col = it.displayColor || DEFAULT_CAL_COLOR, badgeLabel = it.groupName || it.ownerName || (isTodo ? 'To-dos' : 'Kalender'), timeLabel = it.time ? (it.time + (it.endTime ? '–' + it.endTime : '')) : '';
-      const subLine = isTodo ? (timeLabel ? '<div class="item-meta">' + escapeHtml(timeLabel) + '</div>' : '') : ('<div class="item-meta">' + escapeHtml(it.date) + (timeLabel ? ' · ' + escapeHtml(timeLabel) : '') + '</div>');
+      const isTodo = it.sourceType === 'todo', isPast = showGrayedPastEvents && isDayPast(it.date, t), col = it.displayColor || DEFAULT_CAL_COLOR, badgeLabel = it.groupName || it.ownerName || (isTodo ? 'To-dos' : 'Kalender');
+      const tm = formatCleanTime(it.time), etm = formatCleanTime(it.endTime), timeLabel = tm ? (tm + (etm ? '–' + etm : '')) : '';
+      const subLine = timeLabel ? ('<div class="item-meta">' + escapeHtml(timeLabel) + '</div>') : '';
       return '<div class="item-row clickable ' + (it.scope === 'group' ? 'is-group-item ' : '') + (isPast ? 'grayed' : '') + '" style="border-left-color:' + col + ';" onclick="openEditEntry(\'' + escapeAttr(it.sourceType) + '\', \'' + escapeAttr(it.sourceId) + '\', \'' + escapeAttr(it.occurrenceStartDate || it.date) + '\')"><div class="item-main">' + (isTodo ? '<input type="checkbox" ' + (it.done ? 'checked' : '') + ' onclick="event.stopPropagation();" onchange="onToggleTodo(\'' + escapeAttr(it.sourceId) + '\', this.checked, \'' + escapeAttr(it.date) + '\')" style="flex:0;min-width:auto;width:18px;height:18px;">' : '') + '<div><div class="item-title">' + escapeHtml(it.title) + '</div>' + subLine + '</div></div><span class="badge" style="background:' + col + ';color:' + getReadableTextColor(col) + ';">' + escapeHtml(badgeLabel) + '</span></div>';
     }
 
@@ -1070,7 +1212,7 @@
     function isInTodoRange(iso) { if (!iso) return true; const t = todayIso(); return todoRange === 'all' ? true : (todoRange === 'today' ? iso <= t : iso <= addDaysIso(t, ({ '3d': 3, '7d': 7, '14d': 14, '30d': 30 })[todoRange] || 3)); }
     function getTodoOccurrencesForList(includeDone) {
       const t = todayIso(), rangeEnd = todoRange === 'all' ? addDaysIso(t, 180) : (todoRange === 'today' ? t : addDaysIso(t, ({ '3d': 3, '7d': 7, '14d': 14, '30d': 30 })[todoRange] || 3)), rangeStart = includeDone ? addDaysIso(t, -30) : '0000-00-00';
-      return (state.calendarItems || []).filter(it => it.sourceType === 'todo' && !it.parentTodoId && todoMatchesTodoFilterBar(it) && Boolean(it.done) === includeDone && it.date <= rangeEnd && (includeDone ? it.date >= rangeStart : isInTodoRange(it.date))).map(it => Object.assign({}, it, { todoId: it.todoId || it.sourceId, displayColor: it.displayColor || defaultTodoColor || DEFAULT_TODO_COLOR }));
+      return (state.calendarItems || []).filter(it => it.sourceType === 'todo' && !it.parentTodoId && todoMatchesTodoFilterBar(it) && Boolean(it.done) === includeDone && it.date <= rangeEnd && (includeDone ? it.date >= rangeStart : isInTodoRange(it.date))).map(it => Object.assign({}, it, { todoId: it.todoId || it.sourceId, time: formatCleanTime(it.time), endTime: formatCleanTime(it.endTime), displayColor: it.displayColor || defaultTodoColor || DEFAULT_TODO_COLOR }));
     }
     function renderTodoCardRow(td, childrenByParent) {
       const col = td.displayColor || defaultTodoColor || DEFAULT_TODO_COLOR, children = (childrenByParent && childrenByParent.get(td.todoId)) || [], isEditingName = inlineEditingTodoId === (td.todoId + '::' + td.date);
@@ -1304,6 +1446,7 @@
       document.querySelectorAll('#repWeekdayChips .dow-chip').forEach(ch => ch.classList.remove('active'));
       onRepeatTypeChange(); subTodoDrafts = []; renderSubTodoDrafts();
       modalTargetKey = isTodo ? 'tlist:default' : 'pcal:default'; modalSelectedColor = isTodo ? defaultTodoColor : defaultCalendarColor;
+      setButtonSaving('entrySaveBtn', false, 'Speichern');
       renderAllColorPickers(); renderModalTargetButtons(); document.getElementById('entryModal').classList.remove('hidden');
     }
 
@@ -1314,7 +1457,7 @@
       document.getElementById('modalHeading').textContent = isTodo ? 'To-do bearbeiten' : 'Termin bearbeiten';
       document.getElementById('modalDeleteBtn').classList.remove('hidden'); document.getElementById('modalEndDatePair').classList.toggle('hidden', isTodo); document.getElementById('modalSubTodosBox').classList.toggle('hidden', !isTodo);
       document.getElementById('modalTitle').value = item.title || ''; document.getElementById('modalDate').value = item.date || todayIso(); document.getElementById('modalEndDate').value = item.endDate || item.date || todayIso();
-      document.getElementById('modalTime').value = item.time || ''; document.getElementById('modalEndTime').value = item.endTime || ''; document.getElementById('modalNotes').value = item.notes || '';
+      document.getElementById('modalTime').value = formatCleanTime(item.time); document.getElementById('modalEndTime').value = formatCleanTime(item.endTime); document.getElementById('modalNotes').value = item.notes || '';
       const rule = item.repeatRule || { type: 'none' };
       document.getElementById('repType').value = rule.type || 'none'; document.getElementById('repEndDate').value = rule.endDate || ''; document.getElementById('repDayOfMonth').value = rule.dayOfMonth || '';
       if (rule.nth) document.getElementById('repNth').value = String(rule.nth); if (rule.weekday !== null && rule.weekday !== undefined) document.getElementById('repNthWeekday').value = String(rule.weekday);
@@ -1326,6 +1469,7 @@
       if (isTodo) { subTodoDrafts = (state.todos || []).filter(t => String(t.parentTodoId || '') === String(id)).sort((a, b) => Number(a.sortOrder || 0) - Number(b.sortOrder || 0)).map(c => ({ todoId: c.todoId, title: c.title })); renderSubTodoDrafts(); }
       renderQuickMoveBox(true, type, id, item.date, occStart);
       modalSelectedColor = item.color || (isTodo ? defaultTodoColor : defaultCalendarColor);
+      setButtonSaving('entrySaveBtn', false, 'Speichern');
       renderAllColorPickers(); document.getElementById('entryModal').classList.remove('hidden');
     }
 
@@ -1334,20 +1478,25 @@
       return { type: document.getElementById('repType').value || 'none', interval: 1, weekdays: Array.from(document.querySelectorAll('#repWeekdayChips .dow-chip.active')).map(ch => Number(ch.dataset.dow)), dayOfMonth: Number(document.getElementById('repDayOfMonth').value) || null, nth: Number(document.getElementById('repNth').value), weekday: Number(document.getElementById('repNthWeekday').value), endDate: document.getElementById('repEndDate').value || '' };
     }
     function submitEntryModal() {
+      if (isSavingEntry) return;
       const type = document.getElementById('modalItemType').value, editingId = document.getElementById('modalEditingId').value.trim(), title = document.getElementById('modalTitle').value.trim(), date = document.getElementById('modalDate').value;
       if (!title || !date) return showToast('Titel und Datum erforderlich.');
+      isSavingEntry = true; setButtonSaving('entrySaveBtn', true, 'Speichern');
       const isTodo = type === 'todo', isGroup = !isTodo && modalTargetKey.indexOf('group:') === 0, targetId = modalTargetKey.indexOf(':') > -1 ? modalTargetKey.split(':')[1] : 'default';
       if (isTodo) { todoSelectedKeys.add('tlist:' + targetId); calSelectedKeys.add(TODO_CAL_KEY); }
       const payload = {
         scope: isGroup ? 'group' : 'personal', groupId: isGroup ? targetId : '', personalCalId: isGroup ? '' : targetId, todoListId: isTodo ? targetId : '',
         title, date, endDate: isTodo ? date : (document.getElementById('modalEndDate').value || date),
-        time: document.getElementById('modalTime').value || '', endTime: document.getElementById('modalEndTime').value || '',
+        time: formatCleanTime(document.getElementById('modalTime').value), endTime: formatCleanTime(document.getElementById('modalEndTime').value),
         color: modalSelectedColor || (isTodo ? defaultTodoColor : defaultCalendarColor), notes: document.getElementById('modalNotes').value.trim(), repeatRule: collectRepeatRuleFromModal()
       };
       if (isTodo) payload.subTodos = subTodoDrafts.filter(s => String(s.title || '').trim());
       const action = editingId ? (isTodo ? 'updateTodo' : 'updateEvent') : (isTodo ? 'addTodo' : 'addEvent');
-      const cb = s => { onStateLoaded(s); closeEntryModal(); showToast('Gespeichert'); };
-      if (editingId) apiCall(action, [getUserId(), editingId, payload, getUserTimezone()], cb); else apiCall(action, [getUserId(), payload, getUserTimezone()], cb);
+      const done = () => { isSavingEntry = false; setButtonSaving('entrySaveBtn', false, 'Speichern'); };
+      const cb = s => { done(); onStateLoaded(s); closeEntryModal(); showToast('Gespeichert'); };
+      const fail = e => { done(); showToast(e.message); };
+      if (editingId) apiCall(action, [getUserId(), editingId, payload, getUserTimezone()], cb, fail);
+      else apiCall(action, [getUserId(), payload, getUserTimezone()], cb, fail);
     }
     function deleteEntryFromModal() { const type = document.getElementById('modalItemType').value, id = document.getElementById('modalEditingId').value.trim(); if (!id) return; apiCall(type === 'todo' ? 'deleteTodo' : 'deleteEvent', [getUserId(), id, getUserTimezone()], s => { onStateLoaded(s); closeEntryModal(); showToast('Gelöscht'); }); }
 
